@@ -1,0 +1,2 @@
+-- Requested UI/data model updates are reflected in the refreshed initial migration
+-- because this project is still pre-production and intended for learning.

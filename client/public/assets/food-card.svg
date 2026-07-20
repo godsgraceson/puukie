@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">Campus meal</title>
+  <desc id="desc">A colorful student-friendly meal with sandwich, rice bowl, fries, and drink.</desc>
+  <rect width="720" height="420" fill="#fff7ed"/>
+  <circle cx="575" cy="86" r="78" fill="#bbf7d0"/>
+  <circle cx="116" cy="342" r="92" fill="#dbeafe"/>
+  <rect x="92" y="272" width="536" height="44" rx="22" fill="#d6d3d1"/>
+  <ellipse cx="360" cy="274" rx="258" ry="48" fill="#f8fafc"/>
+  <path d="M168 222c36-48 126-72 196-30 24 15 31 52 8 72H178c-19-8-23-27-10-42z" fill="#f97316"/>
+  <path d="M178 208c42-38 116-54 178-22 10 5 16 15 17 26H167c1-2 5-3 11-4z" fill="#facc15"/>
+  <path d="M184 238h198c-2 24-22 42-48 42H215c-25 0-43-18-31-42z" fill="#92400e"/>
+  <path d="M208 215c20 4 31 11 49 9 27-3 46-20 74-5" fill="none" stroke="#22c55e" stroke-width="12" stroke-linecap="round"/>
+  <rect x="447" y="142" width="86" height="144" rx="16" fill="#38bdf8"/>
+  <path d="M456 171h68l-10 89h-48z" fill="#fef3c7"/>
+  <rect x="470" y="118" width="20" height="52" rx="9" fill="#0f172a"/>
+  <path d="M548 205c-35 0-63 28-63 63h126c0-35-28-63-63-63z" fill="#16a34a"/>
+  <path d="M501 238c31-24 66-24 97 0" fill="none" stroke="#dcfce7" stroke-width="9" stroke-linecap="round"/>
+  <rect x="409" y="230" width="24" height="74" rx="9" fill="#facc15" transform="rotate(-9 421 267)"/>
+  <rect x="437" y="222" width="24" height="82" rx="9" fill="#f59e0b" transform="rotate(8 449 263)"/>
+  <rect x="386" y="232" width="24" height="70" rx="9" fill="#fde68a" transform="rotate(-18 398 267)"/>
+</svg>

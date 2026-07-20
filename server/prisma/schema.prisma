@@ -1,0 +1,105 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id             Int             @id @default(autoincrement())
+  name           String
+  email          String          @unique
+  phone          String
+  password       String
+  role           String
+  createdAt      DateTime        @default(now())
+  riderProfile   RiderProfile?
+  restaurants    Restaurant[]
+}
+
+model RiderProfile {
+  id              Int             @id @default(autoincrement())
+  userId          Int             @unique
+  registerNumber  String
+  department      String
+  year            String
+  approvalStatus  String          @default("PENDING")
+  availability    Boolean         @default(false)
+  vehicleName     String          @default("Bicycle")
+  vehicleRegisterNo String?
+  gender          String          @default("Not specified")
+  user            User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  rides           RideRequest[]
+}
+
+model Restaurant {
+  id            Int          @id @default(autoincrement())
+  ownerId       Int
+  name          String
+  description   String
+  openingHours  String
+  image         String?
+  owner         User         @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  menuItems     MenuItem[]
+  orders        FoodOrder[]
+}
+
+model MenuItem {
+  id            Int              @id @default(autoincrement())
+  restaurantId  Int
+  name          String
+  description   String
+  price         Float
+  image         String?
+  category      String
+  inStock       Boolean          @default(true)
+  restaurant    Restaurant       @relation(fields: [restaurantId], references: [id], onDelete: Cascade)
+  orderItems    FoodOrderItem[]
+}
+
+model FoodOrder {
+  id                Int              @id @default(autoincrement())
+  restaurantId      Int
+  studentName       String
+  studentPhone      String
+  deliveryLocation  String
+  instructions      String?
+  status            String           @default("PENDING")
+  createdAt         DateTime         @default(now())
+  restaurant        Restaurant       @relation(fields: [restaurantId], references: [id], onDelete: Cascade)
+  items             FoodOrderItem[]
+}
+
+model FoodOrderItem {
+  id          Int        @id @default(autoincrement())
+  orderId     Int
+  menuItemId  Int
+  quantity    Int
+  price       Float
+  order       FoodOrder  @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  menuItem    MenuItem   @relation(fields: [menuItemId], references: [id], onDelete: Restrict)
+}
+
+model RideRequest {
+  id              Int           @id @default(autoincrement())
+  studentName     String
+  studentPhone    String        @default("")
+  pickupLocation  String
+  destination     String
+  assignedRiderId Int?
+  status          String        @default("PENDING")
+  createdAt       DateTime      @default(now())
+  assignedRider   RiderProfile? @relation(fields: [assignedRiderId], references: [id], onDelete: SetNull)
+  messages        RideMessage[]
+}
+
+model RideMessage {
+  id        Int         @id @default(autoincrement())
+  rideId    Int
+  sender    String
+  message   String
+  createdAt DateTime    @default(now())
+  ride      RideRequest @relation(fields: [rideId], references: [id], onDelete: Cascade)
+}
