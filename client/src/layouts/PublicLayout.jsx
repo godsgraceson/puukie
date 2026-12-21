@@ -1,89 +1,74 @@
-import React from "react";
-import { NavLink, Link, Outlet } from "react-router-dom";
+import React, { useEffect, useState } from "react";
+import { NavLink, Link, Outlet, useLocation } from "react-router-dom";
+import { Icon } from "../components/Icon.jsx";
 import { useAuth } from "../hooks/useAuth.jsx";
+
+const guestTitle = "puukie · Pondicherry University";
+const dashboardTitles = {
+  ADMIN: "Admin Dashboard",
+  RESTAURANT: "Kitchen Dashboard",
+  RIDER: "Rider Dashboard"
+};
+
+function Wordmark() {
+  return (
+    <Link className="wordmark" to="/">
+      <span className="wordmark-name">puukie</span>
+      <span className="wordmark-slogan">Your campus partner.</span>
+    </Link>
+  );
+}
 
 export function PublicLayout() {
   const { user, logout } = useAuth();
+  const { pathname } = useLocation();
+  const dashboardTitle = pathname.replace(/\/$/, "").toLowerCase() === "/dashboard" && dashboardTitles[user?.role];
+  const [theme, setTheme] = useState(() => localStorage.getItem("puukie_theme") || "light");
 
-  function toggleDarkMode() {
-    const next =
-      document.documentElement.dataset.theme === "dark"
-        ? "light"
-        : "dark";
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    localStorage.setItem("puukie_theme", theme);
+  }, [theme]);
 
-    document.documentElement.dataset.theme = next;
-    localStorage.setItem("puukie_theme", next);
-  }
-
-  React.useEffect(() => {
-    const saved = localStorage.getItem("puukie_theme") || "light";
-    document.documentElement.dataset.theme = saved;
-  }, []);
+  useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
+  useEffect(() => { document.title = dashboardTitle || guestTitle; }, [dashboardTitle]);
 
   return (
     <>
+      <a className="skip-link" href="#main-content">Skip to content</a>
       <header className="topbar">
-        {/* Logo */}
-        <Link to="/" className="logo">
-          Puukie
-        </Link>
-
-        {/* Navigation */}
-        <nav className="navbar">
-          <NavLink
-            to="/rider/register"
-            className={({ isActive }) =>
-              isActive ? "nav-link active" : "nav-link"
-            }
-          >
-            Register
-          </NavLink>
-
-          {user ? (
-            <>
-              <NavLink
-                to="/dashboard"
-                className={({ isActive }) =>
-                  isActive ? "nav-link active" : "nav-link"
-                }
-              >
-                Dashboard
-              </NavLink>
-
-              <button
-                type="button"
-                className="nav-link link-button"
-                onClick={logout}
-              >
-                Logout
+        <div className="header-inner shell">
+          {dashboardTitle
+            ? <Link className="dashboard-logo" to="/dashboard">{dashboardTitle}</Link>
+            : <Wordmark />}
+          <nav className="navbar" aria-label="Main navigation">
+            <NavLink to="/" end>Home</NavLink>
+            {!dashboardTitle && <>
+              <NavLink to="/food">Food delivery</NavLink>
+              <NavLink to="/ride">Campus rides</NavLink>
+              {!user && <NavLink className="join-link" to="/rider/register">Become a rider</NavLink>}
+            </>}
+          </nav>
+          <div className="header-actions">
+            {user && !dashboardTitle && <NavLink className="account-link" to="/dashboard">Dashboard</NavLink>}
+            <div className="session-actions">
+              {user
+                ? <button className="button button-light button-small" type="button" onClick={logout}>Sign out</button>
+                : <NavLink className="button button-light button-small" to="/login"><Icon name="user" size={16} /> Sign in</NavLink>}
+              <button className="theme-toggle" type="button" aria-label={theme === "dark" ? "Use light theme" : "Use dark theme"} onClick={() => setTheme(theme === "dark" ? "light" : "dark")}>
+                <Icon name={theme === "dark" ? "sun" : "moon"} size={18} />
               </button>
-            </>
-          ) : (
-            <NavLink
-              to="/login"
-              className={({ isActive }) =>
-                isActive ? "nav-link active" : "nav-link"
-              }
-            >
-              Login
-            </NavLink>
-          )}
-        </nav>
-
-        {/* Theme Toggle */}
-        <button
-          className="theme-toggle"
-          type="button"
-          onClick={toggleDarkMode}
-          aria-label="Toggle dark mode"
-        >
-          ☀︎
-        </button>
+            </div>
+          </div>
+        </div>
       </header>
-
-      <main>
-        <Outlet />
-      </main>
+      <main id="main-content" tabIndex={-1}><Outlet /></main>
+      <footer className="site-footer">
+        <div className="shell footer-inner">
+          <Wordmark />
+          <span className="footer-campus"><Icon name="pin" size={16} /> Pondicherry University · Kalapet</span>
+        </div>
+      </footer>
     </>
   );
 }

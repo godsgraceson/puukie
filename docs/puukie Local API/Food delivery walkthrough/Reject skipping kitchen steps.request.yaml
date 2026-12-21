@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{baseUrl}}/api/restaurant/orders/{{orderId}}/status"
+method: PATCH
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "status": "READY"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{restaurantToken}}"
+scripts:
+  - type: afterResponse
+    code: pm.test('HTTP 409', () => pm.response.to.have.status(409));
+    language: text/javascript
+order: 14000

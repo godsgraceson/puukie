@@ -1,0 +1,24 @@
+$kind: http-request
+name: POST /api/riders/register
+description: Submit a student rider profile for approval
+url: "{{baseUrl}}/api/riders/register"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "fullName": "Test Rider",
+      "registerNumber": "TEST123",
+      "department": "Engineering",
+      "year": "2",
+      "phoneNumber": "9000000010",
+      "emailAddress": "local-rider+{{$timestamp}}@example.com",
+      "password": "local-test-pass",
+      "vehicleName": "Bicycle",
+      "gender": "Not specified"
+    }
+auth:
+  type: noauth
+order: 6000

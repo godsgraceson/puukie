@@ -2,14 +2,24 @@
   "name": "puukie",
   "version": "1.0.0",
   "private": true,
-  "description": "Puukie university-only food ordering and campus ride booking platform.",
+  "description": "puukie campus food ordering and ride booking at Pondicherry University.",
   "scripts": {
-    "install:all": "npm install --prefix server && npm install --prefix client",
-    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
-    "build": "npm run build --prefix client",
-    "start": "npm start --prefix server"
+    "install:all": "npm ci",
+    "dev": "concurrently \"npm run dev --workspace server\" \"npm run dev --workspace client\"",
+    "build": "npm run prisma:generate --workspace server && npm run build --workspace client",
+    "start": "npm start --workspace server"
   },
   "devDependencies": {
-    "concurrently": "^9.1.2"
+    "concurrently": "^10.1.0"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "overrides": {
+    "effect": "3.22.6"
   }
 }

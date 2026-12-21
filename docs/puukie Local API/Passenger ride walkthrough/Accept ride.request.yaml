@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{baseUrl}}/api/rider/rides/{{rideId}}/accept"
+method: POST
+auth:
+  type: bearer
+  credentials:
+    token: "{{riderToken}}"
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('HTTP 200', () => pm.response.to.have.status(200));
+      if (pm.response.code === 200) {
+        pm.expect(pm.response.json().status).to.eql('ACCEPTED');
+      }
+    language: text/javascript
+order: 4000

@@ -1,0 +1,10 @@
+$kind: http-request
+name: PATCH /api/admin/riders/:id/approve
+description: Approve a rider profile
+url: "{{baseUrl}}/api/admin/riders/{{riderProfileId}}/approve"
+method: PATCH
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 4000

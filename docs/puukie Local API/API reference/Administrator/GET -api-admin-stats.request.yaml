@@ -1,0 +1,10 @@
+$kind: http-request
+name: GET /api/admin/stats
+description: Aggregate dashboard counts
+url: "{{baseUrl}}/api/admin/stats"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 1000

@@ -1,0 +1,18 @@
+$kind: http-request
+name: PATCH /api/admin/rides/:id/status
+description: Update passenger ride status. Reopening an accepted ride requires an available assigned rider
+url: "{{baseUrl}}/api/admin/rides/{{rideId}}/status"
+method: PATCH
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "status": "CANCELLED"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 13000

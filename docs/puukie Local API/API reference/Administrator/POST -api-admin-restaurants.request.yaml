@@ -1,0 +1,24 @@
+$kind: http-request
+name: POST /api/admin/restaurants
+description: Create a restaurant and its owner. An optional `catalogId` connects an imported listing
+url: "{{baseUrl}}/api/admin/restaurants"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Local test restaurant",
+      "description": "Sample for API testing",
+      "openingHours": "10 AM to 9 PM",
+      "ownerName": "Local Owner",
+      "ownerEmail": "local-kitchen+{{$timestamp}}@example.com",
+      "ownerPhone": "9000000012",
+      "ownerPassword": "local-test-pass"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 8000

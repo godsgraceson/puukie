@@ -1,0 +1,10 @@
+$kind: http-request
+name: DELETE /api/restaurant/:id
+description: Delete a restaurant after resolving its active orders. Use a disposable fixture
+url: "{{baseUrl}}/api/restaurant/{{restaurantId}}"
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{restaurantToken}}"
+order: 4000

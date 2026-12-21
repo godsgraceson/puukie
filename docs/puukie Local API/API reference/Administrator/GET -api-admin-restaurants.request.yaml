@@ -1,0 +1,10 @@
+$kind: http-request
+name: GET /api/admin/restaurants
+description: List restaurants and ownership. Use `?summary=1` to omit menu details
+url: "{{baseUrl}}/api/admin/restaurants"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 7000

@@ -1,0 +1,27 @@
+$kind: http-request
+url: "{{baseUrl}}/api/login"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "email": "admin@puukie.local",
+      "password": "{{demoPassword}}"
+    }
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('HTTP 200', () => pm.response.to.have.status(200));
+      if (pm.response.code === 200) {
+        const result = pm.response.json();
+        pm.expect(result.user.role).to.eql('ADMIN');
+        pm.collectionVariables.set('adminToken', result.token);
+        pm.collectionVariables.set('adminId', result.user.id);
+        if (result.user.riderProfileId) pm.collectionVariables.set('riderProfileId', result.user.riderProfileId);
+      }
+    language: text/javascript
+order: 2000

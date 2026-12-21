@@ -1,0 +1,10 @@
+$kind: http-request
+name: GET /api/rider/me
+description: Read the signed-in rider’s profile
+url: "{{baseUrl}}/api/rider/me"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{riderToken}}"
+order: 1000

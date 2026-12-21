@@ -1,0 +1,32 @@
+$kind: http-request
+url: "{{baseUrl}}/api/orders"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "requestToken": "{{requestToken}}",
+      "restaurantId": {{restaurantId}},
+      "studentName": "Postman Test Student",
+      "studentPhone": "9000000004",
+      "deliveryLocation": "University Library",
+      "instructions": "Main entrance",
+      "items": [
+        {
+          "menuItemId": {{menuItemId}},
+          "quantity": 0
+        }
+      ]
+    }
+auth:
+  type: noauth
+scripts:
+  - type: beforeRequest
+    code: pm.collectionVariables.set('requestToken', pm.variables.replaceIn('{{$guid}}'));
+    language: text/javascript
+  - type: afterResponse
+    code: pm.test('HTTP 400', () => pm.response.to.have.status(400));
+    language: text/javascript
+order: 8000

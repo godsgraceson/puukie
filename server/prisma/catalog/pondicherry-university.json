@@ -1,0 +1,3811 @@
+{
+  "campus": "Pondicherry University",
+  "capturedOn": "2026-12-07",
+  "restaurants": [
+    {
+      "name": "7 HUTS CAFÉ",
+      "cuisine": "North Eastern Cuisine",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1775017993277",
+      "categories": [
+        {
+          "name": "SOUP CHOW",
+          "dishes": [
+            ["Chicken Soup Chow",165,true],
+            ["Egg Soup Chow",155,true],
+            ["Mushroom Soup Chow",165,true],
+            ["Veg Soup Chow",145,true],
+            ["Beef Soup Chow",175,true],
+            ["Pork Soup Chow",185,true],
+            ["Mix Soup Chow",205,true]
+          ]
+        },
+        {
+          "name": "DAL",
+          "dishes": [
+            ["Tarka Dal",135,true],
+            ["Fry Dal",115,true]
+          ]
+        },
+        {
+          "name": "NOODLES",
+          "dishes": [
+            ["Mix Noodles",245,true],
+            ["Beef Noodles",205,true],
+            ["Prawn Noodles",205,false],
+            ["Chicken Noodles",195,true],
+            ["Egg Noodles",165,true],
+            ["Pork Noodles",195,true],
+            ["Veg Noodles",155,true],
+            ["Mushroom Noodles",175,true]
+          ]
+        },
+        {
+          "name": "BEVERAGES",
+          "dishes": [
+            ["Lime Soda",55,true],
+            ["Lemon Tea",45,true],
+            ["Red Tea",30,true],
+            ["Lime &mint Mojito",85,true],
+            ["Cool Drinks 1 Glass",55,true],
+            ["Blue Curacao Mojito",85,true],
+            ["Ice Tea Lemon",65,true],
+            ["Lemon Soda",55,true],
+            ["Strawberry Mojito",85,true],
+            ["Green Apple Mojito",85,true],
+            ["Orange Tea",45,true],
+            ["Milk Tea",35,true],
+            ["Ice Tea Orange",65,true]
+          ]
+        },
+        {
+          "name": "VEG GRAVY",
+          "dishes": [
+            ["Mix Vegetables",125,true],
+            ["Paneer Masala",195,true]
+          ]
+        },
+        {
+          "name": "SCHEZWAN FRIED RICE",
+          "dishes": [
+            ["Schezwan Prawn Fried Rice",215,false],
+            ["Schezwan Egg Fried Rice",185,true],
+            ["Schezwan Mushroom Fried Rice",195,true],
+            ["Schezwan Veg Fried Rice",175,true],
+            ["Schezwan Beef Fried Rice",205,false],
+            ["Schezwan Mix Fried Rice",245,true],
+            ["Schezwan Chicken Fried Rice",195,true],
+            ["Schezwan Pork Fried Rice",215,true]
+          ]
+        },
+        {
+          "name": "RICE",
+          "dishes": [
+            ["Jeera Rice",135,true],
+            ["Pudina Rice",115,false],
+            ["Steam Rice",55,true]
+          ]
+        },
+        {
+          "name": "SINGAPORE NOODLES",
+          "dishes": [
+            ["Prawn Singapore Noodles",215,false],
+            ["Pork Singapore Noodles",205,true],
+            ["Egg Singapore Noodles",175,true],
+            ["Chicken Singapore Noodles",185,true],
+            ["Mushroom Singapore Noodles",185,true],
+            ["Beef Singapore Noodles",195,true],
+            ["Veg Singapore Noodles",165,true],
+            ["Mix Singapore Noodles",225,true]
+          ]
+        },
+        {
+          "name": "SINGAPORE FRIED RICE",
+          "dishes": [
+            ["Singapore Pork Fried Rice",215,true],
+            ["Singapore Beef Fried Rice",205,true],
+            ["Singapore Veg Fried Rice",175,true],
+            ["Singapore Chicken Fried Rice",195,true],
+            ["Singapore Prawn Fried Rice",215,false],
+            ["Singapore Mix Fried Rice",245,true],
+            ["Singapore Mushroom Fried Rice",195,true],
+            ["Singapore Egg Fried Rice",185,true]
+          ]
+        },
+        {
+          "name": "CHOW MEIN (GRAVY)",
+          "dishes": [
+            ["Beef Chow Mein",205,true],
+            ["Veg Chow Mein",165,true],
+            ["Chicken Chow Mein",185,true],
+            ["Mix Chow Mein",255,true],
+            ["Egg Chow Mein",175,true],
+            ["Prawn Chow Mein",215,false],
+            ["Pork Chow Mein",215,true],
+            ["Mushroom Chow Mein",185,true]
+          ]
+        },
+        {
+          "name": "SCHEZWAN CHOW",
+          "dishes": [
+            ["Pork Schezwan Chow",205,true],
+            ["Mix Schezwan Chow",235,true],
+            ["Veg Schezwan Chow",165,true],
+            ["Beef Schezwan Chow",195,true],
+            ["Chicken Schezwan Chow",185,true],
+            ["Prawn Schezwan Chow",215,false],
+            ["Egg Schezwan Chow",175,true],
+            ["Mushroom Schezwan Chow",185,true]
+          ]
+        },
+        {
+          "name": "MEALS",
+          "dishes": [
+            ["Beef Meals",210,true],
+            ["Chicken Meals",190,true],
+            ["Fish Meals",210,true],
+            ["Veg Meals",150,true],
+            ["Mix Thali-chicken & Pork",280,true],
+            ["Mix Thali-chicken & Fish",260,true],
+            ["Mix Thali-chicken & Beef",270,true],
+            ["Egg Meals",170,true],
+            ["Pork Meals",220,true],
+            ["Mix Thali-pork & Beef",290,true]
+          ]
+        },
+        {
+          "name": "MEAT ITEAMS",
+          "dishes": [
+            ["Schezwan Pork",245,true],
+            ["Garlic Beef (semi Gravy)",225,true],
+            ["Butter Chicken",235,true],
+            ["Manchurian Beef",225,true],
+            ["Chilly Chicken Dry",205,true],
+            ["Schezwan Chicken",205,true],
+            ["Mughlai Pork",245,true],
+            ["Chilly Pork Gravy",245,false,[["Chilly Pork Gravy",245],["Chilly Pork Dry",245]]],
+            ["Mughlai Beef",225,true],
+            ["Manchurian Pork",245,true],
+            ["Garlic Chicken (semi Gravy)",205,true],
+            ["Crispy Chicken (6 Pieces)",205,true],
+            ["Chicken Curry (4 Pieces)",195,true],
+            ["Chilly Beef Dry",225,true],
+            ["Schezwan Beef",225,true],
+            ["Garlic Pork (semi Gravy)",245,true],
+            ["Manchurian Chicken",205,true],
+            ["Mughlai Chicken",200,true]
+          ]
+        },
+        {
+          "name": "AMERICAN CHOP SUEY",
+          "dishes": [
+            ["Mix American Chop Suey",265,true],
+            ["Pork American Chop Suey",225,true],
+            ["Beef American Chop Suey",215,true],
+            ["Chicken American Chop Suey",195,true],
+            ["Mushroom American Chop Suey",195,true],
+            ["Veg American Chop Suey",175,true],
+            ["Egg American Chop Suey",185,true]
+          ]
+        },
+        {
+          "name": "FRIES",
+          "dishes": [
+            ["Single Omelette Masala",55,false,[["Single Omelette Masala",55],["Double Omelette Masala",70]]],
+            ["Single Omelette Plain",40,false,[["Single Omelette Plain",40],["Double Omelette Plain",65]]],
+            ["French Fries",85,true]
+          ]
+        },
+        {
+          "name": "ROLLS",
+          "dishes": [
+            ["Veg Roll",95,true],
+            ["Pork Rolls",135,true],
+            ["Mix Rolls",155,true],
+            ["Beef Rolls",125,true],
+            ["Mushroom Rolls",115,true],
+            ["Egg Rolls",105,true],
+            ["Chicken Rolls",115,true],
+            ["Paneer Rolls",115,true]
+          ]
+        },
+        {
+          "name": "SOUP NOODLES",
+          "dishes": [
+            ["Chicken Soup Noodles",165,true],
+            ["Pork Soup Noodles",185,true],
+            ["Mushroom Soup Noodles",165,true],
+            ["Veg Soup Noodles",145,true],
+            ["Beef Soup Noodles",175,true],
+            ["Mix Soup Noodles",205,true],
+            ["Egg Soup Noodles",155,true]
+          ]
+        },
+        {
+          "name": "LEMON FRIED RICE",
+          "dishes": [
+            ["Lemon Beef Fried Rice",195,true],
+            ["Lemon Pork Fried Rice",205,true],
+            ["Lemon Prawn Fried Rice",195,false],
+            ["Lemon Egg Fried Rice",165,true],
+            ["Lemon Mushroom Fried Rice",175,true],
+            ["Lemon Chicken Fried Rice",175,true],
+            ["Lemon Mix Fried Rice",245,true],
+            ["Lemon Veg Fried Rice",155,true]
+          ]
+        },
+        {
+          "name": "SMOKED ITEM",
+          "dishes": [
+            ["Smoked Pork",255,true],
+            ["Pork With Bamboo Shoot Dry",275,false,[["Pork With Bamboo Shoot Dry",275],["Pork With Bamboo Shoot Gravy",275]]],
+            ["Smoked Beef Tomato Dry",255,true],
+            ["Smoked Beef",235,true]
+          ]
+        },
+        {
+          "name": "SOUP",
+          "dishes": [
+            ["Pork Wanton Soup (dumpling)",175,true],
+            ["Veg Wanton Soup (dumpling)",145,true],
+            ["Veg Clear Soup",85,true],
+            ["Veg Manchow Soup",135,true],
+            ["Pork Manchow Soup",185,true],
+            ["Chicken Wanton Soup (dumpling)",165,true],
+            ["Mix Thupka Soup",245,true],
+            ["Chicken Manchow Soup",165,true],
+            ["Beef Wanton Soup (dumpling)",175,true],
+            ["Pork Thupka Soup",205,true],
+            ["Beef Thukpa Soup",195,true],
+            ["Mix Clear Soup",115,true],
+            ["Mix Manchow Soup",205,true],
+            ["Chicken Clear Soup",95,true],
+            ["Veg Thupka Soup",165,true],
+            ["Pork Clear Soup",105,true],
+            ["Beef Manchow Soup",175,true],
+            ["Chicken Thupka Soup",185,true]
+          ]
+        },
+        {
+          "name": "SCHEZWAN NOODLES",
+          "dishes": [
+            ["Chicken Schezwan Noodles",185,true],
+            ["Mix Schezwan Noodles",225,true],
+            ["Beef Schezwan Noodles",195,true],
+            ["Veg Schezwan Noodles",165,true],
+            ["Prawn Schezwan Noodles",215,false],
+            ["Egg Schezwan Noodles",175,true],
+            ["Pork Schezwan Noodles",205,true],
+            ["Mushroom Schezwan Noodles",185,true]
+          ]
+        },
+        {
+          "name": "SINGAPORE CHOW",
+          "dishes": [
+            ["Chicken Chow",195,true],
+            ["Mix Chow",265,true],
+            ["Veg Chow",175,true],
+            ["Pork Chow",205,true],
+            ["Beef Chow",195,true],
+            ["Egg Chow",185,true],
+            ["Mushroom Chow",195,true],
+            ["Prawn Chow",215,false]
+          ]
+        },
+        {
+          "name": "MAGGIE (FRY/BOIL)",
+          "dishes": [
+            ["Chicken Maggie",115,true],
+            ["Veg Maggie",95,true],
+            ["Paneer Maggie",115,false],
+            ["Pork Maggie",135,true],
+            ["Mushroom Maggie",115,true],
+            ["Egg Maggie",105,true],
+            ["Mix Maggie",155,true],
+            ["Beef Maggie",125,true]
+          ]
+        },
+        {
+          "name": "MOMO",
+          "dishes": [
+            ["Paneer Steam Momo",135,false],
+            ["Beef Fried Momo",175,false],
+            ["Veg Fried Momo",135,true],
+            ["Pork Chilli Sauce Momo",175,true],
+            ["Veg Steam Momo",135,true],
+            ["Chicken Chilli Sauce Momo",165,true],
+            ["Beef Steam Momo",165,false],
+            ["Pork Fried Momo",165,true],
+            ["Pork Steam Momo",165,true],
+            ["Chicken Fried Momo",155,true],
+            ["Chicken Steam Momo",155,true],
+            ["Cheese Steam Momo",145,false],
+            ["Veg Chilli Sauce Momo",145,true],
+            ["Beef Chilli Sauce Momo",175,false]
+          ]
+        },
+        {
+          "name": "FRIED RICE",
+          "dishes": [
+            ["Pork Fried Rice",185,true],
+            ["Mushroom Fried Rice",175,true],
+            ["Chicken Fried Rice",175,true],
+            ["Mix Fried Rice",245,true],
+            ["Beef Fried Rice",185,true],
+            ["Veg Fried Rice",155,true],
+            ["Prawn Fried Rice",205,false],
+            ["Egg Fried Rice",165,true]
+          ]
+        },
+        {
+          "name": "DEEP FRY",
+          "dishes": [
+            ["Beef Deep Fry",245,true],
+            ["Fish Deep Fry",215,true],
+            ["Pork Deep Fry",265,true]
+          ]
+        },
+        {
+          "name": "WANTON FRY",
+          "dishes": [
+            ["Beef Wanton Fry",185,true],
+            ["Chicken Wanton Fry",175,true],
+            ["Pork Wanton Fry",185,true],
+            ["Veg Wanton Fry",155,true]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGUA RESTO CAFE",
+      "cuisine": "Cafe & Multi-cuisine",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1785422069913",
+      "categories": [
+        {
+          "name": "FRENCH FRIES",
+          "dishes": [
+            ["Spicy Peri Peri French Fries Pizza",260,false],
+            ["French Fries Large",130,true],
+            ["French Fries Regular",120,true]
+          ]
+        },
+        {
+          "name": "BURGERS",
+          "dishes": [
+            ["Bbq Chicken Burger",195,true],
+            ["Peri Peri Chicken Burger",185,true],
+            ["Crip Chicken Burger",175,true],
+            ["Paneer Tikka Burger",165,true]
+          ]
+        },
+        {
+          "name": "NOODLES",
+          "dishes": [
+            ["Street Style Beef Noodles",150,true],
+            ["Schezwan Style Paneer Noodles",120,true],
+            ["Authentic Style Paneer Noodles",120,true],
+            ["Singapore Style Paneer Noodles",120,true],
+            ["Schezwan Style Prawn Noodles",150,true],
+            ["Street Style Paneer Noodles",120,true],
+            ["Authentic Style Prawn Noodles",150,true],
+            ["Singapore Style Prawn Noodles",150,true],
+            ["Singapore Style Chicken Noodles",130,true],
+            ["Street Style Prawn Noodles",150,true],
+            ["Schezwan Style Beef Noodles",150,true],
+            ["Authentic Style Beef Noodles",150,true],
+            ["Singapore Style Beef Noodles",150,true],
+            ["Street Style Chicken Noodles",130,true],
+            ["Schezwan Style Chicken Noodles",130,true],
+            ["Authentic Style Chicken Noodles",130,true]
+          ]
+        },
+        {
+          "name": "Recommended",
+          "dishes": [
+            ["Chilli Prawn",220,true]
+          ]
+        },
+        {
+          "name": "STARTERS",
+          "dishes": [
+            ["Beef Pepper Masala",290,true],
+            ["Beef Sukka",280,true],
+            ["Manchurian Chicken",180,false],
+            ["Tempura Baby Corn With Spicy Dip",160,true],
+            ["Chilli Chicken",260,true],
+            ["Tripple Seven",210,true],
+            ["Prawn Masala",240,true],
+            ["Dragon Chicken",260,true],
+            ["Chicken Lollypop",240,true]
+          ]
+        },
+        {
+          "name": "LOADED FRIES",
+          "dishes": [
+            ["Chicken Loaded Fries.",230,true],
+            ["Nashville Chicken Loaded Fries",210,false],
+            ["Big Chicken Loaded Fries",240,true],
+            ["Creamy Chicken Fries",145,false],
+            ["Spicy Cheesy Cheese Chicken Loaded Fries",195,false],
+            ["Creamy Peri Peri Chicken Fries",155,false]
+          ]
+        },
+        {
+          "name": "WAFFLES",
+          "dishes": [
+            ["Milk Chocolate",90,false],
+            ["Dark Chocolate",90,false],
+            ["Mix Match",90,false],
+            ["White Chocolate",90,false],
+            ["Cookies And Cream",90,false],
+            ["Crispy Choco Heaven",90,false],
+            ["Crunchy Almond",90,false]
+          ]
+        },
+        {
+          "name": "PASTA",
+          "dishes": [
+            ["Pink Sauce Fusilli Chicken Pasta",220,false],
+            ["Alfredo Sauce Veg Pasta",175,false],
+            ["Alfredo Sauce Shrimp Pasta",220,false],
+            ["Pink Sauce Fusilli Shrimp Pasta",245,false],
+            ["Arrabbiata Sauce Shrimp Pasta",220,false],
+            ["Pink Sauce Fusilli Veg Pasta",190,false],
+            ["Pink Sauce Penne Shrimp Pasta",245,false],
+            ["Pink Sauce Penne Chicken Pasta",220,false],
+            ["Arrabbiata Sauce Veg Pasta",175,false],
+            ["Pink Sauce Penne Veg Pasta",190,false],
+            ["Arrabbiata Sauce Chicken Pasta",205,false],
+            ["Alfredo Sauce Chicken Pasta",205,false]
+          ]
+        },
+        {
+          "name": "SANDWICHES",
+          "dishes": [
+            ["Veg Sandwich",110,true],
+            ["Chicken Sandwich",150,true],
+            ["Beef Sandwich",160,true],
+            ["Paneer Tikka Sandwich",140,true],
+            ["Prawns Sandwich",160,true]
+          ]
+        },
+        {
+          "name": "PIZZA",
+          "dishes": [
+            ["Mushrooms Pizza",370,true],
+            ["Spicy Corn And Paneer Tikka Pizza",340,true],
+            ["Prawns Pizza",380,true],
+            ["Crispy Chicken Pizza",370,true],
+            ["Margraita Pizza",220,true],
+            ["Spicy Paneer Tikka Pizza",310,true],
+            ["Golden Corn Pizza",290,true],
+            ["Chicken Tikka Pizza",380,true],
+            ["Chicken Bbq Pizza",350,true],
+            ["Spicy Beef Tikka Pizza",260,false]
+          ]
+        },
+        {
+          "name": "CURRY DOSA",
+          "dishes": [
+            ["Prawn Curry Dosa",160,false],
+            ["Paneer Veg Dosa",140,false],
+            ["Beef Curry Dosa",170,false],
+            ["Chicken Curry Dosa",150,false],
+            ["Masala Veg Dosa",120,false],
+            ["Mutton Curry Dosa",190,false]
+          ]
+        },
+        {
+          "name": "RICE",
+          "dishes": [
+            ["Singapore Style Prawn Rice",150,true],
+            ["Street Style Beef Rice",150,true],
+            ["Street Style Paneer Rice",120,true],
+            ["Authentic Style Paneer Rice",120,true],
+            ["Singapore Style Chicken Rice",130,true],
+            ["Schezwan Style Prawn Rice",150,true],
+            ["Schezwan Style Paneer Rice",120,true],
+            ["Authentic Style Chicken Rice",130,true],
+            ["Schezwan Style Beef Rice",150,true],
+            ["Street Style Prawn Rice",150,true],
+            ["Authentic Style Beef Rice",150,true],
+            ["Singapore Style Paneer Rice",120,true],
+            ["Authentic Style Prawn Rice",150,true],
+            ["Schezwan Style Chicken Rice",130,true],
+            ["Singapore Style Beef Rice",150,true],
+            ["Street Style Chicken Rice",130,true]
+          ]
+        },
+        {
+          "name": "COLD DRNKS",
+          "dishes": [
+            ["Purple Glazer",115,false],
+            ["Bubble Gum",109,false],
+            ["Watermelon",99,false],
+            ["Lemon Soda",89,false],
+            ["Green Apple",99,false],
+            ["Blue Curacao",109,false],
+            ["Cold Boost",109,false],
+            ["Oreo",130,false],
+            ["Cold Milo",120,false]
+          ]
+        },
+        {
+          "name": "SOUPS",
+          "dishes": [
+            ["Tomato Basil Soup",90,false],
+            ["Manchow Chicken",125,false],
+            ["Manchow Veg",109,false],
+            ["Chicken Clear Soup",100,false],
+            ["Manchow Egg",115,false]
+          ]
+        },
+        {
+          "name": "FRESH FRUIT SHAKES",
+          "dishes": [
+            ["Grapes Shake",115,false],
+            ["Dates Shake",135,false],
+            ["Pineapple Shake",135,false],
+            ["Dry Fig Shake",160,false],
+            ["Strawberry Shake",135,false],
+            ["Sapota Shake",115,false],
+            ["Jackfruit Shake",160,false],
+            ["Custard Apple Shake",135,false],
+            ["Mango Shake",130,false],
+            ["Tender Coconut Shake",135,false],
+            ["Muskmelon Shake",135,false],
+            ["Avacado Shake",150,false],
+            ["Guava Shake",115,false]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AL BAYT CAFETERIA",
+      "cuisine": "An Arabian Restaurant",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1769081824694",
+      "categories": [
+        {
+          "name": "AL-FAHAM",
+          "dishes": [
+            ["Normal Al Faham (half)",320,false],
+            ["Pepper Al Faham (quarter)",170,true],
+            ["Peri Peri Al Faham (half)",340,false],
+            ["Honey Al Faham (full)",670,true],
+            ["Pepper Al Faham (half)",340,false],
+            ["Peri Peri Al Faham (full)",670,true],
+            ["Normal Al Faham (full)",630,true],
+            ["Kanthari Al Faham (quarter)",170,true],
+            ["Kanthari Al Faham (half)",340,false],
+            ["Peri Peri Al Faham (quarter)",170,true],
+            ["Pepper Al Faham (full)",670,true],
+            ["Honey Al Faham (half)",340,false],
+            ["Honey Al Faham (quarter)",170,true],
+            ["Kanthari Al Faham (full)",670,true],
+            ["Normal Al Faham (quarter)",160,true]
+          ]
+        },
+        {
+          "name": "SHAWAYA",
+          "dishes": [
+            ["Honey Shawaya (full)",670,true],
+            ["Special Masala Shawaya (quarter)",160,true],
+            ["Pepper Shawaya (quarter)",170,true],
+            ["Peri Peri Shawaya (full)",670,true],
+            ["Pepper Shawaya (full)",670,true],
+            ["Peri Peri Shawaya (quarter)",170,true],
+            ["Special Masala Shawaya (full)",630,true],
+            ["Honey Shawaya (quarter)",170,true]
+          ]
+        },
+        {
+          "name": "INDIAN",
+          "dishes": [
+            ["Chicken Biriyani",130,true]
+          ]
+        },
+        {
+          "name": "AL - FAHAM & MANDI",
+          "dishes": [
+            ["Peri Peri Al Faham Mandi (half)",460,false],
+            ["Ifal-faham Mandi Q",250,true],
+            ["Cheese Al Faham Mandi (full)",950,false],
+            ["Pepper Al Faham Mandi (quarter)",230,true],
+            ["Pepper Al Faham Mandi (full)",910,true],
+            ["Mexican Al-faham Mandi Q",250,true],
+            ["Dynamite Al-faham Mandi F",990,true],
+            ["Peri Peri Al Faham Mandi (full)",910,true],
+            ["Cheese Al Faham Mandi (quarter)",240,false],
+            ["Peri Peri Al Faham Mandi (quarter)",230,true],
+            ["Honey Al Faham Mandi (full)",910,true],
+            ["Kanthari Al Faham Mandi (half)",460,false],
+            ["Afgani Al-faham Mandi F",990,true],
+            ["Honey Al Faham Mandi (half)",460,false],
+            ["Normal Al Faham Mandi (quarter)",220,true],
+            ["Kanthari Al Faham Mandi (full)",910,true],
+            ["Afgani Al-faham Mandi H",500,false],
+            ["Ifal-faham Mandi H",500,false],
+            ["Normal Al Faham Mandi (full)",870,true],
+            ["Normal Al Faham Mandi (half)",440,false],
+            ["Mexican Al-faham Mandi F",990,true],
+            ["Honey Al Faham Mandi (quarter)",230,true],
+            ["Dynamite Al-faham Mandi H",500,false],
+            ["Mexican Al-faham Mandi H",500,false],
+            ["Pepper Al Faham Mandi (half)",460,false],
+            ["Dynamite Al-faham Mandi Q",250,true],
+            ["Kanthari Al Faham Mandi (quarter)",230,true],
+            ["Afgani Al-faham Mandi Q",250,true],
+            ["Cheese Al Faham Mandi (half)",480,false],
+            ["Ifal-faham Mandi F",990,true]
+          ]
+        },
+        {
+          "name": "EXTRAS",
+          "dishes": [
+            ["Parotta",20,false],
+            ["Mandi Rice (quarter)",90,false],
+            ["Kuboose",20,true],
+            ["Ghee Rice",70,true]
+          ]
+        },
+        {
+          "name": "SHAWAYA & MANDI",
+          "dishes": [
+            ["Honey Shawaya Mandi (full)",910,true],
+            ["Special Masala Shawaya Mandi Full",870,true],
+            ["Peri Peri Shawaya Mandi (full)",910,true],
+            ["Honey Shawaya Mandi (quarter)",230,true],
+            ["Special Masala Shawaya Mandi (quarter)",220,true],
+            ["Pepper Shawaya Mandi (quarter)",230,true],
+            ["Pepper Shawaya Mandi Full",910,true],
+            ["Peri Peri Shawaya Mandi (quarter)",230,true]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AL-HUDA",
+      "cuisine": "Multicusine",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1769252961418",
+      "categories": [
+        {
+          "name": "TANDOORI BREAD",
+          "dishes": [
+            ["Paneer Kulcha",100,true],
+            ["Plain Kulcha",50,true],
+            ["Butter Kulcha",60,true],
+            ["Plain Naan",35,true],
+            ["Aloo Kulcha",90,true],
+            ["Butter Roti",35,true],
+            ["Methi Paratha",60,true],
+            ["Tandoori Paratha",50,true],
+            ["Paneer Paratha",90,true],
+            ["Tandoori Roti",30,true],
+            ["Aloo Paratha",80,true],
+            ["Garlic Naan",50,true],
+            ["Pudina Paratha",60,true],
+            ["Kerala Porotta",20,true],
+            ["Butter Naan",40,true],
+            ["Kuboos",10,true]
+          ]
+        },
+        {
+          "name": "BIRIYANI",
+          "dishes": [
+            ["Chicken Lolipop Biryani",170,true],
+            ["Kushka",90,true],
+            ["Chicken Biryani",130,true],
+            ["Mutton Biryani",260,true],
+            ["Chicken 65 Biriyani",170,true],
+            ["Fish Biryani",200,true],
+            ["Egg Biryani",120,true],
+            ["Spl Chicken Biryani",200,true],
+            ["Chicken Muglai Biryani",170,true],
+            ["Prawn Biryani",220,true]
+          ]
+        },
+        {
+          "name": "SHAWARMA",
+          "dishes": [
+            ["Spl Shawarma Plate",160,true],
+            ["Jumbo Shawarma(roll)",120,false],
+            ["Spl Shawarma Roll",130,true],
+            ["Regular Shawarma (roll)",90,true],
+            ["Spl Cheese Shawarma (roll)",140,true],
+            ["Mexican Roll",100,true],
+            ["Jumbo Shawarma(plate)",150,false],
+            ["Regular Shawarma (plate)",120,true],
+            ["Spl Cheese Shawarma Plate",170,true]
+          ]
+        },
+        {
+          "name": "TANDOORI STARTERS",
+          "dishes": [
+            ["Tandoori Chicken (full)",420,true],
+            ["Chicken Shekh Kabab",200,true],
+            ["Tandoori Chicken(qtr)",120,true],
+            ["Paneer Tikka",190,true],
+            ["Tandoori Chicken(half)",220,true],
+            ["Afgani Tandoori Chicken (full)",440,true],
+            ["Afgani Tandoori Chicken(qtr)",140,true],
+            ["Kali Mirch Tikka",210,true],
+            ["Afgani Tandoori Chicken(half)",240,true],
+            ["Malai Tikka",200,true],
+            ["Chicken Tikka",180,true]
+          ]
+        },
+        {
+          "name": "AL-FAHAM",
+          "dishes": [
+            ["Peri Peri Grill(full)",420,true],
+            ["Afgani Bbq",140,true],
+            ["Regular Bbq(full)",420,true],
+            ["Pepper Bbq Quarter",130,true],
+            ["Peri Peri Bbq (qtr)",130,true],
+            ["Alfham (quarter)",120,true],
+            ["Cheese Bbq(half)",250,true],
+            ["Regular Bbq(qtr)",120,true],
+            ["Cheese Bbq(qtr)",150,true],
+            ["Alfham (full)",420,true],
+            ["Honey Garlic Alfham (f)",430,true],
+            ["Grill Chicken(half)",220,true],
+            ["Honey Garlic Alfham(q)",130,true],
+            ["Peri Peri Grill(qtr)",130,true],
+            ["Pepper Bbq Full",420,true],
+            ["Peri Peri Grill(half)",220,true],
+            ["Alfham (half)",220,true],
+            ["Pepper Bbq Half",220,true],
+            ["Cheese Bbq (full)",460,true],
+            ["Afgani Bbq (half)",240,true],
+            ["Afgani Bbq (full)",450,true],
+            ["Peri Peri Bbq(full)",440,true],
+            ["Regular Bbq(half)",220,true],
+            ["Honey Garlic Alfham(h)",230,true],
+            ["Peri Peri Bbq(half)",230,true],
+            ["Grill Chicken(qtr)",120,true],
+            ["Grill Chicken(full)",420,true]
+          ]
+        },
+        {
+          "name": "NON VEG SOUP",
+          "dishes": [
+            ["Chicken Pepper Soup",90,true],
+            ["Hot & Sour Chicken Soup",100,true],
+            ["Manchow Chicken Soup",100,true],
+            ["Mutton Clear Soup",120,true],
+            ["Mutton Pepper Soup",120,true],
+            ["Chicken Clear Soup",90,true]
+          ]
+        },
+        {
+          "name": "VEG SOUP",
+          "dishes": [
+            ["Veg Manchow Soup",90,true],
+            ["Veg Clear Soup",80,true],
+            ["Hot & Sour Veg Soup",90,true],
+            ["Mushroom Pepper Soup",80,true]
+          ]
+        },
+        {
+          "name": "VEG INDIAN GRAVY",
+          "dishes": [
+            ["Paneer Butter Masala",160,true],
+            ["Kadai Mushroom",160,true],
+            ["Mushroom Pepper Masala",160,true],
+            ["Kadai Gobi",160,true],
+            ["Mix Veg Gravy",160,true],
+            ["Gobi Masala",150,true],
+            ["Dal Fry",110,true],
+            ["Kadai Veg",150,true],
+            ["Mushroom Masala",160,true],
+            ["Kadai Paneer",160,true],
+            ["Dal Tadka",120,true],
+            ["Aloo Gobi Masala",150,true]
+          ]
+        },
+        {
+          "name": "COMBO",
+          "dishes": [
+            ["Veg Combo - Butter Roti",170,false],
+            ["Veg Combo - Butter Naan",170,false],
+            ["Family Combo",699,false],
+            ["Non Veg Combo - Butter Roti",199,false],
+            ["Non Veg Thali - Butter Rotti",210,false],
+            ["Veg Thali - Butter Rotti",180,false],
+            ["Non Veg Thali - Butter Naan",210,false],
+            ["Veg Thali - Butter Naan",180,false]
+          ]
+        },
+        {
+          "name": "VEG STARTER",
+          "dishes": [
+            ["Baby Corn Salt & Pepper Dry",160,true],
+            ["Gobi Chilli / Manchurian -gravy",160,true],
+            ["Gobi Salt & Pepper Fry",150,true],
+            ["Mushroom 65",160,true],
+            ["Gobi 65",150,true],
+            ["Baby Corn 65",160,true],
+            ["Gobi Hot & Pepper Fry",160,true],
+            ["Paneer Salt & Pepper Dry",170,true],
+            ["Baby Corn Pepper Dry",160,true],
+            ["Mushroom Salt & Pepper Dry",160,true],
+            ["Paneer Pepper Dry",170,true],
+            ["Paneer Hot & Pepper Dry",180,true],
+            ["Gobi Chilli / Manchurian - Dry",150,true],
+            ["Paneer 65",170,true]
+          ]
+        },
+        {
+          "name": "NON VEG STARTER",
+          "dishes": [
+            ["Karuapula Mutton",260,true],
+            ["Chilli Egg",140,true],
+            ["Chicken Chukka",200,true],
+            ["Lemon Chicken",200,true],
+            ["Crab Lolipop",210,true],
+            ["Lolipop Manchurian",210,true],
+            ["Prawn Chilli Gravy",260,true],
+            ["Hot Garlic Fish Dry",250,true],
+            ["Prawn Chilli Dry",250,true],
+            ["Mutton Chukka",260,true],
+            ["Karuapula Chicken Dry",200,true],
+            ["Prawn 65",230,true],
+            ["Boiled Egg (2 No)",30,true],
+            ["Hot Garlic Chicken Dry",200,true],
+            ["Chicken Lolipop",190,true],
+            ["Dragon Chicken Dry",180,true],
+            ["Al Huda Spl Chicken Roast",210,true],
+            ["Chicken 65",180,true],
+            ["Mutton Pepper Dry",250,true],
+            ["Fish Chilli Gravy",250,true],
+            ["Egg Podimas",70,true],
+            ["Chilli Chicken Gravy",200,true],
+            ["Spl Chicken 65",200,true],
+            ["Karuapula Prawn",240,true],
+            ["Garlic Chicken Dry",200,true],
+            ["Chilli Chicken Dry",190,true],
+            ["Chicken Pepper Dry",190,true],
+            ["Omlet",50,true],
+            ["Fish Chilli Dry",240,true],
+            ["Andhra Chicken Dry",200,true],
+            ["Fish 65",250,true],
+            ["Kavava Pepper Fry",200,true],
+            ["Fish Salt & Pepper",220,true],
+            ["Chicken Manchurian Dry",190,true],
+            ["Garlic Chicken Gravy",210,true],
+            ["Chicken Manchurian Gravy",200,true],
+            ["Prawn Pepper Dry",240,true]
+          ]
+        },
+        {
+          "name": "AL - FAHAM & MANDI",
+          "dishes": [
+            ["Al Faham Mandi(qtr)",230,true],
+            ["Al Huda Spl Mandi(full)",950,true],
+            ["Al Faham Mandi(half)",420,true],
+            ["Grilled Chicken Mandi(half)",420,true],
+            ["Al Huda Spl Mandi(half)",500,true],
+            ["Al Huda Spl Mandi (qtr)",280,true],
+            ["Al Faham Mandi(full)",810,true],
+            ["Plain Mandi",100,true],
+            ["Mutton Mandi(qtr)",290,true],
+            ["Mutton Mandi(half)",560,true],
+            ["Grilled Chicken Mandi(full)",810,true],
+            ["Grilled Chicken Mandi(qtr)",230,true]
+          ]
+        },
+        {
+          "name": "RICE & NOODLES",
+          "dishes": [
+            ["Al Huda Spl Veg Fried Rice",160,true],
+            ["Gobi Noodles",120,true],
+            ["Al Huda Spl Non - Veg Noodles",210,true],
+            ["Mix Veg Noodles",150,true],
+            ["Gobi Fried Rice",120,true],
+            ["Chicken Fried Rice",130,true],
+            ["Mushroom Fried Rice",140,true],
+            ["Plain Rice",70,true],
+            ["Veg Noodles",110,true],
+            ["Chicken Noodles",130,true],
+            ["Mutton Fried Rice",190,true],
+            ["Paneer Noodles",130,true],
+            ["Veg Fried Rice",110,true],
+            ["Prawn 🦐 Noodles",180,true],
+            ["Al Huda Spl Non-veg Fried Rice",210,true],
+            ["Veg Pulao",150,true],
+            ["Mix Non - Veg Noodles",200,true],
+            ["Mix Veg Fried Rice",150,true],
+            ["Mutton Noodles",190,true],
+            ["Mix Non-veg Fried Rice",200,true],
+            ["Paneer Fried Rice",130,true],
+            ["Ghee Rice",120,true],
+            ["Mushroom Noodles",140,true],
+            ["Egg Fried Rice",120,true],
+            ["Jeera Rice",100,true],
+            ["Egg 🥚 Noodles",120,true],
+            ["Prawn Fried Rice",180,true],
+            ["Al Huda Spl Veg Noodles",160,true]
+          ]
+        },
+        {
+          "name": "Recommended",
+          "dishes": [
+            ["Chole Bhature",120,false],
+            ["Amritsari Lassi",80,true]
+          ]
+        },
+        {
+          "name": "NON VEG INDIAN GRAVY",
+          "dishes": [
+            ["Prawn Masala",240,true],
+            ["Malabar Chicken",210,true],
+            ["Mutton Masala",270,true],
+            ["Punjabi Chicken Masala",210,true],
+            ["Haydrabadi Mutton Masala",280,true],
+            ["Chicken Muglai",210,true],
+            ["Prawn Pepper Masala",240,true],
+            ["Mutton Chettinad Masala",280,true],
+            ["Malabar Mutton",280,true],
+            ["Kanava Chetinadu",220,true],
+            ["Fish Masala",230,true],
+            ["Chicken Chettinad Masala",200,true],
+            ["Butter Chicken Masala",200,true],
+            ["Kadai Mutton",280,true],
+            ["Kanava Pepper Masala",210,true],
+            ["Chicken Masala",180,true],
+            ["Mutton Pepper Masala",280,true],
+            ["Pepper Chicken Masala",190,true],
+            ["Andra Chicken Masala",200,true],
+            ["Egg Masala",120,true],
+            ["Prawn Chetinadu",260,true],
+            ["Haydrabadi Chicken Masala",210,true],
+            ["Egg Keema",130,true],
+            ["Kadai Chicken",200,true]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ARAB KITCHEN",
+      "cuisine": "Walk-in Street",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1786611300659",
+      "categories": [
+        {
+          "name": "COMBO BIRYANI",
+          "dishes": [
+            ["Bbq + Biryani + Coke/sprite",270,true],
+            ["Mutton Biryani + Coke/sprite",370,false],
+            ["Tandoori + Biryan+ Coke/sprite",270,true]
+          ]
+        },
+        {
+          "name": "KEBAB",
+          "dishes": [
+            ["Tangri Kebab (3pcs)",220,true],
+            ["Seekh Kebab",230,true]
+          ]
+        },
+        {
+          "name": "NON-VEG STARTERS",
+          "dishes": [
+            ["Chicken Tikka",220,true],
+            ["Dragon Chicken...",220,true],
+            ["Chilly Egg",170,true],
+            ["Chicken 65",180,true],
+            ["Ginger Chicken",200,true],
+            ["Chicken Manchurian",210,true],
+            ["Crab Lollipop",240,true],
+            ["Chicken Lollipop",220,true],
+            ["Garlic Chicken",200,true],
+            ["Chilly Prawn",300,true],
+            ["Chilly Chicken",190,true],
+            ["Fish Finger",280,true],
+            ["Honey Chicken",220,true]
+          ]
+        },
+        {
+          "name": "SHAWARMA",
+          "dishes": [
+            ["Mexican Shawarma Plate",180,true],
+            ["Special Shawarma Roll",190,true],
+            ["Chicken Shawarma Plate",150,true],
+            ["Special Shawarma Plate",200,true],
+            ["Mexican Shawarma Roll",160,true],
+            ["Chicken Shawarma Roll",130,true]
+          ]
+        },
+        {
+          "name": "RICE - NON VEG",
+          "dishes": [
+            ["Chicken Fried Rice",150,true],
+            ["Mixed Schezwan Chicken Rice",200,true],
+            ["Chicken Schezwan Rice",170,true],
+            ["Egg Fried Rice",140,true],
+            ["Mixed Chicken Rice",190,true]
+          ]
+        },
+        {
+          "name": "BIRYANI",
+          "dishes": [
+            ["Mutton Biryani",320,true],
+            ["Egg Biryani",140,true],
+            ["Chicken Biryani",180,true],
+            ["Chicken 65 Biryani",200,true],
+            ["Plain Biryani",130,true]
+          ]
+        },
+        {
+          "name": "NOODLES - NON VEG",
+          "dishes": [
+            ["Mixed Schezwan Noodles",220,true],
+            ["Chicken Schezwan Noodles",180,true],
+            ["Egg Noodles",150,true],
+            ["Chicken Noodles",170,true],
+            ["Mixed Chicken Noodles",210,true]
+          ]
+        },
+        {
+          "name": "BBQ/ TANDOORI/ GRILL",
+          "dishes": [
+            ["Grill Chicken F",530,true],
+            ["Tandoori Chicken H",310,true],
+            ["Bbq Chicken H",310,true],
+            ["Grill Chicken Q",180,true],
+            ["Al-faham Chicken F",530,true],
+            ["Pepper Bbq Chicken Q",180,true],
+            ["Al-faham Chicken H",310,true],
+            ["Al-faham Chicken Q",180,true],
+            ["Pepper Bbq Chicken F",530,true],
+            ["Tandoori Chicken Q",180,true],
+            ["Bbq Chicken Q",180,true],
+            ["Tandoori Chicken F",520,true],
+            ["Pepper Bbq Chicken H",310,true],
+            ["Grill Chicken H",310,true],
+            ["Bbq Chicken F",530,true],
+            ["Tandoori Wings 6pcs",240,true]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BANANA LEAF",
+      "cuisine": "Multi Cuisine",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1769238839791",
+      "categories": [
+        {
+          "name": "MAIN COURSE - INDIAN, CHINESE (CHICKEN)",
+          "dishes": [
+            ["Chicken Kadai",270,true],
+            ["Chicken Manchurian",280,true],
+            ["Pepper Chicken Masala",260,true],
+            ["Chicken Tikka Masala",280,true],
+            ["Chicken Masala",240,true],
+            ["Chicken Rogan Josh.",270,true],
+            ["Hyderabadi Chicken Curry",280,true],
+            ["Garlic Chicken",280,true],
+            ["Chicken Mughlai",300,true],
+            ["Chicken Kolhapuri",290,true],
+            ["Chilli Chicken",280,true],
+            ["Andhra Chicken Curry",280,true],
+            ["Malabar Chicken Kurma",270,true],
+            ["Butter Chicken Masala",260,true],
+            ["Malai Chicken Curry",300,true],
+            ["Schezwan Chicken Gravy.",290,true],
+            ["Chicken Chettinadu.",260,true]
+          ]
+        },
+        {
+          "name": "FRUIT SALAD S",
+          "dishes": [
+            ["Sassy Violet",90,true],
+            ["Vade Garden",80,true],
+            ["Bright Fine",80,true],
+            ["Honey Mustard",95,true],
+            ["African Forest",90,true]
+          ]
+        },
+        {
+          "name": "KOREAN SPECIALS",
+          "dishes": [
+            ["Korean Paneer",220,true],
+            ["Korean Fried Chicken",260,true],
+            ["Korean Chicken Popcorn",260,true],
+            ["Korean Mushroom",220,true],
+            ["Korean Glazed Chicken Drums.",270,true],
+            ["Korean Gobi",210,true],
+            ["Korean Spicy Chicken Wings",270,true]
+          ]
+        },
+        {
+          "name": "CHARCOAL SPECIAL (BBQ & TANDOORI)",
+          "dishes": [
+            ["Kanthari Alfahm Chicken( Full)",540,true],
+            ["Al-faham Chicken. (full)",500,true],
+            ["Grilled Chicken (shawaya) (half)",260,true],
+            ["Peri Peri Grilled Chicken (full)",520,true],
+            ["Pepper Bbq Chicken. (half)",280,true],
+            ["Honey Garlic Al-faham Chicken (quarter)",190,true],
+            ["Grilled Chicken (shawaya ) (quarter)",170,true],
+            ["Peri Peri Bbq Chicken (full)",540,true],
+            ["Peri Peri Grilled Chicke (half)",280,true],
+            ["Pepper Bbq Chicken.(full)",520,true],
+            ["Tandoori Chicken. (full)",480,true],
+            ["Honey Garlic Al-faham Chicken (full)",540,true],
+            ["Mexican Bbq Chicken( Full)",520,true],
+            ["Al-faham Chicken.( Half)",270,true],
+            ["Mexican Bbq Chicken (quarter)",180,true],
+            ["Mexican Bbq Chicken( Half)",280,true],
+            ["Tandoori Chicken.( Quarter)",170,true],
+            ["Grilled Chicken (shawaya Full)",480,true],
+            ["Cheese & Cashew Bbq Chicken (half )",300,true],
+            ["Peri Peri Bbq Chicken (half)",290,true],
+            ["Cheese & Cashew Bbq Chicken ( Quarters)",190,true],
+            ["Al-faham Chicken. (quarter )",170,true],
+            ["Honey Garlic Al-faham Chicken (half)",290,true],
+            ["Pepper Bbq Chicken.(quarter)",180,true],
+            ["Tandoori Chicken. (half)",260,true],
+            ["Cheese & Cashew Bbq Chicken (full)",560,true],
+            ["Kanthari Alfahm Chicken (half)",290,true],
+            ["Kanthari Alfahm Chicken( Quarter)",190,true],
+            ["Peri Peri Bbq Chicken(quarter)",190,true]
+          ]
+        },
+        {
+          "name": "FALOODA",
+          "dishes": [
+            ["Marine Dilkush",140,true],
+            ["Banana Leaf Spl. Falooda",190,true],
+            ["Regel Jewel",130,true],
+            ["Cold Deck",150,true],
+            ["Morning Fresh",130,true],
+            ["Fleecy Hike",130,true],
+            ["Gipcy Queen",120,true],
+            ["Cold Punch",110,true],
+            ["Maxims Bruf",120,true],
+            ["Snow Rock",220,true]
+          ]
+        },
+        {
+          "name": "STARTERS",
+          "dishes": [
+            ["Veg Chopsey.",200,true],
+            ["Prawn Pepper Roast",280,true],
+            ["Chicken Kondattam (dry)",250,true],
+            ["American Chicken( Half)",240,true],
+            ["Mutton Chukka",320,true],
+            ["Peri Peri Chicken 65",260,true],
+            ["Crab Lollypop",260,true],
+            ["Hyderabad Mutton Chukka",350,true],
+            ["Omelette",50,true],
+            ["Lemon Roasted Pepper Chicken",230,true],
+            ["Andhra Chicken 65",240,true],
+            ["Fish Finger",260,true],
+            ["Dragon Chicken",230,true],
+            ["Chinese Chicken Lollypop",250,true],
+            ["Paneer Finger",240,true],
+            ["Hot Pepper Mushroom",200,true],
+            ["Black Pepper Chicken",230,true],
+            ["Madurai Western Chicken",250,true],
+            ["Egg Pepper Roast",160,true],
+            ["Crispy Paneer Nuggets-",240,true],
+            ["Chicken Butter Fry",240,true],
+            ["American Mixed Chopsey",280,true],
+            ["Gobi 65 / Mushroom 65",180,true],
+            ["Fish 65",260,true],
+            ["Kerala Chicken Dry",250,true],
+            ["Spicy Chicken Chukka",240,true],
+            ["Prawn Chukka",290,true],
+            ["Egg Bhurji (podimas).",90,true],
+            ["Boneless Chicken 65",220,true],
+            ["Aloo Jeera",160,true],
+            ["Paneer Bhurji",220,true],
+            ["Peri Peri Chicken Lollipop",270,true],
+            ["Baby Corn 65 / Paneer 65",180,true],
+            ["Baby Corn Fry",200,true],
+            ["Mutton Pepper Fry.",320,true],
+            ["Chicken Lollipop",230,true],
+            ["Dragon Finger",280,true],
+            ["Drumstick Of Heaven",260,true],
+            ["Boiled Egg (2no's)",30,true],
+            ["Prawn 65",280,true],
+            ["Dragon Cauliflower",200,true],
+            ["Chicken Ghee Fry",250,true],
+            ["Fish Pepper Fry",270,true],
+            ["Spicy Mutton Chukka",340,true],
+            ["Baby Corn Fingers",220,true],
+            ["Dragon Prawns.",300,true]
+          ]
+        },
+        {
+          "name": "SCOOPS",
+          "dishes": [
+            ["Chocolate",75,true],
+            ["Coffee",85,true],
+            ["Spanish Delite",85,true],
+            ["Apricot",90,true],
+            ["Strawberry",70,true],
+            ["Orange",75,true],
+            ["Kaser Pista",90,true],
+            ["Mango",75,true],
+            ["Butter Scotch",80,true],
+            ["Black Currant",85,true],
+            ["Pine Apple",75,true],
+            ["Fig & Honey",90,true],
+            ["Vanilla",70,true],
+            ["Pista Green",75,true],
+            ["Kulfi",90,true]
+          ]
+        },
+        {
+          "name": "MAIN COURSE - INDIAN, CHINESE (PRAWNS)",
+          "dishes": [
+            ["Ginger Prawn.",330,true],
+            ["Prawn Chettinadu",330,true],
+            ["Prawn Masala",319,true],
+            ["Malai Prawn Gravy",340,true],
+            ["Garlic Prawn",330,true],
+            ["Prawn Pepper Masala",320,true],
+            ["Prawn Chilli",330,true],
+            ["Prawn Manchurian",330,true],
+            ["Prawn Goa Curry",340,true],
+            ["Prawn Kadai",320,true]
+          ]
+        },
+        {
+          "name": "MANDI",
+          "dishes": [
+            ["Grilled Chicken (shawaya) Mandi.",230,true],
+            ["Alfahm Mandi",900,true],
+            ["Grilled Chicken (shawaya) Mandi.",880,true],
+            ["Peri Peri Bbq Mandi.",480,true],
+            ["Peri Peri Bbq Mandi.",250,true],
+            ["Grilled Chicken (shawaya) Mandi.",440,true],
+            ["Alfahm Mandi",240,true],
+            ["Alfahm Mandi",450,true],
+            ["Peri Peri Bbq Mandi.",960,true]
+          ]
+        },
+        {
+          "name": "MAIN COURSE - INDIAN, CHINESE  VEG",
+          "dishes": [
+            ["Mushroom Masala",210,true],
+            ["Mushroom Kadai Masala",220,true],
+            ["Mushroom Chilly",230,true],
+            ["Mushroom Chettinad",220,true],
+            ["Paneer Kadai Masala",220,true],
+            ["Shahi Paneer.",230,true],
+            ["Baby Corn Chilly.",230,true],
+            ["Paneer Manchurian",230,true],
+            ["Dal Tadka",180,true],
+            ["Mixed Veg Kuruma",220,true],
+            ["Gobi Chilly.",230,true],
+            ["Gobi Manchurian",230,true],
+            ["Baby Corn Masala.",230,true],
+            ["Paneer Butter Masala",220,true],
+            ["Aloo Gobi Masala",220,true],
+            ["Veg Kadai",210,true],
+            ["Gobi Butter Masala",220,true],
+            ["Mushroom Manchurian",230,true],
+            ["Baby Corn Manchurian",230,true],
+            ["Paneer Chilly",230,true],
+            ["Mushroom Pepper Masala",220,true],
+            ["Mushroom Paneer Masala",230,true],
+            ["Paneer Tikka Masala",230,true],
+            ["Dal Fry",170,true]
+          ]
+        },
+        {
+          "name": "MAIN COURSE - INDIAN, CHINESE(MUTTON)",
+          "dishes": [
+            ["Mutton Masala",350,true],
+            ["Mutton Kolhapuri",370,true],
+            ["Mutton Chettinad",360,true],
+            ["Mutton Rogan Josh",360,true],
+            ["Garlic Mutton",360,true],
+            ["Hyderabadi Mutton Curry",370,true],
+            ["Mutton Manchurian",360,true],
+            ["Malabar Mutton Kurma",370,true],
+            ["Ginger Mutton",360,true],
+            ["Mutton Chilli",360,true],
+            ["Malai Mutton Curry",380,true],
+            ["Mutton Pepper Masala",360,true],
+            ["Mutton Kadai",360,true]
+          ]
+        },
+        {
+          "name": "SHAWARMA",
+          "dishes": [
+            ["Cheese Chicken Shawarma Plate (jumbo)",210,true],
+            ["Chicken Shawarma Plate (jumbo)",190,true],
+            ["Cheese Chicken Shawarma Plate (special)",190,true],
+            ["Chicken Shawarma Roll (special)",130,true],
+            ["Chicken Shawarma Plate (special)",170,true],
+            ["Chicken Shawarma Plate (regular)",130,true],
+            ["Chicken Shawarma Paratha Roll( Regular)",140,true],
+            ["Chicken Shawarma Paratha Roll (special)",170,true],
+            ["Cheese Chicken Shawarma Roll (regular)",130,true],
+            ["Chicken Shawarma Roll Regular",90,true],
+            ["Cheese Chicken Shawarma Plate",160,true],
+            ["Chicken Shawarma Roll( Jumbo)",150,true],
+            ["Cheese Chicken Shawarma Roll",180,true]
+          ]
+        },
+        {
+          "name": "FRESH JUICE",
+          "dishes": [
+            ["Ginger Lime",40,true],
+            ["Mango",80,true],
+            ["Pineapple Lime",45,true],
+            ["Mint Lime",45,true],
+            ["Musambi",70,true],
+            ["Special Lime",45,true],
+            ["Orange",80,true],
+            ["Watermelon",70,true],
+            ["Pineapple",70,true],
+            ["Lime Soda",45,true],
+            ["Lemon Lime",35,true],
+            ["Apple",80,true],
+            ["Pomegranate",80,true],
+            ["Dark Lime",60,true]
+          ]
+        },
+        {
+          "name": "COOL DRINKS",
+          "dishes": [
+            ["Sprite",40,true],
+            ["Coke",50,true],
+            ["Arabian Grape",130,true],
+            ["Goli Soda",40,true]
+          ]
+        },
+        {
+          "name": "COCKTAIL SHAKES",
+          "dishes": [
+            ["Greek Guiness",110,true],
+            ["Venizuela Knight",110,true],
+            ["Canadian Gritty",110,true]
+          ]
+        },
+        {
+          "name": "COOL SHAKES",
+          "dishes": [
+            ["Carlsberg Dash (butterscotch)",95,true],
+            ["Brozy Sizzle (black Currant",95,true],
+            ["Vandeep Wind (kulfi)",100,true],
+            ["Wintage Brown(coffee)",95,true],
+            ["Bonny Trail(chocolate)",95,true],
+            ["Honey Comb (fig & Honey)",100,true],
+            ["Cheerful Cherry(strawberry)",90,true],
+            ["Lucid Dream (pine Apple)",95,true],
+            ["White Cream (vanilla)",90,true],
+            ["Green Magic (pista)",95,true],
+            ["Mango Mood (mango)",95,true],
+            ["Fairy Cruz (orange)",95,true]
+          ]
+        },
+        {
+          "name": "BREADS",
+          "dishes": [
+            ["Chapathi Buter).",25,false],
+            ["Naan Pain",40,true],
+            ["Kothu Parotha Mutton",250,false],
+            ["Tandoori Wheat Parotha",50,true],
+            ["Masala Kulcha",90,true],
+            ["Naan Garlic",70,true],
+            ["Kothu Parotha Paneer",150,false],
+            ["Naaan Butter",45,true],
+            ["Ceylon Paratha Chicken",200,false],
+            ["Cheese Naan",80,true],
+            ["Pain Kulcha",70,true],
+            ["Kothu Parotha (egg",150,true],
+            ["Stuffed Kulcha Chicken",100,true],
+            ["Ceylon Paratha Mutton",250,false],
+            ["Ceylon Paratha Egg",170,false],
+            ["Stuffed Kulcha Paneer",90,true],
+            ["Aloo Kulcha",90,true],
+            ["Kerala Parotha",20,true],
+            ["Kothu Parotha Mushroom",150,false],
+            ["Aloo Porotta",90,true],
+            ["Kothu Parotha Veg",110,false],
+            ["Kuboos",20,false],
+            ["Roti Butter",40,true],
+            ["Kothu Parotha (chicken",180,true],
+            ["Chapathi (plain)",20,true],
+            ["Roti",35,true],
+            ["Egg Parotha",90,true]
+          ]
+        },
+        {
+          "name": "RICE & NOODLES",
+          "dishes": [
+            ["Mushroom Fried Rice Reg",160,true],
+            ["Mutton Fried Rice Szwn",240,true],
+            ["Gobi Noodles Szwn",180,true],
+            ["Chicken 65 Noodles Reg",200,true],
+            ["Paneer Noodles Szwn",180,true],
+            ["Mixed Noodles Szwn",240,true],
+            ["Mixed Noodles Reg",220,true],
+            ["Egg Noodles Szwn",170,true],
+            ["Steam Rice Basmati",100,true],
+            ["Paneer Fried Rice Reg",160,true],
+            ["Mushroom Pulao",160,true],
+            ["Chicken 65 Rice Reg",200,true],
+            ["Egg Fried Rice Reg",150,true],
+            ["Mixed Fried Rice Reg",220,true],
+            ["Chiken Fried Rice Reg",160,true],
+            ["Paneer Noodles Reg",160,true],
+            ["Fish Noodles Szwn",220,true],
+            ["Mixed Veg Fried Rice Regular",190,true],
+            ["Mushroom Noodles Reg",160,true],
+            ["Veg Fried Rice Regular",140,true],
+            ["Fish Fried Rice Reg",200,true],
+            ["Egg Noodles Reg",150,true],
+            ["Mutton Fried Rice Reg",220,true],
+            ["Chicken Fried Rice Szwn",180,true],
+            ["Mushroom Fried Rice Szwn",180,true],
+            ["Chicken 65 Rice Szwn",220,true],
+            ["Paneer Fried Rice Szwn",180,true],
+            ["Fish Noodles Reg",200,true],
+            ["Mushroom Noodles Szwn",180,true],
+            ["Mutton Noodles Reg",220,true],
+            ["Gobi Noodles Reg",160,true],
+            ["Mixed Fried Rice",240,true],
+            ["Chicken 65 Noodles Szwn",220,true],
+            ["Mixed Veg Fried Rice Szwn",210,true],
+            ["Veg Pulao",150,true],
+            ["Egg Fried Rice Szwn",170,true],
+            ["Prawn Noodles Reg",200,true],
+            ["Ghee Rice",130,true],
+            ["Chiken Fried Rice Szwn",180,true],
+            ["Veg Noodles Reg",140,true],
+            ["Fish Fried Rice Szwn",220,true],
+            ["Chicken Fried Rice Reg",160,true],
+            ["Veg Fried Rice Szwn",160,true],
+            ["Prawn Fried Rice Reg",200,true],
+            ["Mixed Veg Noodles Reg",190,true],
+            ["Mutton Noodles Szwn",240,true],
+            ["Prawn Fried Rice Szwn",220,true],
+            ["Mixed Veg Noodles Szwn",210,true],
+            ["Prawn Noodles Szwn",220,true],
+            ["Jeera Rice.",130,true],
+            ["Kashmiri Pulao",170,true],
+            ["Gobi Fried Rice Reg",160,true],
+            ["Veg Noodles Szwn",160,true],
+            ["Gobi Fried Rice Szwn",180,true]
+          ]
+        },
+        {
+          "name": "SALADS",
+          "dishes": [
+            ["Green Salad (veg)",80,true]
+          ]
+        },
+        {
+          "name": "DOSA",
+          "dishes": [
+            ["Egg Dosa.",90,true],
+            ["Onion Dosa (plain)",80,true],
+            ["Mutton Kari Dosa",220,true],
+            ["Plain Dosa",70,true],
+            ["Manchurian Dosa( Gobi)",170,true],
+            ["Butter Dosa",90,true],
+            ["Kol Dosa - 2 No's (plain",70,true],
+            ["Ghee Roast Dosa",100,true],
+            ["Uthappam(onion)",85,true],
+            ["Dragon Chicken Dosa",190,true],
+            ["Kol Dosa - 2 No's Podi",80,true],
+            ["Carrot Dosa",80,true],
+            ["Uthappam (plain)",65,true],
+            ["Chicken Kari Dosa",180,true],
+            ["Manchurian Dosa (chicken )",190,true],
+            ["Onion Dosa( Podi)",90,true],
+            ["Podi Dosa",80,true],
+            ["Uthappam (podi)",75,true],
+            ["Cheese Dosa",90,true],
+            ["Prawn Kari Dosa",200,true]
+          ]
+        },
+        {
+          "name": "SOUPS",
+          "dishes": [
+            ["Mutton Praya Soup",170,true],
+            ["Tomato Soup",110,true],
+            ["Sweet Corn Veg Soup",130,true],
+            ["Hot &sour Veg Soup",120,true],
+            ["Sweet Corn Mutton Soup",170,true],
+            ["Cream Of Veg Soup",130,true],
+            ["Seafood Soup",170,true],
+            ["Hot & Sour Mushroom Soup",130,true],
+            ["Hot&sour Mutton Soup",160,true],
+            ["Cream Of Mutton Soup",170,true],
+            ["Sweet Corn Chiken Soup",140,true],
+            ["Cream Of Chiken Soup",140,true]
+          ]
+        },
+        {
+          "name": "KIZHI SPECIALS",
+          "dishes": [
+            ["Chicken Kizhi Paratha",190,true],
+            ["Mutton Kizhi Paratha.",275,true]
+          ]
+        },
+        {
+          "name": "SUNDAES",
+          "dishes": [
+            ["Wanton Choice",210,true],
+            ["Black Lady",130,true],
+            ["Nut Cascade",190,true],
+            ["Mine Shaft",120,true],
+            ["Brown Spider",140,true],
+            ["Sparrow Wave",130,true],
+            ["Old Colin",160,true],
+            ["Young Berry",140,true],
+            ["Hot Chocolate Fudge",120,true],
+            ["Caramel Splendour",160,true],
+            ["Sandy Sugar",130,true],
+            ["Shocking Saint",190,true],
+            ["Port Delight",120,true],
+            ["Weng Forest",160,true],
+            ["Italian Holly",140,true],
+            ["Wimbledon Delight",110,true],
+            ["Melbourne Draga",120,true],
+            ["Brazen Choco",120,true],
+            ["Fiery Frolic",160,true],
+            ["Rocky Life",160,true],
+            ["Black Stalion",160,true],
+            ["Gun Boat",120,true],
+            ["Blossom Tint",140,true],
+            ["Pakistan Fizz",140,true]
+          ]
+        },
+        {
+          "name": "MAIN COURSE - INDIAN, CHINESE EGG",
+          "dishes": [
+            ["Egg Pepper Masala",200,true],
+            ["Egg Kurma",200,true],
+            ["Egg Manchurian",220,true],
+            ["Egg Chily.",220,true],
+            ["Egg Masala",190,true],
+            ["Egg 🥚 Butter Masala",210,true]
+          ]
+        },
+        {
+          "name": "MAIN COURSE - INDIAN, CHINESE( FISH)",
+          "dishes": [
+            ["Garlic Fish",330,true],
+            ["Fish Manchurian",330,true],
+            ["Fish Chilli",330,true],
+            ["Fish Goa Curry",340,true],
+            ["Fish Masala",310,true],
+            ["Fish Pepper Masala",320,true],
+            ["Kerala Fish Curry",330,true],
+            ["Fish Tikka Masala",340,true],
+            ["Fish Chettinad",320,true],
+            ["Ginger Fish",330,true],
+            ["Fish Kadai",320,true]
+          ]
+        },
+        {
+          "name": "FRUIT SHAKES",
+          "dishes": [
+            ["Oreo Milk Shake",90,true],
+            ["Dry Fruit Shake",100,true],
+            ["Date Shake",90,true],
+            ["Kit Kat Milk Shake",90,true],
+            ["Apple Shake",90,true]
+          ]
+        },
+        {
+          "name": "BIRIYANI",
+          "dishes": [
+            ["Grilled Chicken Biryani",250,false],
+            ["Mutton Dum Biriyani",320,false],
+            ["Malabar Mushroom Biriyani",170,false],
+            ["Mutton Dum Biriyani (6 Perso",1950,false],
+            ["Chiken Dum Biriyani",170,true],
+            ["Fish 65 Biriyani",270,false],
+            ["Barbecue Chicken Biriyani",260,false],
+            ["Biriyani Rice (non Veg)",130,false],
+            ["Malabar Paneer Biriyani",170,false],
+            ["Thalassery Chicken Biriyani",170,true],
+            ["Egg Dum Biriyani",150,false],
+            ["Malabar Fish Biriyani",270,false],
+            ["Chicken 65 Biriyani",220,true],
+            ["Chicken Dum Biriyani (6 Person)",1050,false],
+            ["Malabar Mutton Biriyani.",320,false],
+            ["Malabar Veg Biriyani",140,true],
+            ["Tandoori Chicken Biriyani",250,false],
+            ["Prawn 65 Biryani",270,false],
+            ["Malabar Prawn Biriyani.",280,false],
+            ["Mutton Chukka Biriyani",340,false]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BIHARI BOJANALAYA",
+      "cuisine": "North Indian",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1769240915373",
+      "categories": [
+        {
+          "name": "BREAKFAST",
+          "dishes": [
+            ["Puri (2 Pieces) + Sabji",20,false],
+            ["Gulab Jamun",15,false],
+            ["Kachori",10,false],
+            ["Samosa",10,false],
+            ["Jalebi",300,false],
+            ["Samosa Chaat",40,false]
+          ]
+        },
+        {
+          "name": "RICE & SIDES",
+          "dishes": [
+            ["Veg Biryani",70,false],
+            ["Plain Rice",40,true],
+            ["Salad",40,true],
+            ["Jeera Rice",70,true],
+            ["Fried Rice",80,true],
+            ["Papad",20,true],
+            ["Veg Pulao",70,true],
+            ["Raita",30,true],
+            ["Matar Pulao",70,true]
+          ]
+        },
+        {
+          "name": "ROTI / PARATHA",
+          "dishes": [
+            ["Pyaz Paratha",40,true],
+            ["Aaloo Paratha",40,true],
+            ["Gobi Paratha",40,true],
+            ["Tawa Roti (plain)",13,true],
+            ["Paneer Paratha",55,true],
+            ["Sattu Paratha",40,true],
+            ["Tawa Roti (butter)",15,true],
+            ["Plain Paratha",25,true]
+          ]
+        },
+        {
+          "name": "VEG THALI",
+          "dishes": [
+            ["Veg Thali Meal",100,true]
+          ]
+        },
+        {
+          "name": "VEG GRAVY",
+          "dishes": [
+            ["Mix Veg",90,true],
+            ["Aaloo Gobi",90,true],
+            ["Dal Makhani",90,true],
+            ["Malai Kofta",110,true],
+            ["Baigan Bharta",100,true],
+            ["Matar Mushroom",120,true],
+            ["Palak Paneer",120,true],
+            ["Dam Aaloo",80,true],
+            ["Aaloo Jeera",80,true],
+            ["Paneer Butter Masala",130,true],
+            ["Kadhai Paneer",120,true],
+            ["Matar Paneer",120,true],
+            ["Shahi Paneer",120,true],
+            ["Chana Masala",80,true],
+            ["Aaloo Palak",90,true],
+            ["Dal Fry",60,true],
+            ["Aaloo Mutter",80,true],
+            ["Rajma Chawal",90,false]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DUBAI",
+      "cuisine": "Multicuisine",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1769332612149",
+      "categories": [
+        {
+          "name": "MANDHI",
+          "dishes": [
+            ["Full Mandhi Normal",700,true],
+            ["Full Beef Mandhi",870,true],
+            ["Full Alfaham Mandhi",750,true],
+            ["Chicken Mandhi",180,true],
+            ["Thandoori Mandhi",190,true],
+            ["Beef Mandhi",220,true],
+            ["Full Tandoori Mandhi",710,true],
+            ["Peri Peri Mandhi",200,true],
+            ["Alfaham Mandhi",190,true],
+            ["Fish Mandhi Half",220,true]
+          ]
+        },
+        {
+          "name": "FISH",
+          "dishes": [
+            ["Kanava Fry",180,true],
+            ["Prawn Masala",220,true],
+            ["Kanava Rost",180,true],
+            ["Prawn Rost",200,true],
+            ["Fish Fry Slice",150,true],
+            ["Prawn Fry",200,true],
+            ["Prawn 65",220,true],
+            ["Prawn Curry",200,true]
+          ]
+        },
+        {
+          "name": "WHITE RICE",
+          "dishes": [
+            ["White Rice Chicken Curry",160,true],
+            ["White Rice Gobi Masala",170,true],
+            ["White Paneer Masala",170,true],
+            ["White Rice-mushroom Masala",170,true],
+            ["White Rice Beef Curry",170,true]
+          ]
+        },
+        {
+          "name": "BREAD ITEMS",
+          "dishes": [
+            ["Garlic Roti",40,true],
+            ["Garlic Nan",40,true],
+            ["Paneer Kulcha",50,true],
+            ["Butter Nan",30,true],
+            ["Malabar Porotta",20,true],
+            ["Garlic Kulcha",50,true],
+            ["Plain Nan",20,true],
+            ["Rotti",20,true],
+            ["Chilly Poratta",140,true],
+            ["Chappathi",20,true],
+            ["Butter Rotti",30,true]
+          ]
+        },
+        {
+          "name": "VEG CURRY",
+          "dishes": [
+            ["Mushroom Chilly",150,true],
+            ["Paneer Chettinad",160,true],
+            ["Mushroom Curry",140,true],
+            ["Gobi Chilly",150,true],
+            ["Mushroom Majoori",150,true],
+            ["Gobi Manjoori",150,true],
+            ["Kadai Gobi Masala",160,true],
+            ["Kadai Paneer",160,true],
+            ["Gobi Masala",140,true],
+            ["Paneer Hydrabadi",160,true],
+            ["Paneer Chilly",150,true],
+            ["Paneer Butter Masala",160,true],
+            ["Mushroom Chettinad",160,true],
+            ["Gobi Chettinad",160,true]
+          ]
+        },
+        {
+          "name": "TANDOORI",
+          "dishes": [
+            ["Kandhari Alfaham Half",240,false],
+            ["Peri Peri Alfaham Half",240,true],
+            ["Tandoori Chicken Quarter",120,true],
+            ["Alfaham Chicken Quarter",120,true],
+            ["Pepper Alfaham Quarter",120,true],
+            ["Peri Peri Alfaham Quarter",130,true],
+            ["Pepper Alfaham Full",420,true],
+            ["Peri Peri Alfaham Full",440,true],
+            ["Kandhari Alfaham Full",440,false],
+            ["Pepper Alfaham Half",220,true],
+            ["Alfaham Chicken Half",220,true],
+            ["Tandoori Chicken Full",400,true],
+            ["Kandhari Alfaham Quarter",130,false],
+            ["Alfaham Chicken Full",420,true],
+            ["Tandoori Chicken Half",200,true]
+          ]
+        },
+        {
+          "name": "VEG STARTERS",
+          "dishes": [
+            ["Gobi Rost",140,true],
+            ["Gobi 65",140,true],
+            ["Paneer Fry",140,true],
+            ["Mushroom Rost",140,true],
+            ["Paneer Rost",140,true],
+            ["Mushroom Fry",140,true],
+            ["Gobi Fry",140,true],
+            ["Paneer 65",140,true],
+            ["Mushroom 65",130,true]
+          ]
+        },
+        {
+          "name": "EGG ITEMS",
+          "dishes": [
+            ["Egg Kalakki",30,true],
+            ["Boild Egg",10,true],
+            ["Omelette",30,true],
+            ["Egg Masala",120,true],
+            ["Half Boil",15,true],
+            ["Egg Butter Masala",160,true],
+            ["Egg Mahjoori",150,true],
+            ["Egg Curry",100,true],
+            ["Egg Chilli",140,true],
+            ["Egg Pepper Masala",150,true]
+          ]
+        },
+        {
+          "name": "STARTERS NON VEG",
+          "dishes": [
+            ["Chicken Rost Q",150,true],
+            ["Chicken Kondattam H",350,true],
+            ["Chicken Rost F",580,true],
+            ["Chicken Kondattam F",580,true],
+            ["Chicken 65 F",580,true],
+            ["Dragon Chicken F",580,true],
+            ["Dragon Chicken Q",170,true],
+            ["Chicken 65 Q",150,true],
+            ["Dragon Chicken H",300,true],
+            ["Chicken Kondattam Q",180,true],
+            ["Chicken 65 H",300,true],
+            ["Chicken Rost H",300,true]
+          ]
+        },
+        {
+          "name": "BIRIYANI",
+          "dishes": [
+            ["Mashroom Biriyani",150,true],
+            ["Gopi 65 Biriyani",150,true],
+            ["Fish Biriyani",180,true],
+            ["Paneer Biriyani",150,true],
+            ["Thalasseri Chicken Biriyani",140,true],
+            ["Basmati Chicken 65 Biriyani",180,true],
+            ["Thalassery Fry Biriyani",170,true],
+            ["Veg Biriyan",120,true],
+            ["Basmati Chicken Fry Biriyani",170,true],
+            ["Beef Biriyani",150,true],
+            ["Basmati Chicken Biriyani",140,true],
+            ["Thalassery 65 Biriyani",180,true],
+            ["Egg Biriyani",100,true],
+            ["Prawn Biriyani",220,true],
+            ["Chicken Chilly Biriyani",220,true],
+            ["Tandoori Biriyani",180,true],
+            ["Alfaham Biriyani",180,true]
+          ]
+        },
+        {
+          "name": "FRIED RICE & NOODLES",
+          "dishes": [
+            ["Ghee Rice",100,true],
+            ["Mix Rice",240,true],
+            ["S/w Rice",140,true],
+            ["Egg Rice",100,true],
+            ["Prawn Rice",220,true],
+            ["Chicken Noodles",120,true],
+            ["Mushroom Rice",140,true],
+            ["Geera Rice",100,true],
+            ["Veg Rice",100,true],
+            ["Paneer Rice",140,true],
+            ["Egg Noodles",100,true],
+            ["Gobi Rice",140,true],
+            ["S/w Noodles",140,true],
+            ["Veg Noodles",100,true],
+            ["Gobi Noodles",140,true],
+            ["Mushroom Noodles",140,true],
+            ["Mix Noodles",230,true],
+            ["Chicken Rice",120,true],
+            ["Paneer Noodles",140,true]
+          ]
+        },
+        {
+          "name": "NON VEG CURRY",
+          "dishes": [
+            ["Malabar Chicken H",350,true],
+            ["Hydrabadi Chicken H",350,true],
+            ["Hydrabadi Chicken F",680,true],
+            ["Chicken Chettinad F",680,true],
+            ["Chicken Curry Q",140,true],
+            ["Tandoori Masala H",350,true],
+            ["Kadai Chicken F",680,true],
+            ["Chicken Manjoori F",680,true],
+            ["Pepper Chicken H",350,true],
+            ["Chilly Chicken Q",180,true],
+            ["Tandoori Masala Q",180,true],
+            ["Chilly Chicken H",350,true],
+            ["Chicken Masala H",300,true],
+            ["Garlic Chicken Q",180,true],
+            ["Chilly Chicken F",680,true],
+            ["Panjabi Chicken H",350,true],
+            ["Garlic Chicken F",650,true],
+            ["Tandoori Masala F",680,true],
+            ["Ginger Chicken Q",180,true],
+            ["Panjabi Chicken Q",180,true],
+            ["Butter Chicken F",760,true],
+            ["Chicken Manjoori H",350,true],
+            ["Ginger Chicken F",680,true],
+            ["Malabar Chicken Q",180,true],
+            ["Chicken Chettinad Q",180,true],
+            ["Pepper Chicken Q",180,true],
+            ["Butter Chicken Q",200,true],
+            ["Ginger Chicken H",350,true],
+            ["Chicken Masala Q",160,true],
+            ["Chicken Masala F",580,true],
+            ["Pepper Chicken F",680,true],
+            ["Butter Chicken H",380,true],
+            ["Chicken Manjoori Q",180,true],
+            ["Chicken Curry H",270,true],
+            ["Hydrabadi Chicken Q",180,true],
+            ["Panjabi Chicken F",680,true],
+            ["Garlic Chicken H",350,true],
+            ["Kadai Chicken H",350,true],
+            ["Malabar Chicken F",680,true],
+            ["Chicken Chettinad H",350,true],
+            ["Kadai Chicken Q",180,true],
+            ["Chicken Curry F",520,true]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FLAMAURA FEAST",
+      "cuisine": "Authentic Wood Fired Pizza",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1784992944038",
+      "categories": [
+        {
+          "name": "JUMBO ROLL",
+          "dishes": [
+            ["Premium Peri Peri Chicken Roll",169,true],
+            ["Classic Creamy Mayo Chicken Roll",159,true]
+          ]
+        },
+        {
+          "name": "CHEF’S SPECIAL VEG 7 INCH",
+          "dishes": [
+            ["Broccoli Italiano Small",250,true],
+            ["House Of Mushroom Small",230,true],
+            ["Mexican Delight Small",250,true],
+            ["Paneer Tikka Small",230,true]
+          ]
+        },
+        {
+          "name": "CHEF'S SPECIAL NON VEG 10 INCH",
+          "dishes": [
+            ["Broccoli Chicken Feast Medium",340,true],
+            ["Chicken Mafia Medium",340,true],
+            ["Chicken Corn Loaded Medium",310,true],
+            ["Peri Peri Chicken Medium",310,true],
+            ["Chicken Triple Feast Medium",340,true]
+          ]
+        },
+        {
+          "name": "SIGNATURE VEG PIZZA",
+          "dishes": [
+            ["Veg Loaded Supreme",360,true]
+          ]
+        },
+        {
+          "name": "CLASSIC VEG 7 INCH",
+          "dishes": [
+            ["Margarita Small",160,true],
+            ["Red Hot Jalapeno Small",200,true],
+            ["Golden Corn Small",200,true],
+            ["Cheese Corn Temptation Small",190,true]
+          ]
+        },
+        {
+          "name": "CHEF'S SPECIAL NON VEG 7 INCH",
+          "dishes": [
+            ["Broccoli Chicken Feast Small",260,true],
+            ["Chicken Mafia Small",260,true],
+            ["Chicken Corn Loaded Small",240,true],
+            ["Peri Peri Chicken Small",240,true],
+            ["Chicken Triple Feast Small",260,true]
+          ]
+        },
+        {
+          "name": "CLASSIC NON VEG 7 INCH",
+          "dishes": [
+            ["Chicken Cheese Small",190,true],
+            ["Italian Chickendelight Small",210,true],
+            ["Chicken Sausage & Salami Roast Small",210,true]
+          ]
+        },
+        {
+          "name": "SIGNATURE NON VEG PIZZA",
+          "dishes": [
+            ["Golden Chicken Supreme",410,true]
+          ]
+        },
+        {
+          "name": "BEVERAGES",
+          "dishes": [
+            ["Sprite 250 Ml",20,true],
+            ["Coke 250 Ml",20,true]
+          ]
+        },
+        {
+          "name": "CLASSIC VEG 10 INCH",
+          "dishes": [
+            ["Golden Corn Medium",280,true],
+            ["Cheese Corn Temptation Medium",260,true],
+            ["Margherita Medium",250,true],
+            ["Red Hot Jalapeno Medium",280,true]
+          ]
+        },
+        {
+          "name": "CHEF’S SPECIAL VEG 10 INCH",
+          "dishes": [
+            ["Broccoli Italiano Medium",330,true],
+            ["Mexican Delight Medium",330,true],
+            ["Paneer Tikka Medium",320,true],
+            ["House Of Mushroom Medium",320,true]
+          ]
+        },
+        {
+          "name": "CLASSIC NON VEG 10 INCH",
+          "dishes": [
+            ["Chicken Cheese Medium",270,true],
+            ["Chicken Sausage & Salami Roast Medium",290,true],
+            ["Italian Chickendelight Medium",290,true]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FRESHY FRIED CHICKEN",
+      "cuisine": "Juice & Snacks",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1769250174983",
+      "categories": [
+        {
+          "name": "CLUB SANDWICH",
+          "dishes": [
+            ["Special Zinger Club Sandwich",190,true],
+            ["Chicken Club Sandwich",100,true],
+            ["Egg Sandwich",100,true],
+            ["Veg Sandwich",100,true],
+            ["Zinger Club Sandwich",150,true]
+          ]
+        },
+        {
+          "name": "LESSI ITEMS",
+          "dishes": [
+            ["Dry Fruit Lessi",110,true],
+            ["Fruit Lessi",90,true],
+            ["Mango Lessi",90,true],
+            ["Banana Lessi",90,true],
+            ["Sweet Lessi",80,true],
+            ["Mango Special Lassi",130,true],
+            ["Strawberry Special Lassi",130,true]
+          ]
+        },
+        {
+          "name": "FALOODA",
+          "dishes": [
+            ["Dry Fruit Falooda",180,true],
+            ["Strawberry Falooda",150,true],
+            ["Royal Falooda",120,true],
+            ["King Falooda",170,true],
+            ["Arabian Falooda",140,true],
+            ["Chocolate Falooda",150,true],
+            ["Mango Falooda",150,true],
+            ["Tender Falooda",170,true]
+          ]
+        },
+        {
+          "name": "CHICKEN ITEMS",
+          "dishes": [
+            ["Veg Nuggets (5ps)",90,true],
+            ["Chicken Nuggets (6ps)",110,true]
+          ]
+        },
+        {
+          "name": "TENDER COCONUT SPL",
+          "dishes": [
+            ["Tender Kajoor",80,true],
+            ["Tender Saudi",110,true],
+            ["Tender Boost",90,true],
+            ["Tender Cashew",130,true],
+            ["Tender Chikku",90,true],
+            ["Tender Honey",110,true],
+            ["Tender Strawberry",100,true],
+            ["Tender Shake",90,true],
+            ["Tender Snickers",110,true],
+            ["Tender Apple",110,true],
+            ["Tender Badam",110,true],
+            ["Tender Pappaya",90,true],
+            ["Tender Fig",110,true],
+            ["Tender Seetha",100,true],
+            ["Tender Dry Fruit",130,true],
+            ["Tender Oreo",110,true],
+            ["Tender Mango",100,true]
+          ]
+        },
+        {
+          "name": "SODA SPECIAL",
+          "dishes": [
+            ["Blue Lime Soda",75,true],
+            ["Lime Soda",40,true],
+            ["Green Apple Soda",75,true],
+            ["Lichi Soda",65,true],
+            ["Burtukal Soda",75,true],
+            ["Spicy Soda",45,true],
+            ["Chilli Soda",50,true],
+            ["Sweet & Salt Soda",40,true],
+            ["Pineapple Soda",65,true],
+            ["Melon Soda",65,true],
+            ["Green Mango Soda",70,true],
+            ["Sweet Soda",40,true],
+            ["Passion Fruit Soda",85,true],
+            ["Orange Soda",65,true],
+            ["Grape Soda",65,true]
+          ]
+        },
+        {
+          "name": "OREO SPECIAL",
+          "dishes": [
+            ["Oreo Chocolate",100,true],
+            ["Oreo Dreams",120,true],
+            ["Oreo Vanilla",100,true],
+            ["Oreo Strawberry",100,true],
+            ["Oreo Shake",90,true]
+          ]
+        },
+        {
+          "name": "FRESH JUICE",
+          "dishes": [
+            ["Mango Juice",80,true],
+            ["Burtukal Juice",100,true],
+            ["Grape Juice",60,true],
+            ["Orange Juice",80,true],
+            ["Pineapple Juice",70,true],
+            ["Cucumber Juice",60,true],
+            ["Musambi Juice",70,true],
+            ["Papaya Juice",60,true],
+            ["Orange Melon Juice",70,true],
+            ["Carrot Juice",80,true],
+            ["Watermelon Juice",60,true],
+            ["Pomegranate Juice",90,true]
+          ]
+        },
+        {
+          "name": "LIME JUICE",
+          "dishes": [
+            ["Carrot Lime",50,true],
+            ["Fresh Lime",35,true],
+            ["Mint Lime",50,true],
+            ["Mango Lime",50,true],
+            ["Grape Lime",50,true],
+            ["Musambi Lime",60,true],
+            ["Blue Lime",50,true],
+            ["Pineapple Lime",50,true],
+            ["Tender Lime",60,true],
+            ["Watermelon Lime",50,true],
+            ["Orange Lime",60,true],
+            ["Ginger Lime",50,true],
+            ["Kiwi Lime",60,true],
+            ["Chilly Lime",50,true],
+            ["Sweet And Salt Lime",40,true]
+          ]
+        },
+        {
+          "name": "BROASTED BURGER",
+          "dishes": [
+            ["Veg Burger",90,true],
+            ["Broasted Jumbo Burger",170,true],
+            ["Broasted Burger",110,true],
+            ["Egg Burger",90,true],
+            ["Broasted Special Burger",140,true],
+            ["Broasted Spicy Burger",120,true]
+          ]
+        },
+        {
+          "name": "CHOCOLATE SPECIAL",
+          "dishes": [
+            ["Dark Fantasy",100,true],
+            ["Cool Coffee",80,true],
+            ["Galaxy",100,true],
+            ["Cool Boost",80,true],
+            ["Kitkat",100,true],
+            ["Snickers",100,true],
+            ["Choco Coffee",90,true],
+            ["Choco Pie Shake",100,true],
+            ["Choco Shake",90,true],
+            ["Cool Horlicks",80,true],
+            ["Choco Boost",90,true]
+          ]
+        },
+        {
+          "name": "BURGER",
+          "dishes": [
+            ["Extra Cheese",35,true]
+          ]
+        },
+        {
+          "name": "BREAD OMLETTE",
+          "dishes": [
+            ["Chicken Omlette Cheese",100,true],
+            ["Chicken Bread Omlet",90,true],
+            ["Special Bread Omlet",70,true],
+            ["Bread Omlet Cheese",70,true],
+            ["Bread Omlet",60,true]
+          ]
+        },
+        {
+          "name": "SAMONA",
+          "dishes": [
+            ["Egg Samona",70,true],
+            ["Chicken Samona",70,true],
+            ["Veg Samona",70,true]
+          ]
+        },
+        {
+          "name": "KULUKKI SARBATH",
+          "dishes": [
+            ["Carrot Kulukki",70,true],
+            ["Boost Kulukki",70,true],
+            ["Grape Kulukki",70,true],
+            ["Mango Kulukki",70,true],
+            ["Orange Kulukki",70,true],
+            ["Passion Fruit Kulukki",70,true],
+            ["Musambi Kulukki",70,true],
+            ["Green Mango Kulukki",70,true],
+            ["Pineapple Kulukki",70,true]
+          ]
+        },
+        {
+          "name": "MOJITOS SPECIAL",
+          "dishes": [
+            ["Green Mango Mojito",90,true],
+            ["Orange Mojito",90,true],
+            ["Blue Mojito",90,true],
+            ["Strawberry Mojito",90,true],
+            ["Passion Fruit Mojito",90,true],
+            ["Mint Mojito",90,true],
+            ["5 In 1 Mojito",110,true],
+            ["Green Apple Mojito",90,true]
+          ]
+        },
+        {
+          "name": "COCKTAILS",
+          "dishes": [
+            ["Dry Fruit Cocktail",110,true],
+            ["Arabian Cocktail",100,true],
+            ["Cocktail",80,true]
+          ]
+        },
+        {
+          "name": "DRY FRUIT SPECIAL",
+          "dishes": [
+            ["Cashew",110,true],
+            ["Mixed Dry Fruit",110,true],
+            ["Badam Kajoor",100,true],
+            ["Peanut Saudi",120,true],
+            ["Saudi",100,true],
+            ["Almond Cashew",110,true],
+            ["Fig & Nuts",120,true],
+            ["Kajoor",80,true]
+          ]
+        },
+        {
+          "name": "BROASTED CHICKEN",
+          "dishes": [
+            ["Fried Lillipop",160,true],
+            ["Broasted Chicken Half",350,true],
+            ["Chicken Popcorn",110,true],
+            ["Chicken Strips",160,true],
+            ["Broasted Chicken Full",670,true],
+            ["Chicken Wings",160,true],
+            ["Broasted Chicken Quarter",200,true]
+          ]
+        },
+        {
+          "name": "MALBA SPECIAL",
+          "dishes": [
+            ["Tender Malba",140,true],
+            ["Seetha Malba",130,true],
+            ["Tender Malba",130,true],
+            ["Nonk Malba",130,true],
+            ["Apple Malba",140,true],
+            ["Mango Malba",140,true],
+            ["Strawberry Malba",130,true],
+            ["Chikku Malba",140,true],
+            ["Nonk Malba",140,true],
+            ["Chikku Malba",130,true],
+            ["Apple Malba",130,true],
+            ["Strawberry Malba",140,true],
+            ["Tender Chikku Malba",140,true],
+            ["Mango Malba",150,true],
+            ["Seetha Malba",140,true]
+          ]
+        },
+        {
+          "name": "FIG SPECIAL",
+          "dishes": [
+            ["Fig Shake",110,true],
+            ["Fig Honey",120,true],
+            ["Fig & Nuts",120,true],
+            ["Fig Almond",120,true]
+          ]
+        },
+        {
+          "name": "FRUITS SHAKE",
+          "dishes": [
+            ["Apple Shake",90,true],
+            ["Avocado Shake",110,true],
+            ["Shamam Shake",80,true],
+            ["Pomegranate Shake",90,true],
+            ["Chikku Shake",90,true],
+            ["Tender Shake",90,true],
+            ["Pappaya Shake",80,true],
+            ["Sharjah Shake",90,true],
+            ["Seetha Shake",100,true],
+            ["Mango Shake",100,true],
+            ["Nonk Shake",90,true]
+          ]
+        },
+        {
+          "name": "PURE JUICE (NO SUGAR & ICE)",
+          "dishes": [
+            ["Apc Pure Juice",110,true],
+            ["Mosambi Pure Juice",90,true],
+            ["Abc Pure Juice",110,true],
+            ["Pineapple Pure Juice",90,true],
+            ["Watermelon Pure Juice",70,true],
+            ["Carrot Pure Juice",90,true],
+            ["Cucumber Pure Juice",70,true]
+          ]
+        },
+        {
+          "name": "AVIL MILK",
+          "dishes": [
+            ["Fruit Avil Milk",70,true],
+            ["Special Avil Milk",80,true],
+            ["Fruit Nut Avil Milk",120,true],
+            ["Special Boost Avil Milk",90,true],
+            ["Normal Avil Milk",60,true]
+          ]
+        },
+        {
+          "name": "FRENCH FRIES",
+          "dishes": [
+            ["French Fries",90,true],
+            ["Paneer Loaded Fries",150,true],
+            ["Chicken Loaded Fries",150,true],
+            ["Chicken Loaded Fries Special",200,true],
+            ["Peri Peri Fries",110,false,[["Peri Peri Fries",110],["Peri Peri Fries Full",190]]]
+          ]
+        },
+        {
+          "name": "WRAP & ROLL",
+          "dishes": [
+            ["Chicken Jumbo Roll",170,true],
+            ["Chicken Wrap Roll Spl",140,true],
+            ["Veg Wrap Roll",100,true],
+            ["Chicken Wrap Roll Normal",110,true]
+          ]
+        },
+        {
+          "name": "ADD ON",
+          "dishes": [
+            ["Mayonnaise",15,true],
+            ["French Fries Full",170,true],
+            ["Bun",20,true],
+            ["French Fries",90,true],
+            ["Mayonnaise",25,true]
+          ]
+        },
+        {
+          "name": "TACOS",
+          "dishes": [
+            ["Cheesy Tacos",150,true],
+            ["Chicken Tacos",130,true]
+          ]
+        },
+        {
+          "name": "SALADS SPECIAL",
+          "dishes": [
+            ["Cut Fruit Honey",130,true],
+            ["Fruit Salad",90,true],
+            ["Mango Wats",170,true],
+            ["Special Fruit Salad",100,true],
+            ["Tender Canow",170,true]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "HASHTAG",
+      "cuisine": "Dessert & Shakes",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1786362742653",
+      "categories": [
+        {
+          "name": "BURGER",
+          "dishes": [
+            ["Veg Chees Burger",120,false],
+            ["Chicken Chees Burger",140,false]
+          ]
+        },
+        {
+          "name": "SANDWICH",
+          "dishes": [
+            ["Plain-veg Sandwich",70,true],
+            ["Cheese Sandwich",90,true],
+            ["Chicken-sandwich",120,true],
+            ["Veg & Cheese Sandwich",100,true],
+            ["Corn And Cheese Sandwich",110,true]
+          ]
+        },
+        {
+          "name": "BITES",
+          "dishes": [
+            ["Panner Roll",45,true],
+            ["Chicken Roll",45,true],
+            ["Smiley Potato",100,true],
+            ["French Fries",90,true],
+            ["Popcorn Chicken",120,true],
+            ["Chicken Nuggets",110,true],
+            ["Veg Roll",40,true],
+            ["Peri Peri French Fries",100,true]
+          ]
+        },
+        {
+          "name": "FRIED MOMOS",
+          "dishes": [
+            ["Veg Momos",100,true],
+            ["Chicken Momos",120,true],
+            ["Schezwan-momos",120,true],
+            ["Peri-peri-momos",120,true]
+          ]
+        },
+        {
+          "name": "PIZZA",
+          "dishes": [
+            ["Chicken-pizza",219,true],
+            ["Veg-pizza",180,true],
+            ["Panner-pizza",240,true],
+            ["Corn&chees-pizza",200,true]
+          ]
+        },
+        {
+          "name": "MILKSHAKES",
+          "dishes": [
+            ["Butterscotch Milkshake",90,true],
+            ["Mixedberry Milkshake",100,true],
+            ["Classic-vanilla Milkshake",80,true],
+            ["Dates Milkshake",110,true],
+            ["Custard-apple Milkshake",110,true],
+            ["Chikku Milkshake",110,true],
+            ["Mengo Milkshake",90,true],
+            ["Cold Coffe Milkshake",100,true],
+            ["Chocolate Milkshake",100,true],
+            ["Tender-coconut Milkshake",110,true],
+            ["Banana Milkshake",100,true],
+            ["Avacado Milkshake",110,true],
+            ["Blueberry Milkshake",110,true],
+            ["Oreo Milkshake",100,true],
+            ["Fig Milkshake",110,true],
+            ["Strawberry Milkshake",90,true],
+            ["Brownie-shake",170,true]
+          ]
+        },
+        {
+          "name": "MOJITOS",
+          "dishes": [
+            ["Blue-curacao Mojito",90,true],
+            ["Green-apple",100,true],
+            ["Strawberry Mojito",90,true],
+            ["Lime&mint",100,true]
+          ]
+        },
+        {
+          "name": "DESSERTS",
+          "dishes": [
+            ["Brownie",100,true],
+            ["Brownie With Nutella",120,true]
+          ]
+        },
+        {
+          "name": "MAGGI",
+          "dishes": [
+            ["Plain Maggi",60,true],
+            ["Veg Maggi",70,true],
+            ["Corn&chees Maggi",90,true],
+            ["Chees Maggi",80,true],
+            ["Egg Maggi",80,true]
+          ]
+        },
+        {
+          "name": "FRESH JUICE",
+          "dishes": [
+            ["Lemon Juice",50,true],
+            ["Pineapple",90,true],
+            ["Mosambi",80,true],
+            ["Pomegranate",100,true],
+            ["Red Banana",80,true],
+            ["Watermelon",70,true],
+            ["Lemon Soda",60,true]
+          ]
+        },
+        {
+          "name": "BREAD OMLETTE",
+          "dishes": [
+            ["Classic Bread Omlette",70,true],
+            ["Cheese Bread Omlette",80,true],
+            ["Chicken Bread Omlette",90,true]
+          ]
+        },
+        {
+          "name": "WAFFLES",
+          "dishes": [
+            ["Dark Choco Waffle",120,true],
+            ["Nutella Waffle",140,true],
+            ["Double Chocolate Waffle",130,true],
+            ["Banana And Nutella Waffle き",150,true],
+            ["Biscoff Waffle",150,true],
+            ["White Choco Waffle",120,true],
+            ["Classic Waffle With Syrup",90,true]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LOG & LAVA",
+      "cuisine": "Café",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1782808155178",
+      "categories": [
+        {
+          "name": "STARTERS: NON-VEG",
+          "dishes": [
+            ["Chicken Cheese Balls (5pcs)",220,true],
+            ["Fish Fingers (5pcs",271,true],
+            ["Butter Grilled Prawns",339,true],
+            ["Crispy Prawns",297,true],
+            ["Panko Chicken (5pcs)",220,true],
+            ["Majestic Chicken Stick (3pcs)",220,true],
+            ["Beef Cheese Keema (5pcs)",297,true],
+            ["Chicken 65",212,true],
+            ["Chilli Chicken",229,true]
+          ]
+        },
+        {
+          "name": "PASTAS",
+          "dishes": [
+            ["Pasta Al Funghi-chicken Speghetti",305,false,[["Pasta Al Funghi-chicken Speghetti",305],["Pasta Di Funghi-chicken Penne",359]]],
+            ["Lava Delight-chicken Speghetti",331,false,[["Lava Delight-chicken Speghetti",331],["Lava Delight-chicken Penne",389]]],
+            ["Carbonara",509,false],
+            ["Quattro Formaggi-chicken Penne",390,false,[["Quattro Formaggi-chicken Penne",390],["Quattro Formaggi-chicken Speghetti",459]]],
+            ["Pesto Alla Genovese-veg Speghatti",280,false,[["Pesto Alla Genovese-veg Speghatti",280],["Pesto Alla Genovese-veg Penne",329]]],
+            ["Shrim Pasta",424,false],
+            ["Pesto Al Genoves-chicken Speghetti",305,false,[["Pesto Al Genoves-chicken Speghetti",305],["Pesto Al Genoves-chicken Penne",359]]],
+            ["Spicy Arrabiata-veg Penne",254,false,[["Spicy Arrabiata-veg Penne",254],["Spicy Arrabiata-veg Spaghetti",299]]],
+            ["Aglio Olio E Pepperoncino-chicken Speghetti",356,false,[["Aglio Olio E Pepperoncino-chicken Speghetti",356],["Aglio Olio E Pepperoncino-chicken Penne",419]]],
+            ["Spicy Arrabiata-chicken Penne",280,false,[["Spicy Arrabiata-chicken Penne",280],["Spicy Arrabiata-chicken Speghetti",329]]],
+            ["Chicken Lasagna",424,false],
+            ["Aglio Olio E Pepperoncino-veg Penne",305,false,[["Aglio Olio E Pepperoncino-veg Penne",305],["Aglio Olio E Pepperoncino-veg Speghetti",359]]],
+            ["Quattro Formaggi-veg Penne",339,false,[["Quattro Formaggi-veg Penne",339],["Quattro Formaggi-veg Speghetti",399]]],
+            ["Veg Lasagna",407,false],
+            ["Lava Delight-veg Penne",297,false,[["Lava Delight-veg Penne",297],["Lava Delight-veg Speghetti",349]]],
+            ["Pasta Al Funghi-veg Penne",280,false,[["Pasta Al Funghi-veg Penne",280],["Pasta Di Funghi-veg Speghetti",329]]]
+          ]
+        },
+        {
+          "name": "SHAKES",
+          "dishes": [
+            ["Oreo Shake",144,true],
+            ["Chocolate Shake",169,true],
+            ["Vannilla Shake",118,true],
+            ["Strawberry Shake",127,true],
+            ["Brownie Shake",186,true]
+          ]
+        },
+        {
+          "name": "SOUPS",
+          "dishes": [
+            ["Hot N Sour Soup Chicken",161,true],
+            ["Creamy Soup Chicken",161,true],
+            ["Creamy Soup Prawn",169,true],
+            ["Creamy Soup Funghi",152,true],
+            ["Minestrone Soup",144,true],
+            ["Hot N Sour Soup Veg",152,true],
+            ["Tomato Basil Soup",135,true],
+            ["Clear Soup Chicken",152,true],
+            ["Clear Soup Mushroom",144,true]
+          ]
+        },
+        {
+          "name": "SALADS",
+          "dishes": [
+            ["Greek Salad",220,true],
+            ["Pineapple Vegan Salad",220,true],
+            ["Chicken Salad",254,true],
+            ["Watermelon Feta Salad",220,true],
+            ["Lava Chicken Salad",305,true],
+            ["Classic French Salad",220,true],
+            ["Caesar's Salad",220,true]
+          ]
+        },
+        {
+          "name": "LAVA SPECIAL",
+          "dishes": [
+            ["Paneer Steak With Mushroom Sauce",382,true],
+            ["Grilled Prawn With Lemon Butter Sauce",475,true],
+            ["Lava Grand Steak Platter",1274,true],
+            ["Chicken Steak With Onion Sauce",424,true],
+            ["Beef Steak With Brown Sauce",467,true],
+            ["Grilled Fish (spicy/normal)",509,true],
+            ["Grilled Prawn With Lemon Butter Souce",509,true]
+          ]
+        },
+        {
+          "name": "DESSERT",
+          "dishes": [
+            ["Caramel Custard",135,true],
+            ["Choclate Mousse",135,true],
+            ["Panna Cotta",135,true],
+            ["Sizzling Brownie",203,true],
+            ["Cheese Cake",186,true],
+            ["Creme Brulee",169,true],
+            ["Choclate Brownie",135,true]
+          ]
+        },
+        {
+          "name": "PIZZA: VEG",
+          "dishes": [
+            ["Spinach Feta Regular",305,false,[["Spinach Feta Regular",305],["Spinach Feta Large",459],["Calzone Style Large",508],["Volcano Lava Cheese Regular",458],["Volcano Lava Cheese Large",558]]],
+            ["Mediterranean Regular",305,false,[["Mediterranean Regular",305],["Mediterranean Large",459],["Calzone Style Large",508],["Volcano Lava Cheese Regular",458],["Volcano Lava Cheese Large",558]]],
+            ["Lava Mixed Veg Regular",305,false,[["Lava Mixed Veg Regular",305],["Lava Mixed Veg Large",459],["Calzone Style Large",508],["Volcano Lava Cheese Regular",458],["Volcano Lava Cheese Large",558]]],
+            ["Spicy Paneer Regular",305,false,[["Spicy Paneer Regular",305],["Spicy Paneer Large",459],["Calzone Style Large",508],["Volcano Lava Cheese Regular",458],["Volcano Lava Cheese Large",558]]],
+            ["Focaccia Regular",161,false,[["Focaccia Regular",161],["Calzone Style Large",747],["Volcano Lava Cheese Regular",647],["Volcano Lava Cheese Large",747],["Focaccia Large",648]]],
+            ["Earth Regular",305,false,[["Earth Regular",305],["Earth Large",459],["Calzone Style Large",508],["Volcano Lava Cheese Regular",458],["Volcano Lava Cheese Large",558]]],
+            ["Verdura Regular",305,false,[["Verdura Regular",305],["Verdura Large",459],["Calzone Style Large",508],["Volcano Lava Cheese Regular",458],["Volcano Lava Cheese Large",558]]],
+            ["Pizza Bianca Regular",305,false,[["Pizza Bianca Regular",305],["Pizza Bianca Large",459],["Calzone Style Large",508],["Volcano Lava Cheese Regular",458],["Volcano Lava Cheese Large",558]]],
+            ["Four Cheese Pizza Regular",305,false,[["Four Cheese Pizza Regular",305],["Four Cheese Pizza Large",459],["Calzone Style Large",508],["Volcano Lava Cheese Regular",458],["Volcano Lava Cheese Large",558]]],
+            ["Margherita Regular",305,false,[["Margherita Regular",305],["Margherita Large",459],["Calzone Style Large",508],["Volcano Lava Cheese Regular",458],["Volcano Lava Cheese Large",558]]],
+            ["Italian Regular",305,false,[["Italian Regular",305],["Italian Large",459],["Calzone Style Large",508],["Volcano Lava Cheese Regular",458],["Volcano Lava Cheese Large",558]]],
+            ["Vegan Regular",305,false,[["Vegan Regular",305],["Vegan Large",459],["Calzone Style Large",508],["Volcano Lava Cheese Regular",458],["Volcano Lava Cheese Large",558]]]
+          ]
+        },
+        {
+          "name": "FRESH JUICES",
+          "dishes": [
+            ["Musk Melon",110,true],
+            ["Pineapple",110,true],
+            ["Grape",110,true],
+            ["Water Melon",110,true],
+            ["Sweet Lime",110,true]
+          ]
+        },
+        {
+          "name": "STARTERS (VEG)",
+          "dishes": [
+            ["Periperi Fries (regular)",110,true],
+            ["French Fries (regular )",101,true],
+            ["Bruschetta Al Pomodoro (5pcs)",186,true],
+            ["Mushroom Cheese Crostini (5pcs)",186,true],
+            ["Cheese Garlic Bread (5pcs)",161,true],
+            ["Hunny Bunny Potatoes (10 Pcs)",203,true],
+            ["Veg Cheese Balls (5pcs)",169,true],
+            ["French Fries (large)",118,true],
+            ["Mushroom Farci (5pcs)",186,true],
+            ["Panner Popcorn (15 Pcs)",186,true],
+            ["Periperi Fries (large)",135,true]
+          ]
+        },
+        {
+          "name": "RICE BOWL",
+          "dishes": [
+            ["Egg Fried Rice",152,true],
+            ["Chicken Fried Rice",169,true],
+            ["Beef Fried Rice",195,true],
+            ["Prawn Fried Rice",195,true],
+            ["Veg Fried Rice",144,true]
+          ]
+        },
+        {
+          "name": "PIZZA: NON VEG",
+          "dishes": [
+            ["Chicken Tikka",356,false,[["Chicken Tikka",356],["Calzone Style Regular",468],["Volcano Lava Cheese Regular",518],["Chicken Tikka Large",519],["Calzone Style Large",568],["Volcano Lava Cheese Large",618]]],
+            ["Normandy",356,false,[["Normandy",356],["Calzone Style Regular",468],["Volcano Lava Cheese Regular",518],["Normandy Large",519],["Calzone Style Large",568],["Volcano Lava Cheese Large",618]]],
+            ["Hawaii",356,false,[["Hawaii",356],["Calzone Style Regular",468],["Volcano Lava Cheese Regular",518],["Hawaii Large",519],["Calzone Style Large",568],["Volcano Lava Cheese Large",618]]],
+            ["Sunny Side",356,false],
+            ["Pepperoni",356,false,[["Pepperoni",356],["Calzone Style Regular",468],["Volcano Lava Cheese Regular",518],["Pepperoni Large",519],["Calzone Style Large",568],["Volcano Lava Cheese Large",618]]],
+            ["Special",356,false,[["Special",356],["Calzone Style Regular",468],["Volcano Lava Cheese Regular",518],["Special Large",519],["Calzone Style Large",568],["Volcano Lava Cheese Large",618]]],
+            ["Parmesan Chicken",356,false,[["Parmesan Chicken",356],["Calzone Style Regular",468],["Volcano Lava Cheese Regular",518],["Parmesan Chicken Large",519],["Calzone Style Large",568],["Volcano Lava Cheese Large",618]]],
+            ["Beef Keema",356,false,[["Beef Keema",356],["Calzone Style Regular",468],["Volcano Lava Cheese Regular",518],["Beef Keema Large",519],["Calzone Style Large",568],["Volcano Lava Cheese Large",618]]],
+            ["Spicy Lava Shrimp",356,false,[["Spicy Lava Shrimp",356],["Calzone Style Regular",468],["Volcano Lava Cheese Regular",518],["Spicy Lava Shrimp Large",519],["Calzone Style Large",568],["Volcano Lava Cheese Large",618]]],
+            ["Butter Chicken",356,false,[["Butter Chicken",356],["Calzone Style Regular",468],["Volcano Lava Cheese Regular",518],["Butter Chicken Large",519],["Calzone Style Large",568],["Volcano Lava Cheese Large",618]]],
+            ["Four Stage Chicken",356,false,[["Four Stage Chicken",356],["Calzone Style Regular",468],["Volcano Lava Cheese Regular",518],["Four Stage Chicken Large",519],["Calzone Style Large",568],["Volcano Lava Cheese Regular",618]]],
+            ["Spicy Lava Chicken",356,false,[["Spicy Lava Chicken",356],["Calzone Style Regular",468],["Volcano Lava Cheese Regular",518],["Spicy Lava Chicken Large",519],["Calzone Style Large",568],["Volcano Lava Cheese Large",618]]]
+          ]
+        },
+        {
+          "name": "HEALTHY DETOX JUICES",
+          "dishes": [
+            ["Garden Vital",220,true],
+            ["Citrus Spark",203,true],
+            ["Golden Glow",203,true],
+            ["Crimson Rush",203,true]
+          ]
+        },
+        {
+          "name": "BURGERS",
+          "dishes": [
+            ["Periperi Chicken Burger",212,true],
+            ["Hot Crispy Burger",186,true],
+            ["Italian Herbs Chicken Burger",212,true],
+            ["Beef Burger",246,true],
+            ["Classic Veg Burger",152,true],
+            ["Classic Chicken Burger",169,true]
+          ]
+        },
+        {
+          "name": "COLD DRINKS",
+          "dishes": [
+            ["Strawberry Fizz",127,true],
+            ["Blue Crush",127,true],
+            ["Mint Magic",127,true],
+            ["Red Honey Rose",127,true],
+            ["Virgin Mojito",110,true],
+            ["Cold Coffee",152,true],
+            ["Iced Tea",144,true]
+          ]
+        },
+        {
+          "name": "WRAP",
+          "dishes": [
+            ["Crispy Chicken Wrap",169,true],
+            ["Beef Loaded Wrap",186,true],
+            ["Paneer Stuffed Wrap",152,true]
+          ]
+        },
+        {
+          "name": "HOT & CRUNCH",
+          "dishes": [
+            ["Crispy Chicken Popcorn (15pcs)",212,true],
+            ["Bbq Wings (5pcs)",220,true],
+            ["Hot Honey Wings (5pcs)",220,true],
+            ["Hot Spicy Wings (5pcs)",212,true],
+            ["Chicken Loaded Lays",212,true],
+            ["Chicken Loaded Fries",212,true]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MILON JUICE BERRY",
+      "cuisine": "Starters And Sandwiches",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1786989756114",
+      "categories": [
+        {
+          "name": "WRAPS",
+          "dishes": [
+            ["Paneer Cheese Masala Wrap",115,true],
+            ["Chicken Masala Wrap",105,true],
+            ["Chicken Tikka Cheese Wrap",125,true],
+            ["Veg Salad Wrap",75,true],
+            ["Potato Masala Wrap",95,true],
+            ["Chicken Masala Egg Chees Wrap",125,true],
+            ["Chicken Tikka Paneer Wrap",125,true],
+            ["Potato Masala Cheese Wrap",105,true],
+            ["Chicken Cheese Masala Wrap",115,true],
+            ["Chicken Tikka Paneer Chees Wrap..",135,true],
+            ["Mushroom Cheese Masla Wrap",105,true],
+            ["Chicken Tikka Egg Wrap",125,true],
+            ["Egg Masala Cheese Wrap",115,true],
+            ["Chicken Tikka Egg Wrap",135,true],
+            ["Paneer Masala Wrap",105,true],
+            ["Chicken Tikka Egg Cheese Wrap",135,true],
+            ["Paneer Salad Wrap",95,true],
+            ["Paneer Egg Masala Cheese Wrap",125,true],
+            ["Veg Cheese Salad Wrap",85,true],
+            ["Paneer Cheese Salad Wrap",105,true],
+            ["Chicken Tikka Wrap",115,true],
+            ["Egg Cheese Salad Wrap",105,true],
+            ["Chicken Zinger Wrap",145,true],
+            ["Mushroom Masala Wrap",95,true],
+            ["Chicken Masala Egg Wrap",115,true],
+            ["Egg Masala Wrap",105,true],
+            ["Egg Salad Wrap",95,true],
+            ["Chicken Tikka Egg Paneer Cheese Wrap",145,true]
+          ]
+        },
+        {
+          "name": "SEASONAL FRUIT",
+          "dishes": [
+            ["Seasonal Fruit Buy 1 Get 1",null,false,[["Dragon Fruit",105],["Kiwi Fruit",105],["Strawberry",105],["Butter Fruit",105]]]
+          ]
+        },
+        {
+          "name": "FRUIT SALAD & FALOODA",
+          "dishes": [
+            ["Royal Falooda",135,true],
+            ["Plain Fruit Salad",65,true],
+            ["Mini Falooda",105,true],
+            ["Special Falooda",155,true],
+            ["Special Fruit Salad",95,true],
+            ["Fruit Salad With Icecream",75,true]
+          ]
+        },
+        {
+          "name": "MIXED FRUIT JUICES",
+          "dishes": [
+            ["Mixed Fruit Juices Buy 1 Get 1",null,false,[["Sweet Lime+ Pineapple",105],["Orange + Pineapple",105],["Poomo + Pineapple",105],["Abc (apple + Beetroot+ Carrot)",105],["Ocb (orange + Carrot + Beetroot)",105],["Papaya + Muskmelon",105]]]
+          ]
+        },
+        {
+          "name": "SODA",
+          "dishes": [
+            ["Masala Soda",55,true],
+            ["Soda Sweet",45,true],
+            ["Ginger Soda",55,true],
+            ["Chilly Soda",55,true],
+            ["Orange Soda",65,true],
+            ["Grape Soda",65,true],
+            ["Coffee Soda",55,true],
+            ["Mint Soda",55,true],
+            ["Soda Salt",45,true],
+            ["Nannari Soda",55,true]
+          ]
+        },
+        {
+          "name": "OMELETTE",
+          "dishes": [
+            ["Bread Omelette",65,false,[["Bread Omelette",65],["Cheese Bread Omelette",75],["Special Bread Omelette",75],["Special Cheese Bread Omelette",85],["Masala Bread Omelette",75],["Masala Cheese Bread Omelette",85],["Mushroom Bread Omelette",75],["Chicken Omelette",95],["Chicken Cheese Omelette",105],["Corn Bread Omelette",85],["Mushroom Cheese Bread Omelette",85]]]
+          ]
+        },
+        {
+          "name": "PIZZA",
+          "dishes": [
+            ["Chicken Pizza",165,true],
+            ["Veg Pizza",135,true],
+            ["Corn Pizza",155,true],
+            ["Cheese Pizza",125,true],
+            ["Chicken Tikka Pizza",185,true],
+            ["Paneer Pizza",155,true],
+            ["Mushroom Pizza",155,true],
+            ["Egg Pizza",155,true]
+          ]
+        },
+        {
+          "name": "AVIL MILK",
+          "dishes": [
+            ["Special Avil Milk",95,true],
+            ["Avil Milk",75,true]
+          ]
+        },
+        {
+          "name": "OREO SPECIAL",
+          "dishes": [
+            ["Oreo Special Buy 1 Get 1",null,false,[["Oreo Shakes",95],["Chocolate Oreo Shakes",105],["Strawberry Oreo Shakes",105],["Vanila Oreo Shakes",105],["Butterscotch Oreo Shakes",105],["Pista Oreo Shakes",105],["Black Currant Oreo Shakes",105],["Kulfi Oreo Shakes",105]]]
+          ]
+        },
+        {
+          "name": "SPECIAL MILKSHAKES",
+          "dishes": [
+            ["Special Milkshakes Buy 1 Get 1",null,false,[["Brownie Shake",115],["Red Velvet Shake",115],["Kitkat Shake",105],["Dry Fig Shake",105],["Dark Fantasy Shake",105],["Snickers Shake",105],["Dry Grape Shake",105],["Cashew Shake",115],["Dates Shake",95],["Almond Shake",115],["Sharjah Shake",95],["Dry Fruit Shake",135]]]
+          ]
+        },
+        {
+          "name": "FRESH FRUIT JUICES",
+          "dishes": [
+            ["Fresh Fruit Juices Buy 1 Get 1",null,false,[["Fresh Lime",45],["Sweet Lime (sathkudi)",75],["Orange",75],["Musk Melon",75],["Grape",75],["Pineapple",75],["Water Melon",65],["Pomegranate",75],["Papaya",75],["Mango",85]]]
+          ]
+        },
+        {
+          "name": "STARTERS",
+          "dishes": [
+            ["Cheesy Corn Nuggets",85,true],
+            ["Peri Peri Fries",85,true],
+            ["Chicken Loaded Fries",175,true],
+            ["Chicken Nuggets",95,true],
+            ["French Fries",75,true],
+            ["Cheese Fries",85,true]
+          ]
+        },
+        {
+          "name": "PASTA",
+          "dishes": [
+            ["Veg Pasta",null,false,[["Red Sauce",75],["White Sauce",85]]],
+            ["Egg Pasta",null,false,[["Red Sauce",85],["White Sauce",95]]],
+            ["Chicken Pasta",null,false,[["Red Sauce",95],["White Sauce",105]]],
+            ["Corn Pasta",null,false,[["Red Sauce",85],["White Sauce",95]]],
+            ["Cheese Pasta",null,false,[["Red Sauce",85],["White Sauce",95]]],
+            ["Paneer Pasta",null,false,[["Red Sauce",85],["White Sauce",95]]]
+          ]
+        },
+        {
+          "name": "MOMOS",
+          "dishes": [
+            ["Veg Momos Fried",75,true],
+            ["Chicken Momos Steam",95,true],
+            ["Paneer Momos Steam",95,true],
+            ["Veg Momos Steam",85,true],
+            ["Paneer Momos Fried",85,true]
+          ]
+        },
+        {
+          "name": "COLD DRINKS",
+          "dishes": [
+            ["Cold Boost",75,true],
+            ["Cold Coffee",75,true],
+            ["Cold Horlicks",75,true]
+          ]
+        },
+        {
+          "name": "LIME ITEMS",
+          "dishes": [
+            ["Lime Items Buy 1 Get 1",null,false,[["Fresh Lime",45],["Mint Lime",55],["Ginger Lime",55],["Grape Lime",55],["Watermelon Lime",55],["Pineapple Lime",55],["Pomo Lime",65],["Jaljeera Lime",55],["Mango Lime",65],["Strawberry Lime",65],["Carrot Lime",65],["Orange Lime",65]]]
+          ]
+        },
+        {
+          "name": "FRUIT MILK SHAKES",
+          "dishes": [
+            ["Fruit Milk Shakes Buy 1 Get 1",null,false,[["Apple Shake",85],["Pomegranate Shake",85],["Chiku Shake",95],["Fig Shake",95],["Red Banana Shake",105],["Strawberry Shake",95],["Guava Shake",95],["Musk Melon Shake",85],["Watermelon Shake",75],["Carrot Shake",85],["Papaya Shake",85],["Butter Fruit Shake",105],["Custard Apple Share",95],["Mango Shake",95]]]
+          ]
+        },
+        {
+          "name": "MIXED MILK SHAKES",
+          "dishes": [
+            ["Mixed Milk Shakes Buy 1 Get 1",null,false,[["Fig +dates",115],["Strawberry +banana",115],["Banana + Fig",115],["Banana + Dates",115],["Grape + Vanilla",115],["Custard Apple+ Butter",115],["Butter + Dates",115],["Mango +dates",115],["Cherry +banana",115],["Apple + Strawberry",115],["Apple + Cherry",115],["Mango + Kiwi",115],["Mango + Butter",115],["Papaya + Chiku",115],["Apple + Boost",115]]]
+          ]
+        },
+        {
+          "name": "FLAVOURED DRINK",
+          "dishes": [
+            ["Flavoured Drink Buy 1 Get 1",null,false,[["Rose Milk",65],["Badam Milk",65],["Strawberry Milk",65],["Pista Milk",65],["Milk Sarbath",75]]]
+          ]
+        },
+        {
+          "name": "MOJITOS",
+          "dishes": [
+            ["Blue Mojito",75,true],
+            ["Watermelon Mojito",75,true],
+            ["Mint Mojito",75,true],
+            ["Strawberry Mojito",75,true],
+            ["Green Apple Mojito",75,true]
+          ]
+        },
+        {
+          "name": "POROTTA ROLL",
+          "dishes": [
+            ["Zinger Kathi Porotta Roll",115,true],
+            ["Paneer Porotta Roll",85,true],
+            ["Veg Porotta Roll",65,true],
+            ["Chicken Kathi Porotta Roll",105,true]
+          ]
+        },
+        {
+          "name": "MONSTER SHAKES",
+          "dishes": [
+            ["Dark Fantasy Cream",135,true],
+            ["Kitkat Cream",135,true],
+            ["Oreo Monster Shake",135,true],
+            ["Butter Scotch Cream",135,true],
+            ["Delight Monster",135,true],
+            ["Coffee Mud",135,true],
+            ["Vanilla Cream",135,true]
+          ]
+        },
+        {
+          "name": "SANDWICH",
+          "dishes": [
+            ["Mushroom Masala Sandwich",75,true],
+            ["Veg Cheese Sandwich",75,true],
+            ["Potato Masala Cheese Sandwich",85,true],
+            ["Corn Cheese Sandwich",85,true],
+            ["Egg Masala Sandwich",85,true],
+            ["Egg Sandwich",75,true],
+            ["Egg Masala Cheese Sandwich",95,true],
+            ["Chicken Tikka Cheese Sandwich",115,true],
+            ["Paneer Masala Sandwich",85,true],
+            ["Paneer Sandwich",75,true],
+            ["Veg Sandwich",65,true],
+            ["Chicken Sandwich",85,true],
+            ["Egg Cheese Sandwich",85,true],
+            ["Paneer Masala Cheese Sandwich",95,true],
+            ["Chicken Egg Sandwich",95,true],
+            ["Chicken Cheese Sandwich",95,true],
+            ["Corn Sandwich",75,true],
+            ["Chicken Egg Cheese Sandwich",105,true],
+            ["Mushroom Masala Cheese Sandwich",85,true],
+            ["Paneer Cheese Sandwich",85,true],
+            ["Chicken Tikka Sandwich",105,true],
+            ["Potato Masala Sandwich",75,true]
+          ]
+        },
+        {
+          "name": "TENDER ITEMS",
+          "dishes": [
+            ["Tender Coconut",85,true],
+            ["Tender Boost",95,true],
+            ["Cashew Nut Tender Coconut",115,true],
+            ["Tender Horlicks",95,true],
+            ["Fig Tender Coconut",95,true],
+            ["Chikku Tender Coconut",95,true]
+          ]
+        },
+        {
+          "name": "BURGER",
+          "dishes": [
+            ["Peri Peri Burger",145,true],
+            ["Egg Burger",105,true],
+            ["Paneer Burger",105,false],
+            ["Chicken Burger",105,true],
+            ["Zinger Burger",135,true],
+            ["Veg Burger",85,true]
+          ]
+        },
+        {
+          "name": "CLUB SANDWICH",
+          "dishes": [
+            ["Chicken Tikka Club Sandwich",155,true],
+            ["Chicken Egg Club Sandwich",135,true],
+            ["Chicken Club Sandwich",115,true],
+            ["Masala Club Sandwich",105,true],
+            ["Chicken Cheese Club Sandwich",135,true],
+            ["Paneer Club Sandwich",105,true],
+            ["Mushroom Club Sandwich",105,true],
+            ["Corn Cheese Club Sandwich",125,true],
+            ["Paneer Cheese Club Sandwich",125,true],
+            ["Masala Cheese Club Sandwich",125,true],
+            ["Veg Club Sandwich",85,true],
+            ["Corn Club Sandwich",105,true],
+            ["Mushroom Cheese Club Sandwich",125,true],
+            ["Egg Cheese Club Sandwich",125,true],
+            ["Egg Club Sandwich",105,true],
+            ["Veg Cheese Club Sandwich",105,true]
+          ]
+        },
+        {
+          "name": "Recommended",
+          "dishes": [
+            ["Chicken Momos Fried",85,true]
+          ]
+        },
+        {
+          "name": "MALBA",
+          "dishes": [
+            ["Strawberry Malba",105,true],
+            ["Chikku Malba",105,true],
+            ["Mango Malba",105,true]
+          ]
+        },
+        {
+          "name": "ICE CREAM SHAKES",
+          "dishes": [
+            ["Ice Cream Shakes Buy 1 Get 1",null,false,[["Chocolate",105],["Strawberry",105],["Vanilla",105],["Pista",105],["Butterscotch",105],["Blackcurrant",105],["Kulfi",105]]]
+          ]
+        },
+        {
+          "name": "VEGETABLE JUICES",
+          "dishes": [
+            ["Vegetable Juices Buy 1 Get 1",null,false,[["Carrot",85],["Beet Root",75],["Cucumber",65],["Amla",65],["Tomato",55],["Carrot + Beet Root",85]]]
+          ]
+        },
+        {
+          "name": "WEIGHT LOSS JUICES",
+          "dishes": [
+            ["Weight Loss Juices Buy 1 Get 1",null,false,[["(banana +pineapple +apple)",105],["(orange+pineapple+watermelon)",105],["(butter + Fig +banana)",105],["(fig +banana +apple)",105]]]
+          ]
+        },
+        {
+          "name": "MAGGI",
+          "dishes": [
+            ["Egg Maggi",75,true],
+            ["Paneer Maggi",75,true],
+            ["Cheese Maggi",75,true],
+            ["Chicken Maggi",85,true],
+            ["Veg Maggi",65,true]
+          ]
+        },
+        {
+          "name": "CHOCO SPECIAL",
+          "dishes": [
+            ["Choco Special Buy 1 Get 1",null,false,[["Choco Fig",105],["Choco Banana",105],["Choco Apple",105],["Choco Mango",105],["Choco Chikku",105],["Choco Dates",105],["Choco Pappaya",105],["Choco Custard",105],["Choco Cherry",105],["Choco Butter",105]]]
+          ]
+        },
+        {
+          "name": "LASSIES",
+          "dishes": [
+            ["Mango Lassi",75,true],
+            ["Grapes Lassi",75,true],
+            ["Plain Lassi",55,true],
+            ["Black Current Lassi",75,true],
+            ["Chikku Lassi",75,true],
+            ["Strawberry Lassi",75,true],
+            ["Chocolate Lassi",75,true],
+            ["Pista Lassi",75,true],
+            ["Fruit Lassi",75,true],
+            ["Vanila Lassi",75,true],
+            ["Pineapple Lassi",75,true],
+            ["Banana Lassi",75,true],
+            ["Ginger Lassi",65,true],
+            ["Scotch Lassi",75,true]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "OM-SAI HOME FOODS",
+      "cuisine": "South Indian",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1769083794765",
+      "categories": [
+        {
+          "name": "STEAMED MOMOS",
+          "dishes": [
+            ["Cheese Corn Momos",150,true],
+            ["Paneer Momos",150,true],
+            ["Mushroom Momos",150,true],
+            ["Chicken Momos",160,true]
+          ]
+        },
+        {
+          "name": "BREAKFAST",
+          "dishes": [
+            ["Sweet Paniyaram ..6pcs",120,true],
+            ["Kuzhipaniyaram....6pcs",100,true],
+            ["Chappathi With Kuruma..2nos",120,true],
+            ["Rava Upma",130,true],
+            ["Podi Idly",120,true],
+            ["Semiya Kitchadi",140,true],
+            ["Rava Kitchadi",140,true],
+            ["Appam With Kuruma..2nos",130,true],
+            ["Pongal",130,true],
+            ["Semiya Upma",130,true],
+            ["Idliy..(sambar And Chutney)..4nos",100,true],
+            ["Appam With Coconut Milk...2nos",130,true],
+            ["Rice Upma(arisi Upam)",130,true],
+            ["Samba Wheat Rava Upma",150,true]
+          ]
+        },
+        {
+          "name": "HOT BEVERAGES",
+          "dishes": [
+            ["Milk",55,true],
+            ["Coffee",55,true],
+            ["Black Tea",45,true],
+            ["Cardamom Tea",65,true],
+            ["Lemon Tea",35,true],
+            ["Horlicks",75,true],
+            ["Hot Badam Milk",75,true],
+            ["Ginger Tea",65,true],
+            ["Regular Tea",45,true],
+            ["Boost",75,true],
+            ["Masala Tea",55,true],
+            ["Black Coffee",45,true]
+          ]
+        },
+        {
+          "name": "SNACKS",
+          "dishes": [
+            ["Chicken Nuggets (5 Pcs)",140,true],
+            ["Pani Puri (10 Pcs)",100,true],
+            ["Smiley (5 Pcs)",120,true],
+            ["Sweet Corn Puri (10 Pcs)",110,true],
+            ["Veg Nuggets (5 Pcs)",130,true],
+            ["Regular French Fries",130,true]
+          ]
+        },
+        {
+          "name": "BAJJI (2PCS)",
+          "dishes": [
+            ["Vazhakaai (raw Banana)",70,true],
+            ["Onion",70,true],
+            ["Egg",80,true],
+            ["Potato",70,true],
+            ["Bread",70,true]
+          ]
+        },
+        {
+          "name": "MAGGI",
+          "dishes": [
+            ["Cheese And Corn Maggi",150,true],
+            ["Chilli Cheese Maggi",150,true],
+            ["Egg Podimas Maggi",160,true],
+            ["Classic Maggi",130,true],
+            ["Chicken Sausage Maggi",160,true],
+            ["Veg Maggi",140,true],
+            ["Sweet Corn Maggi",140,true],
+            ["Paneer Maggi",150,true],
+            ["Maggi Fries",150,true],
+            ["Double Layered Egg Maggi",170,true],
+            ["Egg Scrambled Maggi",160,true]
+          ]
+        },
+        {
+          "name": "DOSA VARIETIES",
+          "dishes": [
+            ["Kal Dosa",70,true],
+            ["Podi Dosa",110,true],
+            ["Egg Dosa",140,true],
+            ["Onion Dosa",110,true],
+            ["Ragi Dosa",140,true],
+            ["Murungakeerai Dosa",140,true],
+            ["Wheat Egg Dosa",140,true],
+            ["Beetroot Dosa",130,true],
+            ["Chicken Sausage Dosa",150,true],
+            ["Onion Uthappam",120,true],
+            ["Mint Dosa",130,true],
+            ["Tomato Dosa",130,true],
+            ["Maggi Dosa",140,true],
+            ["Set Dosa (2 Nos)",130,true],
+            ["Carrot Dosa",130,true],
+            ["Paneer Dosa",140,true],
+            ["Schezwan Dosa",130,true],
+            ["Plain Dosa",100,true],
+            ["Wheat Dosa",130,true]
+          ]
+        },
+        {
+          "name": "SHERBETS/BEAT THE HEAT",
+          "dishes": [
+            ["Mango Sherbet",80,true],
+            ["Milk Sherbet",80,true],
+            ["Grape Sherbet",80,true],
+            ["Nannari Sherbet",80,true],
+            ["Strawberry Sherbet",80,true]
+          ]
+        },
+        {
+          "name": "MINI MEALS",
+          "dishes": [
+            ["Garlic Rice, Curd Rice With Omelet",150,true],
+            ["Karuveppilai Rice, Curd Rice With Poriyal",140,true],
+            ["Puliyodharai, Lemon Rice With Omelet",140,true],
+            ["Pudhina Rice, Curd Rice With Omelet",140,true],
+            ["Lemon Rice, Curd Rice With Omelet",140,true],
+            ["Karuveppilai, Puliyodharai With Poriyal",140,true],
+            ["Puliyodharai, Pudhina Rice With Poriyal",140,true],
+            ["Garlic Rice, Lemon Rice With Omelet",150,true],
+            ["Garlic Rice, Curd Rice With Poriyal",150,true],
+            ["Puliyodharai, Curd Rice With Poriyal",140,true]
+          ]
+        },
+        {
+          "name": "TRADITIONAL FOODS",
+          "dishes": [
+            ["Bread Puttu",100,true],
+            ["Ragi Adai",110,true],
+            ["Karuppu Kavuni Kanji (black Rice)",120,true],
+            ["Rava Puttu",100,true],
+            ["Samba Wheat Rava Puttu",120,true]
+          ]
+        },
+        {
+          "name": "EGG VARIETIES",
+          "dishes": [
+            ["Masala Omlette",90,true],
+            ["Double Plain Omlette",100,true],
+            ["Egg Podimas",80,true],
+            ["Boiled Egg",50,true],
+            ["Full Boil Plain",50,true],
+            ["Full Boil Onion",70,true],
+            ["Plain Omlette",70,true],
+            ["Double Masala Omlette",120,true]
+          ]
+        },
+        {
+          "name": "MOJITOS",
+          "dishes": [
+            ["Strawberry Mojito",90,true],
+            ["Mango Mojito",90,true],
+            ["Nannari Mojito",90,true]
+          ]
+        },
+        {
+          "name": "KULAMBU AND CHUTNEY VARIETIES (150GMS)",
+          "dishes": [
+            ["Garlic Kulambu",135,true],
+            ["Vatha Kulambu",125,true],
+            ["Egg Drop Kulambu",145,true],
+            ["Coconut Chutney",95,true],
+            ["Idly Sambar Without Idly",95,true],
+            ["Peanut Chutney",105,true],
+            ["Rasam",95,true],
+            ["Veg Kuruma",115,true],
+            ["Buttermilk Kulambu",125,true],
+            ["Poondu Milagu Kulambu",145,true],
+            ["Veg Sambar",115,true],
+            ["Onion Tomato Chutney",95,true],
+            ["Ginger Kulambu",125,true]
+          ]
+        },
+        {
+          "name": "VARIETY RICE",
+          "dishes": [
+            ["Garlic Rice",140,true],
+            ["Coconut Rice",130,true],
+            ["Lemon Rice",130,true],
+            ["Curd Rice",130,true],
+            ["Puliyodharai",130,true],
+            ["Carrot Rice",130,true],
+            ["Karuveppilai Rice",130,true],
+            ["Pudhina Rice",130,true],
+            ["White Rice",100,true],
+            ["Beetroot Rice",130,true],
+            ["White Rice With Rasam",130,true]
+          ]
+        },
+        {
+          "name": "HERBAL SOUP",
+          "dishes": [
+            ["Vallarai Soup",75,true],
+            ["Aavaram Soup",75,true],
+            ["Mudakathan Soup",75,true],
+            ["Thulasi Leaves Soup",75,true],
+            ["Pirandai Soup",75,true],
+            ["Thuthuvalai Soup",75,true]
+          ]
+        },
+        {
+          "name": "SUMMER SPECIALS",
+          "dishes": [
+            ["Pista Milk",90,true],
+            ["Lassi",80,true],
+            ["Badam Milk",90,true],
+            ["Coconut Milk",100,true],
+            ["Buttermilk",60,true],
+            ["Lemon Soda",70,true],
+            ["Rose Milk",90,true],
+            ["Lemon Juice",60,true],
+            ["Arabian Grape Juice",100,true]
+          ]
+        },
+        {
+          "name": "SANDWICH",
+          "dishes": [
+            ["Chilli Cheese Toast",120,true],
+            ["Paneer Sandwich",130,true],
+            ["Chicken Sausage Sandwich",140,true],
+            ["Egg Sandwich",130,true],
+            ["Veg Sandwich",110,true]
+          ]
+        },
+        {
+          "name": "MILKSHAKE",
+          "dishes": [
+            ["Blackcurrant Milkshake",130,true],
+            ["Vanilla Milkshake",110,true],
+            ["Horlicks Milkshake",130,true],
+            ["Boost Milkshake",130,true],
+            ["Oreo Milkshake",130,true],
+            ["Strawberry Milkshake",120,true]
+          ]
+        },
+        {
+          "name": "PODI VARIETIES",
+          "dishes": [
+            ["Idly Podi",85,true],
+            ["Paruppu Podi",85,true],
+            ["Karuveppilai Podi",85,true]
+          ]
+        },
+        {
+          "name": "BREAD OMLET",
+          "dishes": [
+            ["Chicken Sausage Bread Omlet",130,true],
+            ["Plain Bread Omlet",100,true],
+            ["Sweetcorn Bread Omlet",110,true],
+            ["Paneer Bread Omlet",120,true]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PONDY MACRONI",
+      "cuisine": "Chinese",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1786028778077",
+      "categories": [
+        {
+          "name": "EGG",
+          "dishes": [
+            ["Egg Noodles",110,true],
+            ["Egg Macroni",110,true],
+            ["Egg Rice",110,true]
+          ]
+        },
+        {
+          "name": "Recommended",
+          "dishes": [
+            ["Chicken Masala Rice",130,true],
+            ["Chiken Rice + Extra Chicken",140,true],
+            ["Chicken Masala Rice + Extra Chicken",150,true],
+            ["Mayonnaise",10,true]
+          ]
+        },
+        {
+          "name": "CHICKEN",
+          "dishes": [
+            ["Chicken Rice",120,true],
+            ["Chicken Macroni",120,true],
+            ["Chicken Masala Macroni",130,true],
+            ["Chicken Noodles",120,true],
+            ["Chicken Mixed (noodles & Macroni)",120,true]
+          ]
+        },
+        {
+          "name": "STARTERS",
+          "dishes": [
+            ["Gobi Chilly",140,true],
+            ["Paneer 65",140,true],
+            ["Mushroom 65",120,true],
+            ["Egg Podi Mass",70,true],
+            ["Chicken Chilly",160,true],
+            ["Double Omlette",60,true],
+            ["Boneless Chicken 65 (100 Grams)",110,true],
+            ["Crab Lollipop (4 Pcs)",150,true],
+            ["Fish Finger (4 Pcs)",130,true],
+            ["Chicken Lollipop (4 Pcs)",110,true],
+            ["Gobi 65",110,true],
+            ["Chicken Manchurian Dry",160,true],
+            ["Gobi Manchurian Dry",140,true],
+            ["Omelette",35,true]
+          ]
+        },
+        {
+          "name": "VEG",
+          "dishes": [
+            ["Veg Noodles",110,true],
+            ["Veg Macroni Noodles",120,true],
+            ["Mushroom Rice",120,true],
+            ["Paneer Noodles",120,true],
+            ["Mushroom Macroni",120,true],
+            ["Paneer Rice",120,true],
+            ["Veg Macroni",110,true],
+            ["Paneer Macroni",120,true],
+            ["Veg Rice",110,true]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SAFIYA'S MOMOS",
+      "cuisine": "Walk-in Street",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1785422068672",
+      "categories": [
+        {
+          "name": "EXTRAS",
+          "dishes": [
+            ["French Fries",90,true],
+            ["Potato Wedges",100,true],
+            ["Chees Corn Nuggets",120,true],
+            ["Chicken Nuggets",150,true]
+          ]
+        },
+        {
+          "name": "MOMOS",
+          "dishes": [
+            ["Paneer Momo",120,true],
+            ["Prawns Momo",160,true],
+            ["Egg Momo",110,true],
+            ["Chicken Momo",150,true],
+            ["Veg Momo",100,true]
+          ]
+        },
+        {
+          "name": "KOLI SODA",
+          "dishes": [
+            ["Blueberry Koli Soda",40,true],
+            ["Lemon Koli Soda",40,true],
+            ["Paneer Koli Soda",40,true],
+            ["Orange Koli Soda",40,true],
+            ["Pineapple Koli Soda",40,true]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SPICEHUT",
+      "cuisine": "Multi Cuisine",
+      "sourceUrl": "https://pumato.online/restaurant/?id=1769247601751",
+      "categories": [
+        {
+          "name": "GHEE RICE COMBO",
+          "dishes": [
+            ["Ghee Rice Beef Curry",190,true],
+            ["Ghee Rice Chicken Fry",180,true],
+            ["Ghee Rice Chicken Curry",180,true]
+          ]
+        },
+        {
+          "name": "VEG GRAVY/DRY",
+          "dishes": [
+            ["Pepper Fry Paneer Half",270,true],
+            ["Shahi Paneer (q)",170,true],
+            ["Pepper Fry Paneer Full",560,true],
+            ["Pepper Fry Paneer Quarter",170,true],
+            ["Gobi Masala Half",230,true],
+            ["Gobi Manchurian Full",430,true],
+            ["Paneer Masala Full",410,true],
+            ["Dragon Paneer H",310,true],
+            ["Manchurian Mushroom",260,false],
+            ["Gobi Masala Quarter",160,true],
+            ["Paneer Buttar Masala (q)",170,true],
+            ["Manchurian Mushroom Full",560,true],
+            ["Greenpeas Masala",90,true],
+            ["Manchurian Mushroom Quarter",170,true],
+            ["Mashroom Masala Full",410,true],
+            ["Shahi Paneer Half",300,true],
+            ["Dragon Paneer Q",190,true],
+            ["Paneer Masala Quarter",160,true],
+            ["Dragon Paneer F",560,true],
+            ["Chilly Gobi Paneer Full",560,true],
+            ["Chilly Gobi Mushroom Half",230,false],
+            ["Gobi Manchurian (q)",170,true],
+            ["Paneer Buttar Masala (h)",250,false],
+            ["Mashroom Masala Half",230,true],
+            ["Chilly Gobi Mushroom Full",560,true],
+            ["Gobi Manchurian (h)",210,true],
+            ["Black Channa Masala",90,true],
+            ["Shahi Paneer Full",480,true],
+            ["Pepper Fry Mashroom Half",270,true],
+            ["Mashroom Masala Quarter",160,true],
+            ["Pepper Fry Mashroom Full",560,true],
+            ["Manchurian Paneer Quarter",170,true],
+            ["Manchurian Paneer Full",560,true],
+            ["Gobi Masala Full",410,true],
+            ["Chilly Gobi Paneer Half",230,false],
+            ["Paneer Buttar Masala (f)",440,true],
+            ["Chilly Gobi Mushroom Quarter",170,true],
+            ["Chilly Gobi Paneer Quarter",170,true],
+            ["Paneer Masala Half",230,true],
+            ["Manchurian Paneer Half",260,false],
+            ["Pepper Fry Mashroom Quarter",170,true]
+          ]
+        },
+        {
+          "name": "BEEF STARTERS",
+          "dishes": [
+            ["Beef Dry Fry",190,true],
+            ["Beef Kondattam",210,true],
+            ["Beef Chilly",190,true],
+            ["Beef Pepper",190,true],
+            ["Beef Thengakuth",170,true],
+            ["Beef Roast",160,true],
+            ["Beef Fry",160,true]
+          ]
+        },
+        {
+          "name": "Recommended",
+          "dishes": [
+            ["Chicken Manchurian Quarter",180,true]
+          ]
+        },
+        {
+          "name": "ARABIAN MANDHI",
+          "dishes": [
+            ["Chicken Mandi",190,true],
+            ["Alfham Mandhi (q)",200,true],
+            ["Fish Mandhi",260,true],
+            ["Peri Peri Alfham Mandhi(q)",230,true]
+          ]
+        },
+        {
+          "name": "NON VEG GRAVY",
+          "dishes": [
+            ["Garlic Chicken Full",680,true],
+            ["Chicken Masala Q",160,true],
+            ["Kadai Chicken Quarter",180,true],
+            ["Chicken Manchurian Full",680,true],
+            ["Pepper Chicken Q",180,true],
+            ["Hyderabad Chicken Curry (f)",570,false],
+            ["Kadai Chicken Full",680,true],
+            ["Chicken Manchurian Half",350,true],
+            ["Butter Chicken Q",210,true],
+            ["Chicken Curry (f)",600,true],
+            ["Chicken Kuruma F",720,true],
+            ["Chilly Chicken Quarter",180,true],
+            ["Hyderabad Chicken Curry Q",170,false],
+            ["Butter Chicken H",410,true],
+            ["Kadai Chicken Half",350,true],
+            ["Chicken Kuruma Q",180,true],
+            ["Butter Chicken F",800,true],
+            ["Chicken Chettinadu Q",180,true],
+            ["Chicken Masala -h",310,true],
+            ["Chilly Chicken Full",680,true],
+            ["Garlic Chicken Q",180,true],
+            ["Andra Chicken Q",170,false],
+            ["Chicken Curry H",310,true],
+            ["Pepper Chicken F",680,true],
+            ["Chicken Chettinadu H",350,true],
+            ["Chicken Masala (f)",600,true],
+            ["Hyderabad Chicken Curry H",300,false],
+            ["Chicken Kuruma H",370,true],
+            ["Chicken Curry Q",160,true],
+            ["Pepper Chicken H",350,true],
+            ["Garlic Chicken Half",350,true],
+            ["Chilly Chicken Half",350,true],
+            ["Chicken Chettinadu F",680,true]
+          ]
+        },
+        {
+          "name": "EGG GRAVY/DRY",
+          "dishes": [
+            ["Egg Kalakki",35,true],
+            ["Egg Half Boil",35,true],
+            ["Egg Masala",120,true],
+            ["Egg Curry",90,true],
+            ["Egg Omlete",50,true],
+            ["Egg Chilly",160,true],
+            ["Egg Roast",100,true],
+            ["Egg Podimas",80,true],
+            ["Egg Manchurian",160,true]
+          ]
+        },
+        {
+          "name": "POROTTA COMBO",
+          "dishes": [
+            ["Porotta Egg Roast",140,true],
+            ["Porotta Chicken Fry",160,true],
+            ["Porotta Green Piece",110,true],
+            ["Porotta Fish Fry",120,true],
+            ["Porotta Egg Curry",110,true],
+            ["Porotta Chana Masala",110,true]
+          ]
+        },
+        {
+          "name": "PUTTU APPAM COMBO",
+          "dishes": [
+            ["Puttu Kadala Curry",110,true],
+            ["Puttu Egg Curry",110,true],
+            ["Puttu Green Piece",110,true]
+          ]
+        },
+        {
+          "name": "BREAD",
+          "dishes": [
+            ["Kuthu Porotta Egg",110,true],
+            ["Chappathi",25,true],
+            ["Kuth Porota Chicken",140,true],
+            ["Puttu",60,true],
+            ["Chilly Porotta",130,true],
+            ["Porotta",25,true]
+          ]
+        },
+        {
+          "name": "PASTA, MACRONI (NON VEG)",
+          "dishes": [
+            ["Chicken Cheese Pasta",150,true],
+            ["Veg Pasta",110,true],
+            ["Veg Macroni",110,false],
+            ["Chicken Macroni",130,false],
+            ["Veg Cheese Pasta",130,true],
+            ["Chicken Pasta",130,true]
+          ]
+        },
+        {
+          "name": "DOSA",
+          "dishes": [
+            ["Ghee Roast",100,false],
+            ["Podi Dosa",80,false],
+            ["Masala Dosa",100,false],
+            ["Egg Dosa",80,false]
+          ]
+        },
+        {
+          "name": "FRIED RICE & NOODLES",
+          "dishes": [
+            ["Prawn Noodles",230,true],
+            ["Paneer Fried Rice",150,true],
+            ["Mashroom Noodles",150,true],
+            ["Chicken S/w Friedrice",150,true],
+            ["Non Mix Fried Rice",230,true],
+            ["Veg Garlic Noodles",140,true],
+            ["Paneer Noodles",150,true],
+            ["Egg Friedrice",120,true],
+            ["Prawn Fried Rice",230,true],
+            ["Chicken Noodles",130,true],
+            ["Veg Garlic Fried Rice",140,true],
+            ["Veg Noodles",110,true],
+            ["Mashroom Fried Rice",150,true],
+            ["Veg Friedrice",110,true],
+            ["Chicken Garlic Fried Rice",150,true],
+            ["Non Mix Noodles",230,true],
+            ["Egg Noodles",120,true],
+            ["Chicken Garlic Noodles",150,true],
+            ["Chicken Friedrice",130,true],
+            ["Chicken S/w Noodles",150,true]
+          ]
+        },
+        {
+          "name": "MEALS",
+          "dishes": [
+            ["Lemon Rice",120,true],
+            ["Jeera Rice",110,true],
+            ["Meals",110,true],
+            ["Egg Meals",110,true],
+            ["Chicken Meals",130,true],
+            ["Tomato Rice",110,true],
+            ["Curd Rice",90,true]
+          ]
+        },
+        {
+          "name": "VEG STARTER",
+          "dishes": [
+            ["Paneer 65",180,true],
+            ["Mushroom Chilly",180,true],
+            ["Gobi 65",145,true],
+            ["Mushroom 65",180,true],
+            ["Paneer Chilly",180,true]
+          ]
+        },
+        {
+          "name": "BIRIYANI - NON VEG",
+          "dishes": [
+            ["Basmati Chicken Biriyani",160,true],
+            ["Chicken 65 Biriyani",190,true],
+            ["Thalassery Biryani (half)",110,true],
+            ["Basmati Chicken Fry Biriyani",180,true],
+            ["Fish Biriyani",190,true],
+            ["Prawn Biriyani",260,true],
+            ["Ghee Rice",110,true],
+            ["Chicken Fry Biriyani (half)",120,true],
+            ["Mutton Biriyani",360,true],
+            ["Chicken Fry Biriyani (full)",180,true],
+            ["Kadai Chicken Biriyani",190,true],
+            ["Basmathi Biriyani (half)",110,true],
+            ["Plain Biriyani (kushka)",90,true],
+            ["Thalasheri Chicken Biriyani",160,true],
+            ["Alfahm Biriyani",200,true],
+            ["Chilly Chicken Biriyani",210,true],
+            ["Hydrabadi Biriyani",170,true]
+          ]
+        },
+        {
+          "name": "WHITE RICE COMBO",
+          "dishes": [
+            ["White Rice Egg Curry",160,true],
+            ["White Rice Fish Curry",180,true],
+            ["White Rice Sahi Paneer",180,true],
+            ["White Rice Mutton Curry",270,true],
+            ["White Rice Mushroom Masala",180,true],
+            ["White Rice Veg Curry",160,true],
+            ["White Rice Gobi Masala",170,true]
+          ]
+        },
+        {
+          "name": "BEEF",
+          "dishes": [
+            ["Beef Kothu Porotta",150,true],
+            ["Beef Macroni",150,true],
+            ["White Rice Beef Curry",190,true],
+            ["Beef Noodles",150,true],
+            ["Beef Biriyani",170,true],
+            ["Beef Biriyani (h)",130,true],
+            ["Beef Rice",150,true],
+            ["Beef Mandhi",230,true]
+          ]
+        },
+        {
+          "name": "BIRIYANI - VEG",
+          "dishes": [
+            ["Mushroom Biriyani",230,true],
+            ["Chilly Gobi Biriyani",230,true],
+            ["Paneer Chilly Biriyani",230,true],
+            ["Gobi 65 Biriyani",190,true],
+            ["Veg Biriyani",150,false],
+            ["Paneer Biriyani",200,true]
+          ]
+        },
+        {
+          "name": "STARTERS",
+          "dishes": [
+            ["Dragon Chicken Q",220,true],
+            ["Alfham Chicken Q",140,true],
+            ["Prawn Roast Half",410,true],
+            ["Chicken Lollipop F",460,false],
+            ["Chicken 65 Bonless (h)",360,true],
+            ["Chicken 65 Q",160,true],
+            ["Chicken 65 F",560,true],
+            ["Alfham Chicken H",270,false],
+            ["Dragon Chicken H",370,true],
+            ["Dragon Chicken (f)",620,true],
+            ["Chicken Lollipop Q",170,false],
+            ["Tawa Chicken Quarter",150,true],
+            ["Chicken 65 Bonless Q",190,true],
+            ["Chicken Fry H",270,true],
+            ["Prawn Roast Full",760,true],
+            ["Chicken Lollipop H",290,false],
+            ["Chicken 65 Bonless (f)",610,true],
+            ["Prawn 65 Quarter",230,true],
+            ["Prawn 65 Full",760,true],
+            ["Prawn Roast Quarter",230,true],
+            ["Alfham Chicken Full",530,false],
+            ["Chicken Fry Q",160,true],
+            ["Chicken 65 H",290,true],
+            ["Chicken Fry F",420,true],
+            ["Prawn 65 Half",410,true]
+          ]
+        }
+      ]
+    }
+  ]
+}

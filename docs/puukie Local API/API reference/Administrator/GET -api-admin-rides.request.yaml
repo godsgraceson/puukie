@@ -1,0 +1,10 @@
+$kind: http-request
+name: GET /api/admin/rides
+description: Read up to 200 recent passenger rides
+url: "{{baseUrl}}/api/admin/rides"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 12000

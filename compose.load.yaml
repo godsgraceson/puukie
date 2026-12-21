@@ -1,0 +1,20 @@
+# Only scripts/load-test.sh should start this overlay, under a random project name.
+services:
+  app:
+    ports: !reset []
+    restart: "no"
+  db:
+    restart: "no"
+  load:
+    build:
+      context: ./scripts
+      dockerfile_inline: |
+        FROM node:24-bookworm-slim
+        COPY load-client.mjs /load-client.mjs
+        USER node
+    command: ["sleep", "infinity"]
+    read_only: true
+
+networks:
+  default:
+    internal: true

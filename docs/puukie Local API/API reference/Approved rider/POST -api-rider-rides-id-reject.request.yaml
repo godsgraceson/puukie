@@ -1,0 +1,10 @@
+$kind: http-request
+name: POST /api/rider/rides/:id/reject
+description: Acknowledge skipping a passenger request. It stays available to other riders
+url: "{{baseUrl}}/api/rider/rides/{{rideId}}/reject"
+method: POST
+auth:
+  type: bearer
+  credentials:
+    token: "{{riderToken}}"
+order: 9000

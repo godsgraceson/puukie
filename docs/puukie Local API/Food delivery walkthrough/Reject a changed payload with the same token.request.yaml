@@ -1,0 +1,29 @@
+$kind: http-request
+url: "{{baseUrl}}/api/orders"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "requestToken": "{{requestToken}}",
+      "restaurantId": {{restaurantId}},
+      "studentName": "Postman Test Student",
+      "studentPhone": "9000000004",
+      "deliveryLocation": "University Library",
+      "instructions": "Main entrance",
+      "items": [
+        {
+          "menuItemId": {{menuItemId}},
+          "quantity": 2
+        }
+      ]
+    }
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: pm.test('HTTP 409', () => pm.response.to.have.status(409));
+    language: text/javascript
+order: 11000

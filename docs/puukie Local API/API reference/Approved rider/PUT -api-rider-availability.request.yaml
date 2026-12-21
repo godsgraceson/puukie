@@ -1,0 +1,18 @@
+$kind: http-request
+name: PUT /api/rider/availability
+description: 'Set `{ "availability": true }` or `false`'
+url: "{{baseUrl}}/api/rider/availability"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "availability": true
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{riderToken}}"
+order: 2000

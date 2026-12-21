@@ -1,0 +1,10 @@
+$kind: http-request
+name: GET /api/orders/:id
+description: Track a food order and read its totals using the booking token
+url: "{{baseUrl}}/api/orders/{{orderId}}"
+method: GET
+headers:
+  X-Booking-Token: "{{orderBookingToken}}"
+auth:
+  type: noauth
+order: 13000

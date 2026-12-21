@@ -1,0 +1,90 @@
+name: puukie
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      production:
+        description: Promote the same images to production after staging passes
+        type: boolean
+        default: false
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@6044e13b5dc448c55e2357c09f80417699197238 # v6.2.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: bash scripts/test-payments.sh
+      - run: npm run build
+      - name: Check the assembled site with disposable Compose data
+        run: bash scripts/smoke-compose.sh
+
+  staging:
+    needs: verify
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    environment: staging
+    concurrency: puukie-staging
+    permissions: { contents: read, id-token: write }
+    outputs:
+      app: ${{ steps.images.outputs.app }}
+      setup: ${{ steps.images.outputs.setup }}
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: aws-actions/configure-aws-credentials@e7f100cf4c008499ea8adda475de1042d6975c7b # v6.2.0
+        with:
+          role-to-assume: ${{ vars.AWS_RELEASE_ROLE }}
+          aws-region: ${{ vars.AWS_REGION }}
+      - id: images
+        env:
+          ECR_REPOSITORY: ${{ vars.ECR_REPOSITORY }}
+        run: bash scripts/publish-images.sh
+      - name: Migrate and roll out to staging
+        env:
+          APP_IMAGE: ${{ steps.images.outputs.app }}
+          SETUP_IMAGE: ${{ steps.images.outputs.setup }}
+          ECS_CLUSTER: ${{ vars.ECS_CLUSTER }}
+          ECS_SERVICE: ${{ vars.ECS_SERVICE }}
+          SETUP_FAMILY: ${{ vars.SETUP_FAMILY }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: bash scripts/deploy-ecs.sh
+
+  production:
+    needs: staging
+    if: inputs.production == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: production
+    concurrency: puukie-production
+    permissions: { contents: read, id-token: write }
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - uses: aws-actions/configure-aws-credentials@e7f100cf4c008499ea8adda475de1042d6975c7b
+        with:
+          role-to-assume: ${{ vars.AWS_RELEASE_ROLE }}
+          aws-region: ${{ vars.AWS_REGION }}
+      - name: Promote the staging digests
+        env:
+          APP_IMAGE: ${{ needs.staging.outputs.app }}
+          SETUP_IMAGE: ${{ needs.staging.outputs.setup }}
+          ECS_CLUSTER: ${{ vars.ECS_CLUSTER }}
+          ECS_SERVICE: ${{ vars.ECS_SERVICE }}
+          SETUP_FAMILY: ${{ vars.SETUP_FAMILY }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: bash scripts/deploy-ecs.sh

@@ -1,0 +1,18 @@
+$kind: http-request
+name: POST /api/rider/rides/:id/messages
+description: Send a rider message on an assigned, accepted ride
+url: "{{baseUrl}}/api/rider/rides/{{rideId}}/messages"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "message": "On the way"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{riderToken}}"
+order: 10000

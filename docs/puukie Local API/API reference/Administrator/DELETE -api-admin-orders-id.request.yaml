@@ -1,0 +1,10 @@
+$kind: http-request
+name: DELETE /api/admin/orders/:id
+description: Delete an order and its line items after resolving any pickup. Use a disposable test order
+url: "{{baseUrl}}/api/admin/orders/{{orderId}}"
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 11000

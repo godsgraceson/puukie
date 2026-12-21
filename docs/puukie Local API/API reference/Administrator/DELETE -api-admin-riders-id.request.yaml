@@ -1,0 +1,10 @@
+$kind: http-request
+name: DELETE /api/admin/riders/:id
+description: Delete a rider and associated account
+url: "{{baseUrl}}/api/admin/riders/{{riderProfileId}}"
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 6000

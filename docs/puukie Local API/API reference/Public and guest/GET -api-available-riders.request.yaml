@@ -1,0 +1,8 @@
+$kind: http-request
+name: GET /api/available-riders
+description: List approved online riders without an active assignment
+url: "{{baseUrl}}/api/available-riders"
+method: GET
+auth:
+  type: noauth
+order: 14000

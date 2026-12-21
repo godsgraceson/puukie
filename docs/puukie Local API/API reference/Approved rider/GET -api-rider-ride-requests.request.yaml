@@ -1,0 +1,10 @@
+$kind: http-request
+name: GET /api/rider/ride-requests
+description: List pending passenger ride requests
+url: "{{baseUrl}}/api/rider/ride-requests"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{riderToken}}"
+order: 6000

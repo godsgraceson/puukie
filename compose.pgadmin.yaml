@@ -1,0 +1,4 @@
+services:
+  db:
+    ports:
+      - "127.0.0.1:${PUUKIE_PGADMIN_PORT:-55480}:5432"

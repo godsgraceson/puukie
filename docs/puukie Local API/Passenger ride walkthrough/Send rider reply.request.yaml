@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{baseUrl}}/api/rider/rides/{{rideId}}/messages"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "message": "I am on the way."
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{riderToken}}"
+scripts:
+  - type: afterResponse
+    code: pm.test('HTTP 201', () => pm.response.to.have.status(201));
+    language: text/javascript
+order: 6000

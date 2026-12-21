@@ -1,0 +1,10 @@
+$kind: http-request
+name: POST /api/rider/rides/:id/complete
+description: Complete the caller’s assigned passenger ride
+url: "{{baseUrl}}/api/rider/rides/{{rideId}}/complete"
+method: POST
+auth:
+  type: bearer
+  credentials:
+    token: "{{riderToken}}"
+order: 11000

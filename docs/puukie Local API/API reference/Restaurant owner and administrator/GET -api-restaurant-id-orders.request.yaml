@@ -1,0 +1,10 @@
+$kind: http-request
+name: GET /api/restaurant/:id/orders
+description: Get up to 100 recent orders with quantities, totals, and assigned rider
+url: "{{baseUrl}}/api/restaurant/{{orderId}}/orders"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{restaurantToken}}"
+order: 5000

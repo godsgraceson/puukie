@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev --workspace client -- --port $PORT --strictPort",
+  "outputDirectory": "client/dist",
+  "routes": [
+    { "src": "/api(?:/(.*))?", "dest": "/api/dispatch?__puukie_route=$1" },
+    { "handle": "filesystem" },
+    { "src": "/(?!@|src/|node_modules/|.*\\.[^/]+$).*", "dest": "/index.html" }
+  ]
+}

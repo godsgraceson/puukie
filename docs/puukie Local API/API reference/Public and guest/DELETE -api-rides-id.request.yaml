@@ -1,0 +1,10 @@
+$kind: http-request
+name: DELETE /api/rides/:id
+description: Cancel a pending ride using its booking token
+url: "{{baseUrl}}/api/rides/{{rideId}}"
+method: DELETE
+headers:
+  X-Booking-Token: "{{rideBookingToken}}"
+auth:
+  type: noauth
+order: 19000

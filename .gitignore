@@ -11,3 +11,7 @@ server/uploads/*
 !server/uploads/restaurants/.gitkeep
 server/prisma/dev.db
 server/prisma/dev.db-journal
+
+/server/generated/
+/.vercel/
+/output/load-testing/

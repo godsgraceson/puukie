@@ -1,67 +1,54 @@
-import React from "react";
-import { useState } from "react";
+import React, { useState } from "react";
+import { Link } from "react-router-dom";
 import { api } from "../services/api.js";
 
 export default function RiderRegister() {
-  const [form, setForm] = useState({
-    fullName: "",
-    gender: "",
-    registerNumber: "",
-    department: "",
-    year: "",
-    phoneNumber: "",
-    emailAddress: "",
-    password: "",
-    vehicleName: "",
-    vehicleRegisterNo: ""
-    
-  });
-  const [message, setMessage] = useState("");
+  const [registered, setRegistered] = useState(false);
   const [error, setError] = useState("");
+  const [busy, setBusy] = useState(false);
 
   async function submit(event) {
     event.preventDefault();
+    const details = Object.fromEntries(new FormData(event.currentTarget));
     setError("");
-    setMessage("");
-
+    setBusy(true);
     try {
-      const data = await api.post("/riders/register", form);
-      setMessage(data.message);
-      setForm({ fullName: "", registerNumber: "", department: "", year: "", phoneNumber: "", emailAddress: "", password: "", vehicleName: "", vehicleRegisterNo: "", gender: "" });
-    } catch (err) {
-      setError(err.message);
+      await api.post("/riders/register", details);
+      setRegistered(true);
+    } catch (error) {
+      setError(error.message);
+    } finally {
+      setBusy(false);
     }
   }
 
   return (
     <section className="page narrow">
-      <div className="section-head">
-        <h1>Register as Rider</h1>
-        <p>Submit your student details for manual admin approval.</p>
-      </div>
-      {message && <p className="success">{message}</p>}
-      {error && <p className="error">{error}</p>}
-      <form className="form card-form" onSubmit={submit}>
-        <input required placeholder="Full Name" value={form.fullName} onChange={(e) => setForm({ ...form, fullName: e.target.value })} />
-        <select
-          required
-          value={form.gender}
-          onChange={(e) => setForm({ ...form, gender: e.target.value })}
-          >
-          <option value="">Select Gender</option>
-          <option value="Male">Male</option>
-          <option value="Female">Female</option>
-</select>
-        <input required placeholder="Register Number" value={form.registerNumber} onChange={(e) => setForm({ ...form, registerNumber: e.target.value })} />
-        <input required placeholder="Department" value={form.department} onChange={(e) => setForm({ ...form, department: e.target.value })} />
-        <input required placeholder="Year" value={form.year} onChange={(e) => setForm({ ...form, year: e.target.value })} />
-        <input required placeholder="Phone Number" value={form.phoneNumber} onChange={(e) => setForm({ ...form, phoneNumber: e.target.value })} />
-        <input required type="email" placeholder="Email Address" value={form.emailAddress} onChange={(e) => setForm({ ...form, emailAddress: e.target.value })} />
-        <input required type="password" placeholder="Password" value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} />
-        <input required placeholder="Vehicle Name" value={form.vehicleName} onChange={(e) => setForm({ ...form, vehicleName: e.target.value })} />
-        <input required placeholder="Vehicle Register No." value={form.vehicleRegisterNo} onChange={(e) => setForm({ ...form, vehicleRegisterNo: e.target.value })} />
-        <button className="button button-green" type="submit">Submit Registration</button>
-      </form>
+      <div className="section-head"><h1>Become a rider</h1><p>Apply to give rides around Pondicherry University. An admin will review your student details before you can accept rides.</p></div>
+      {registered ? <div className="notice" role="status"><h2>Application received</h2><p>You can sign in after a campus admin approves your account.</p><Link className="button button-light" to="/ride">Back to campus rides</Link></div> : (
+        <form className="form card-form" onSubmit={submit}>
+          {error && <p className="error" role="alert">{error}</p>}
+          <label className="field">Full name<input required name="fullName" minLength={2} maxLength={100} autoComplete="name" /></label>
+          <div className="form-pair">
+            <label className="field">Student register number<input required name="registerNumber" minLength={2} maxLength={50} /></label>
+            <label className="field">Year of study<input required name="year" maxLength={20} /></label>
+          </div>
+          <div className="form-pair">
+            <label className="field">Department<input required name="department" minLength={2} maxLength={80} /></label>
+            <label className="field">Gender<select name="gender" defaultValue="Not specified"><option>Not specified</option><option>Male</option><option>Female</option><option>Other</option></select></label>
+          </div>
+          <div className="form-pair">
+            <label className="field">Vehicle name or model<input required name="vehicleName" minLength={2} maxLength={60} /></label>
+            <label className="field">Vehicle registration<input name="vehicleRegisterNo" maxLength={40} placeholder="If applicable" /></label>
+          </div>
+          <div className="form-pair">
+            <label className="field">Phone number<input required type="tel" name="phoneNumber" minLength={7} maxLength={20} autoComplete="tel" /></label>
+            <label className="field">Email address<input required type="email" name="emailAddress" maxLength={120} autoComplete="email" /></label>
+          </div>
+          <label className="field">Create a password<input required type="password" name="password" minLength={8} maxLength={72} autoComplete="new-password" /></label>
+          <button className="button" disabled={busy} type="submit">{busy ? "Submitting…" : "Submit application"}</button>
+        </form>
+      )}
     </section>
   );
 }

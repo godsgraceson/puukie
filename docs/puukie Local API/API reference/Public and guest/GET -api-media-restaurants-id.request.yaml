@@ -1,0 +1,8 @@
+$kind: http-request
+name: GET /api/media/restaurants/:id
+description: Fetch an uploaded restaurant image
+url: "{{baseUrl}}/api/media/restaurants/{{restaurantId}}"
+method: GET
+auth:
+  type: noauth
+order: 9000

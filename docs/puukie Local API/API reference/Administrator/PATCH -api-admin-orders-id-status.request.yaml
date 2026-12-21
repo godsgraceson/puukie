@@ -1,0 +1,18 @@
+$kind: http-request
+name: PATCH /api/admin/orders/:id/status
+description: Apply kitchen transitions or confirm delivery for an order already out for delivery
+url: "{{baseUrl}}/api/admin/orders/{{orderId}}/status"
+method: PATCH
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "status": "ACCEPTED"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 10000

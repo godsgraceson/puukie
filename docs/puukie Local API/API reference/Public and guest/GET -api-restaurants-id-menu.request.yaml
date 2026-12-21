@@ -1,0 +1,8 @@
+$kind: http-request
+name: GET /api/restaurants/:id/menu
+description: Fetch one restaurant, its current menu, and the delivery fee
+url: "{{baseUrl}}/api/restaurants/{{restaurantId}}/menu"
+method: GET
+auth:
+  type: noauth
+order: 8000

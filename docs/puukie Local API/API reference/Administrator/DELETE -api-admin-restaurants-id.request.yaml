@@ -1,0 +1,18 @@
+$kind: http-request
+name: DELETE /api/admin/restaurants/:id
+description: Archive a disposable test listing from the catalog. Set catalogRemovalRestaurantId to the test listing ID and type DELETE followed by its exact name.
+url: "{{baseUrl}}/api/admin/restaurants/{{catalogRemovalRestaurantId}}"
+method: DELETE
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "confirmation": "DELETE Local test restaurant"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 8500

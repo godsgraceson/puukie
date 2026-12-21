@@ -1,0 +1,22 @@
+$kind: http-request
+url: "{{baseUrl}}/api/orders/{{orderId}}"
+method: GET
+headers:
+  X-Booking-Token: "{{orderBookingToken}}"
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('HTTP 200', () => pm.response.to.have.status(200));
+      if (pm.response.code === 200) {
+        const order = pm.response.json();
+        pm.expect(order.status).to.eql('DELIVERED');
+        pm.expect(order.payment.status).to.eql('PAID');
+        pm.test('Tracking includes the saved delivery fee and total', () => {
+          pm.expect(order.deliveryFee).to.eql(35);
+          pm.expect(order.total).to.eql((Math.round(order.subtotal * 100) + 3500) / 100);
+        });
+      }
+    language: text/javascript
+order: 24000

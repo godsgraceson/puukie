@@ -1,0 +1,22 @@
+$kind: http-request
+name: POST /api/admin/users
+description: Create an admin or restaurant account
+url: "{{baseUrl}}/api/admin/users"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Another Local Owner",
+      "email": "local-owner+{{$timestamp}}@example.com",
+      "phone": "9000000011",
+      "password": "local-test-pass",
+      "role": "RESTAURANT"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 2000

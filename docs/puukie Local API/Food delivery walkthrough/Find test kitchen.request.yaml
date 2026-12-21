@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{baseUrl}}/api/restaurants"
+method: GET
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('HTTP 200', () => pm.response.to.have.status(200));
+      if (pm.response.code === 200) {
+        const kitchen = pm.response.json().find(restaurant => restaurant.name === 'puukie Test Kitchen');
+        pm.expect(kitchen, 'Run the local demo seed to create the test kitchen').to.exist;
+        pm.expect(kitchen.acceptsOrders).to.eql(true);
+        pm.collectionVariables.set('restaurantId', kitchen.id);
+      }
+    language: text/javascript
+order: 6000

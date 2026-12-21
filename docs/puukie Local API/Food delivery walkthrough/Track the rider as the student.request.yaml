@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{baseUrl}}/api/orders/{{orderId}}"
+method: GET
+headers:
+  X-Booking-Token: "{{orderBookingToken}}"
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('HTTP 200', () => pm.response.to.have.status(200));
+      if (pm.response.code === 200) {
+        const order = pm.response.json();
+        pm.expect(order.status).to.eql('OUT_FOR_DELIVERY');
+        pm.expect(order.assignedRider.user.name).to.be.a('string');
+      }
+    language: text/javascript
+order: 22000

@@ -1,0 +1,17 @@
+$kind: http-request
+name: POST /api/rides/:id/messages
+description: Send a message as the guest on an accepted ride
+url: "{{baseUrl}}/api/rides/{{rideId}}/messages"
+method: POST
+headers:
+  X-Booking-Token: "{{rideBookingToken}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "message": "Campus gate"
+    }
+auth:
+  type: noauth
+order: 18000

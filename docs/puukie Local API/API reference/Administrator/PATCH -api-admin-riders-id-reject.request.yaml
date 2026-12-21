@@ -1,0 +1,10 @@
+$kind: http-request
+name: PATCH /api/admin/riders/:id/reject
+description: Revoke rider approval and release uncollected food deliveries
+url: "{{baseUrl}}/api/admin/riders/{{riderProfileId}}/reject"
+method: PATCH
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 5000

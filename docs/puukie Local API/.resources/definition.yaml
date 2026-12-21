@@ -1,0 +1,18 @@
+$kind: collection
+description: Run a walkthrough folder against the demo seed. Use API reference requests individually. Reference DELETE requests modify local data.
+variables:
+  baseUrl: http://127.0.0.1:5001
+  demoPassword: password123
+  adminToken: ""
+  restaurantToken: ""
+  riderToken: ""
+  restaurantId: ""
+  catalogRemovalRestaurantId: ""
+  menuItemId: ""
+  riderProfileId: ""
+  orderId: ""
+  rideId: ""
+  requestToken: ""
+  orderBookingToken: ""
+  rideBookingToken: ""
+  legacyPath: ""

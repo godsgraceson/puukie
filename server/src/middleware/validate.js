@@ -8,7 +8,7 @@ export function validate(schema) {
 
     if (!result.success) {
       return res.status(400).json({
-        message: "Validation failed.",
+        message: result.error.issues[0]?.message || "Check the submitted fields.",
         errors: result.error.flatten()
       });
     }

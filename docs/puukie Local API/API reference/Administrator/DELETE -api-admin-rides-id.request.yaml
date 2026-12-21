@@ -1,0 +1,10 @@
+$kind: http-request
+name: DELETE /api/admin/rides/:id
+description: Delete a ride and its chat. Use a disposable test ride
+url: "{{baseUrl}}/api/admin/rides/{{rideId}}"
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 14000

@@ -1,0 +1,8 @@
+$kind: http-request
+name: GET /api/ready
+description: Check the migrated payment table
+url: "{{baseUrl}}/api/ready"
+method: GET
+auth:
+  type: noauth
+order: 19000

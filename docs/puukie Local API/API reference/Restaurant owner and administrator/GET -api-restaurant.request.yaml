@@ -1,0 +1,10 @@
+$kind: http-request
+name: GET /api/restaurant
+description: List restaurants the caller manages, with menus
+url: "{{baseUrl}}/api/restaurant"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{restaurantToken}}"
+order: 1000

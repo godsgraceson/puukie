@@ -1,0 +1,10 @@
+$kind: http-request
+name: GET /api/rider/ride-history
+description: Read assigned rides and chat history
+url: "{{baseUrl}}/api/rider/ride-history"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{riderToken}}"
+order: 7000

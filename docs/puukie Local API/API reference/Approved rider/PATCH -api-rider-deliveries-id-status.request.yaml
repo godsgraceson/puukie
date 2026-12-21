@@ -1,0 +1,18 @@
+$kind: http-request
+name: PATCH /api/rider/deliveries/:id/status
+description: Use OUT_FOR_DELIVERY at pickup. At delivery, send DELIVERED and include cashCollected set to true after collecting COD.
+url: "{{baseUrl}}/api/rider/deliveries/{{orderId}}/status"
+method: PATCH
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "status": "OUT_FOR_DELIVERY"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{riderToken}}"
+order: 5000

@@ -1,33 +1,22 @@
 import "dotenv/config";
 import bcrypt from "bcryptjs";
-import { PrismaClient } from "@prisma/client";
+import { prisma } from "../src/prisma.js";
+import { importCampusCatalog } from "./catalog/import.js";
 
-const prisma = new PrismaClient();
 
 async function main() {
+  if (process.env.SEED_DEMO !== "true") throw new Error("Set SEED_DEMO=true for a disposable demo database.");
   const password = await bcrypt.hash("password123", 10);
 
   const admin = await prisma.user.upsert({
     where: { email: "admin@puukie.local" },
     update: {},
     create: {
-      name: "Puukie Admin",
+      name: "puukie Admin",
       email: "admin@puukie.local",
       phone: "9000000000",
       password,
       role: "ADMIN"
-    }
-  });
-
-  const owner = await prisma.user.upsert({
-    where: { email: "owner@puukie.local" },
-    update: {},
-    create: {
-      name: "Campus Cafe Owner",
-      email: "owner@puukie.local",
-      phone: "9000000001",
-      password,
-      role: "RESTAURANT"
     }
   });
 
@@ -59,51 +48,32 @@ async function main() {
     }
   });
 
-  const restaurant = await prisma.restaurant.upsert({
-    where: { id: 1 },
+  const catalog = await importCampusCatalog(prisma);
+  const owner = await prisma.user.upsert({
+    where: { email: "kitchen@puukie.local" },
     update: {},
     create: {
-      ownerId: owner.id,
-      name: "Campus Cafe",
-      description: "Fresh snacks, meals, and drinks near the central block.",
-      openingHours: "9:00 AM - 8:00 PM",
-      image: null
+      name: "Test Kitchen Owner", email: "kitchen@puukie.local", phone: "9000000003", password, role: "RESTAURANT"
     }
   });
 
-  const count = await prisma.menuItem.count({ where: { restaurantId: restaurant.id } });
-  if (count === 0) {
-    await prisma.menuItem.createMany({
-      data: [
-        {
-          restaurantId: restaurant.id,
-          name: "Veg Sandwich",
-          description: "Grilled sandwich with vegetables and cheese.",
-          price: 60,
-          category: "Snacks",
-          inStock: true
-        },
-        {
-          restaurantId: restaurant.id,
-          name: "Lemon Rice",
-          description: "Light campus lunch with peanuts and curry leaves.",
-          price: 80,
-          category: "Meals",
-          inStock: true
-        },
-        {
-          restaurantId: restaurant.id,
-          name: "Cold Coffee",
-          description: "Chilled coffee with milk.",
-          price: 50,
-          category: "Drinks",
-          inStock: false
-        }
-      ]
+  await prisma.$transaction(async (tx) => {
+    const existing = await tx.restaurant.findFirst({ where: { ownerId: owner.id, name: "puukie Test Kitchen" } });
+    if (existing) return;
+    await tx.restaurant.create({
+      data: {
+        ownerId: owner.id,
+        name: "puukie Test Kitchen",
+        description: "Demo restaurant for testing campus food orders.",
+        openingHours: "10:00 AM – 9:00 PM",
+        menuItems: { create: [
+          { name: "Masala Dosa", description: "", category: "Meals", price: 65 },
+          { name: "Lime Soda", description: "", category: "Drinks", price: 25 }
+        ] }
+      }
     });
-  }
-
-  console.log({ admin: admin.email, owner: owner.email, rider: riderUser.email, password: "password123" });
+  }, { isolationLevel: "Serializable" });
+  console.log({ admin: admin.email, restaurant: owner.email, rider: riderUser.email, password: "password123", catalog });
 }
 
 main()

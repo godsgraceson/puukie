@@ -1,0 +1,65 @@
+name: puukie
+
+x-database-env: &database-env
+  DATABASE_URL: "postgresql://puukie:${PUUKIE_DB_PASSWORD:?Set PUUKIE_DB_PASSWORD in the root .env}@db:5432/puukie"
+
+services:
+  db:
+    image: postgres:18-bookworm
+    environment:
+      POSTGRES_DB: puukie
+      POSTGRES_USER: puukie
+      POSTGRES_PASSWORD: "${PUUKIE_DB_PASSWORD:?Set PUUKIE_DB_PASSWORD in the root .env}"
+    volumes:
+      - postgres-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", 'pg_isready -h 127.0.0.1 -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"']
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    restart: unless-stopped
+
+  setup:
+    build:
+      context: .
+      target: database-tools
+    environment: *database-env
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["sh", "-ec", "npm run prisma:deploy --workspace server && npm run catalog:import --workspace server"]
+
+  app:
+    build:
+      context: .
+      target: app
+    init: true
+    environment:
+      <<: *database-env
+      JWT_SECRET: "${PUUKIE_JWT_SECRET:?Set PUUKIE_JWT_SECRET in the root .env}"
+      JWT_EXPIRES_IN: "${PUUKIE_JWT_EXPIRES_IN:-1d}"
+      CLIENT_ORIGIN: "http://localhost:${PUUKIE_HTTP_PORT:-8080},http://127.0.0.1:${PUUKIE_HTTP_PORT:-8080}"
+      RAZORPAY_MODE: "${RAZORPAY_MODE:-off}"
+      RAZORPAY_KEY_ID: "${RAZORPAY_KEY_ID:-}"
+      RAZORPAY_KEY_SECRET: "${RAZORPAY_KEY_SECRET:-}"
+      RAZORPAY_WEBHOOK_SECRET: "${RAZORPAY_WEBHOOK_SECRET:-}"
+    ports:
+      - "127.0.0.1:${PUUKIE_HTTP_PORT:-8080}:5001"
+    depends_on:
+      db:
+        condition: service_healthy
+      setup:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:5001/api/health').then(response => process.exit(response.ok ? 0 : 1)).catch(() => process.exit(1))"
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  postgres-data:

@@ -1,0 +1,22 @@
+$kind: http-request
+name: POST /api/restaurant/:id/menu
+description: Add a dish with name, description, price, category and stock, plus optional image
+url: "{{baseUrl}}/api/restaurant/{{restaurantId}}/menu"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Lemon soda",
+      "description": "",
+      "price": 35,
+      "category": "Drinks",
+      "inStock": true
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{restaurantToken}}"
+order: 7000

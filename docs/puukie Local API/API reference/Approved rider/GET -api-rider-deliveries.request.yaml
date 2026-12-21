@@ -1,0 +1,10 @@
+$kind: http-request
+name: GET /api/rider/deliveries
+description: Read the ready queue and the rider’s own food deliveries
+url: "{{baseUrl}}/api/rider/deliveries"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{riderToken}}"
+order: 3000

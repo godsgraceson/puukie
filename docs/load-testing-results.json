@@ -1,0 +1,1414 @@
+{
+  "baseline": [
+    {
+      "project": "puukie-load-2fd55e27b4900e1d",
+      "started": "2026-12-19T11:47:11.106Z",
+      "docker": {
+        "engine": "29.10.1",
+        "arch": "aarch64",
+        "cpus": 8,
+        "memoryBytes": 4106539008
+      },
+      "compose": "5.8.1",
+      "appImage": "sha256:60064c3b734ddee707d3c7d702b4e5e04b7bd043d73b1bc8c7df7cbb94599362",
+      "node": "v24.24.0",
+      "fixtures": {
+        "postgres": "18.7 (Debian 18.7-1.pgdg12+5)",
+        "restaurants": 18,
+        "menuItems": 2353,
+        "orders": 0,
+        "rides": 0
+      },
+      "phases": [
+        {
+          "phase": "discover",
+          "requests": 20,
+          "failures": 0,
+          "statuses": {
+            "200": 20
+          },
+          "p50ms": 86.15,
+          "p95ms": 150.21,
+          "p99ms": 166.84,
+          "elapsedMs": 251.32,
+          "successfulRps": 79.58,
+          "byRoute": {
+            "catalog": {
+              "requests": 10,
+              "failures": 0,
+              "statuses": {
+                "200": 10
+              },
+              "p50ms": 119.76,
+              "p95ms": 166.84,
+              "p99ms": 166.84
+            },
+            "menu": {
+              "requests": 10,
+              "failures": 0,
+              "statuses": {
+                "200": 10
+              },
+              "p50ms": 43.91,
+              "p95ms": 86.15,
+              "p99ms": 86.15
+            }
+          }
+        },
+        {
+          "phase": "fixture",
+          "requests": 20,
+          "failures": 0,
+          "statuses": {
+            "201": 20
+          },
+          "p50ms": 5.97,
+          "p95ms": 9.62,
+          "p99ms": 41.15,
+          "elapsedMs": 163.78,
+          "successfulRps": 122.11,
+          "byRoute": {
+            "order": {
+              "requests": 10,
+              "failures": 0,
+              "statuses": {
+                "201": 10
+              },
+              "p50ms": 7.11,
+              "p95ms": 41.15,
+              "p99ms": 41.15
+            },
+            "ride": {
+              "requests": 10,
+              "failures": 0,
+              "statuses": {
+                "201": 10
+              },
+              "p50ms": 4.02,
+              "p95ms": 9.62,
+              "p99ms": 9.62
+            }
+          }
+        },
+        {
+          "phase": "warmup",
+          "requests": 200,
+          "failures": 0,
+          "statuses": {
+            "200": 200
+          },
+          "p50ms": 8.82,
+          "p95ms": 14.15,
+          "p99ms": 17.93,
+          "elapsedMs": 188.2,
+          "successfulRps": 1062.67,
+          "byRoute": {
+            "catalog": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "200": 40
+              },
+              "p50ms": 6.96,
+              "p95ms": 10.57,
+              "p99ms": 12.15
+            },
+            "menu": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "200": 40
+              },
+              "p50ms": 11.63,
+              "p95ms": 17.93,
+              "p99ms": 19.23
+            },
+            "riders": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "200": 40
+              },
+              "p50ms": 6.79,
+              "p95ms": 11.06,
+              "p99ms": 13.68
+            },
+            "trackOrder": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "200": 40
+              },
+              "p50ms": 9.45,
+              "p95ms": 13.49,
+              "p99ms": 14.58
+            },
+            "trackRide": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "200": 40
+              },
+              "p50ms": 9.08,
+              "p95ms": 14.05,
+              "p99ms": 17.31
+            }
+          }
+        },
+        {
+          "phase": "read10",
+          "requests": 2000,
+          "failures": 0,
+          "statuses": {
+            "200": 2000
+          },
+          "p50ms": 5.91,
+          "p95ms": 10.58,
+          "p99ms": 13.8,
+          "elapsedMs": 1273.69,
+          "successfulRps": 1570.24,
+          "byRoute": {
+            "catalog": {
+              "requests": 400,
+              "failures": 0,
+              "statuses": {
+                "200": 400
+              },
+              "p50ms": 4.8,
+              "p95ms": 7.56,
+              "p99ms": 10.45
+            },
+            "menu": {
+              "requests": 400,
+              "failures": 0,
+              "statuses": {
+                "200": 400
+              },
+              "p50ms": 8.32,
+              "p95ms": 13.17,
+              "p99ms": 15.9
+            },
+            "riders": {
+              "requests": 400,
+              "failures": 0,
+              "statuses": {
+                "200": 400
+              },
+              "p50ms": 4.69,
+              "p95ms": 7.94,
+              "p99ms": 10.53
+            },
+            "trackOrder": {
+              "requests": 400,
+              "failures": 0,
+              "statuses": {
+                "200": 400
+              },
+              "p50ms": 6.36,
+              "p95ms": 9.68,
+              "p99ms": 11.82
+            },
+            "trackRide": {
+              "requests": 400,
+              "failures": 0,
+              "statuses": {
+                "200": 400
+              },
+              "p50ms": 5.83,
+              "p95ms": 9.3,
+              "p99ms": 11.26
+            }
+          }
+        },
+        {
+          "phase": "read30",
+          "requests": 3000,
+          "failures": 0,
+          "statuses": {
+            "200": 3000
+          },
+          "p50ms": 16.4,
+          "p95ms": 28.06,
+          "p99ms": 34.72,
+          "elapsedMs": 1749.83,
+          "successfulRps": 1714.45,
+          "byRoute": {
+            "catalog": {
+              "requests": 600,
+              "failures": 0,
+              "statuses": {
+                "200": 600
+              },
+              "p50ms": 12.15,
+              "p95ms": 19.19,
+              "p99ms": 24.56
+            },
+            "menu": {
+              "requests": 600,
+              "failures": 0,
+              "statuses": {
+                "200": 600
+              },
+              "p50ms": 23.03,
+              "p95ms": 34.67,
+              "p99ms": 41.3
+            },
+            "riders": {
+              "requests": 600,
+              "failures": 0,
+              "statuses": {
+                "200": 600
+              },
+              "p50ms": 12.31,
+              "p95ms": 18.97,
+              "p99ms": 24.13
+            },
+            "trackOrder": {
+              "requests": 600,
+              "failures": 0,
+              "statuses": {
+                "200": 600
+              },
+              "p50ms": 17.72,
+              "p95ms": 26.68,
+              "p99ms": 31.43
+            },
+            "trackRide": {
+              "requests": 600,
+              "failures": 0,
+              "statuses": {
+                "200": 600
+              },
+              "p50ms": 17.23,
+              "p95ms": 26.76,
+              "p99ms": 31.61
+            }
+          }
+        },
+        {
+          "phase": "read50",
+          "requests": 5000,
+          "failures": 0,
+          "statuses": {
+            "200": 5000
+          },
+          "p50ms": 25.2,
+          "p95ms": 38.48,
+          "p99ms": 46.16,
+          "elapsedMs": 2579.82,
+          "successfulRps": 1938.12,
+          "byRoute": {
+            "catalog": {
+              "requests": 1000,
+              "failures": 0,
+              "statuses": {
+                "200": 1000
+              },
+              "p50ms": 18.17,
+              "p95ms": 23.57,
+              "p99ms": 30.27
+            },
+            "riders": {
+              "requests": 1000,
+              "failures": 0,
+              "statuses": {
+                "200": 1000
+              },
+              "p50ms": 18.26,
+              "p95ms": 24.14,
+              "p99ms": 29.06
+            },
+            "trackOrder": {
+              "requests": 1000,
+              "failures": 0,
+              "statuses": {
+                "200": 1000
+              },
+              "p50ms": 26.85,
+              "p95ms": 34.39,
+              "p99ms": 40.04
+            },
+            "trackRide": {
+              "requests": 1000,
+              "failures": 0,
+              "statuses": {
+                "200": 1000
+              },
+              "p50ms": 26.56,
+              "p95ms": 34.39,
+              "p99ms": 39.33
+            },
+            "menu": {
+              "requests": 1000,
+              "failures": 0,
+              "statuses": {
+                "200": 1000
+              },
+              "p50ms": 35.75,
+              "p95ms": 46.16,
+              "p99ms": 49.8
+            }
+          }
+        },
+        {
+          "phase": "book",
+          "requests": 200,
+          "failures": 88,
+          "statuses": {
+            "200": 34,
+            "201": 78,
+            "409": 82,
+            "500": 6
+          },
+          "p50ms": 21.78,
+          "p95ms": 39.25,
+          "p99ms": 45.79,
+          "elapsedMs": 279.16,
+          "successfulRps": 401.2,
+          "byRoute": {
+            "order": {
+              "requests": 160,
+              "failures": 88,
+              "statuses": {
+                "200": 34,
+                "201": 38,
+                "409": 82,
+                "500": 6
+              },
+              "p50ms": 24.31,
+              "p95ms": 39.61,
+              "p99ms": 47.22
+            },
+            "ride": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "201": 40
+              },
+              "p50ms": 6.18,
+              "p95ms": 9.11,
+              "p99ms": 11.82
+            }
+          },
+          "matchedPairs": 34
+        }
+      ],
+      "saved": {
+        "orders": 48,
+        "payments": 48,
+        "lines": 48,
+        "correctOrders": 48,
+        "rides": 50
+      }
+    },
+    {
+      "project": "puukie-load-d48615a58095e6e1",
+      "started": "2026-12-19T11:47:43.453Z",
+      "docker": {
+        "engine": "29.10.1",
+        "arch": "aarch64",
+        "cpus": 8,
+        "memoryBytes": 4106539008
+      },
+      "compose": "5.8.1",
+      "appImage": "sha256:68274d8887a9ce3dc2082f185f3c79cdb1aa66e482eb744270f28241907902bf",
+      "node": "v24.24.0",
+      "fixtures": {
+        "postgres": "18.7 (Debian 18.7-1.pgdg12+5)",
+        "restaurants": 18,
+        "menuItems": 2353,
+        "orders": 0,
+        "rides": 0
+      },
+      "phases": [
+        {
+          "phase": "discover",
+          "requests": 20,
+          "failures": 0,
+          "statuses": {
+            "200": 20
+          },
+          "p50ms": 98.16,
+          "p95ms": 204.46,
+          "p99ms": 204.66,
+          "elapsedMs": 316.7,
+          "successfulRps": 63.15,
+          "byRoute": {
+            "catalog": {
+              "requests": 10,
+              "failures": 0,
+              "statuses": {
+                "200": 10
+              },
+              "p50ms": 137.07,
+              "p95ms": 204.66,
+              "p99ms": 204.66
+            },
+            "menu": {
+              "requests": 10,
+              "failures": 0,
+              "statuses": {
+                "200": 10
+              },
+              "p50ms": 55.03,
+              "p95ms": 140.11,
+              "p99ms": 140.11
+            }
+          }
+        },
+        {
+          "phase": "fixture",
+          "requests": 20,
+          "failures": 0,
+          "statuses": {
+            "201": 20
+          },
+          "p50ms": 5.68,
+          "p95ms": 10.71,
+          "p99ms": 37.38,
+          "elapsedMs": 156.12,
+          "successfulRps": 128.11,
+          "byRoute": {
+            "order": {
+              "requests": 10,
+              "failures": 0,
+              "statuses": {
+                "201": 10
+              },
+              "p50ms": 6.47,
+              "p95ms": 37.38,
+              "p99ms": 37.38
+            },
+            "ride": {
+              "requests": 10,
+              "failures": 0,
+              "statuses": {
+                "201": 10
+              },
+              "p50ms": 3.38,
+              "p95ms": 10.71,
+              "p99ms": 10.71
+            }
+          }
+        },
+        {
+          "phase": "warmup",
+          "requests": 200,
+          "failures": 0,
+          "statuses": {
+            "200": 200
+          },
+          "p50ms": 9.06,
+          "p95ms": 14.97,
+          "p99ms": 19.53,
+          "elapsedMs": 193.99,
+          "successfulRps": 1031,
+          "byRoute": {
+            "catalog": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "200": 40
+              },
+              "p50ms": 7.15,
+              "p95ms": 12.24,
+              "p99ms": 13.53
+            },
+            "menu": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "200": 40
+              },
+              "p50ms": 11.91,
+              "p95ms": 19.53,
+              "p99ms": 22.05
+            },
+            "riders": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "200": 40
+              },
+              "p50ms": 6.75,
+              "p95ms": 9.78,
+              "p99ms": 11.19
+            },
+            "trackOrder": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "200": 40
+              },
+              "p50ms": 9.74,
+              "p95ms": 14.97,
+              "p99ms": 16.23
+            },
+            "trackRide": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "200": 40
+              },
+              "p50ms": 9.01,
+              "p95ms": 12.45,
+              "p99ms": 15.65
+            }
+          }
+        },
+        {
+          "phase": "read10",
+          "requests": 2000,
+          "failures": 0,
+          "statuses": {
+            "200": 2000
+          },
+          "p50ms": 6.05,
+          "p95ms": 10.84,
+          "p99ms": 13.83,
+          "elapsedMs": 1309.93,
+          "successfulRps": 1526.8,
+          "byRoute": {
+            "catalog": {
+              "requests": 400,
+              "failures": 0,
+              "statuses": {
+                "200": 400
+              },
+              "p50ms": 4.97,
+              "p95ms": 7.88,
+              "p99ms": 9.54
+            },
+            "menu": {
+              "requests": 400,
+              "failures": 0,
+              "statuses": {
+                "200": 400
+              },
+              "p50ms": 8.4,
+              "p95ms": 12.73,
+              "p99ms": 15.93
+            },
+            "riders": {
+              "requests": 400,
+              "failures": 0,
+              "statuses": {
+                "200": 400
+              },
+              "p50ms": 4.74,
+              "p95ms": 8.62,
+              "p99ms": 10.6
+            },
+            "trackOrder": {
+              "requests": 400,
+              "failures": 0,
+              "statuses": {
+                "200": 400
+              },
+              "p50ms": 6.45,
+              "p95ms": 10.65,
+              "p99ms": 12.68
+            },
+            "trackRide": {
+              "requests": 400,
+              "failures": 0,
+              "statuses": {
+                "200": 400
+              },
+              "p50ms": 6,
+              "p95ms": 10.1,
+              "p99ms": 12.06
+            }
+          }
+        },
+        {
+          "phase": "read30",
+          "requests": 3000,
+          "failures": 0,
+          "statuses": {
+            "200": 3000
+          },
+          "p50ms": 16.42,
+          "p95ms": 29.34,
+          "p99ms": 36.41,
+          "elapsedMs": 1763.29,
+          "successfulRps": 1701.37,
+          "byRoute": {
+            "catalog": {
+              "requests": 600,
+              "failures": 0,
+              "statuses": {
+                "200": 600
+              },
+              "p50ms": 11.93,
+              "p95ms": 19.92,
+              "p99ms": 24.05
+            },
+            "riders": {
+              "requests": 600,
+              "failures": 0,
+              "statuses": {
+                "200": 600
+              },
+              "p50ms": 11.85,
+              "p95ms": 20.44,
+              "p99ms": 23.78
+            },
+            "menu": {
+              "requests": 600,
+              "failures": 0,
+              "statuses": {
+                "200": 600
+              },
+              "p50ms": 22.8,
+              "p95ms": 36.4,
+              "p99ms": 38.68
+            },
+            "trackOrder": {
+              "requests": 600,
+              "failures": 0,
+              "statuses": {
+                "200": 600
+              },
+              "p50ms": 17.33,
+              "p95ms": 27.88,
+              "p99ms": 32.17
+            },
+            "trackRide": {
+              "requests": 600,
+              "failures": 0,
+              "statuses": {
+                "200": 600
+              },
+              "p50ms": 16.94,
+              "p95ms": 27.24,
+              "p99ms": 31.52
+            }
+          }
+        },
+        {
+          "phase": "read50",
+          "requests": 5000,
+          "failures": 0,
+          "statuses": {
+            "200": 5000
+          },
+          "p50ms": 25.77,
+          "p95ms": 39.4,
+          "p99ms": 51.19,
+          "elapsedMs": 2644.04,
+          "successfulRps": 1891.05,
+          "byRoute": {
+            "catalog": {
+              "requests": 1000,
+              "failures": 0,
+              "statuses": {
+                "200": 1000
+              },
+              "p50ms": 18.3,
+              "p95ms": 24.79,
+              "p99ms": 33.32
+            },
+            "riders": {
+              "requests": 1000,
+              "failures": 0,
+              "statuses": {
+                "200": 1000
+              },
+              "p50ms": 18.86,
+              "p95ms": 25.57,
+              "p99ms": 32.83
+            },
+            "trackOrder": {
+              "requests": 1000,
+              "failures": 0,
+              "statuses": {
+                "200": 1000
+              },
+              "p50ms": 27.51,
+              "p95ms": 36.98,
+              "p99ms": 46.21
+            },
+            "trackRide": {
+              "requests": 1000,
+              "failures": 0,
+              "statuses": {
+                "200": 1000
+              },
+              "p50ms": 27.07,
+              "p95ms": 35.53,
+              "p99ms": 48.38
+            },
+            "menu": {
+              "requests": 1000,
+              "failures": 0,
+              "statuses": {
+                "200": 1000
+              },
+              "p50ms": 35.74,
+              "p95ms": 46.41,
+              "p99ms": 65.18
+            }
+          }
+        },
+        {
+          "phase": "book",
+          "requests": 200,
+          "failures": 87,
+          "statuses": {
+            "200": 35,
+            "201": 78,
+            "409": 80,
+            "500": 7
+          },
+          "p50ms": 21.63,
+          "p95ms": 38.26,
+          "p99ms": 44.06,
+          "elapsedMs": 279.1,
+          "successfulRps": 404.87,
+          "byRoute": {
+            "order": {
+              "requests": 160,
+              "failures": 87,
+              "statuses": {
+                "200": 35,
+                "201": 38,
+                "409": 80,
+                "500": 7
+              },
+              "p50ms": 24.04,
+              "p95ms": 38.87,
+              "p99ms": 45.18
+            },
+            "ride": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "201": 40
+              },
+              "p50ms": 5.68,
+              "p95ms": 10.34,
+              "p99ms": 10.93
+            }
+          },
+          "matchedPairs": 35
+        }
+      ],
+      "saved": {
+        "orders": 48,
+        "payments": 48,
+        "lines": 48,
+        "correctOrders": 48,
+        "rides": 50
+      }
+    },
+    {
+      "project": "puukie-load-5fc0562c127058bd",
+      "started": "2026-12-19T11:48:16.377Z",
+      "docker": {
+        "engine": "29.10.1",
+        "arch": "aarch64",
+        "cpus": 8,
+        "memoryBytes": 4106539008
+      },
+      "compose": "5.8.1",
+      "appImage": "sha256:cd83436f1dd88b6ebfc36c3bc681a105889214ba177215111b779085ed6eea37",
+      "node": "v24.24.0",
+      "fixtures": {
+        "postgres": "18.7 (Debian 18.7-1.pgdg12+5)",
+        "restaurants": 18,
+        "menuItems": 2353,
+        "orders": 0,
+        "rides": 0
+      },
+      "phases": [
+        {
+          "phase": "discover",
+          "requests": 20,
+          "failures": 0,
+          "statuses": {
+            "200": 20
+          },
+          "p50ms": 116.85,
+          "p95ms": 285.93,
+          "p99ms": 301.43,
+          "elapsedMs": 446.84,
+          "successfulRps": 44.76,
+          "byRoute": {
+            "catalog": {
+              "requests": 10,
+              "failures": 0,
+              "statuses": {
+                "200": 10
+              },
+              "p50ms": 201.84,
+              "p95ms": 301.43,
+              "p99ms": 301.43
+            },
+            "menu": {
+              "requests": 10,
+              "failures": 0,
+              "statuses": {
+                "200": 10
+              },
+              "p50ms": 84.45,
+              "p95ms": 116.85,
+              "p99ms": 116.85
+            }
+          }
+        },
+        {
+          "phase": "fixture",
+          "requests": 20,
+          "failures": 0,
+          "statuses": {
+            "201": 20
+          },
+          "p50ms": 6.11,
+          "p95ms": 10.3,
+          "p99ms": 36.33,
+          "elapsedMs": 162.5,
+          "successfulRps": 123.08,
+          "byRoute": {
+            "order": {
+              "requests": 10,
+              "failures": 0,
+              "statuses": {
+                "201": 10
+              },
+              "p50ms": 7.17,
+              "p95ms": 36.33,
+              "p99ms": 36.33
+            },
+            "ride": {
+              "requests": 10,
+              "failures": 0,
+              "statuses": {
+                "201": 10
+              },
+              "p50ms": 3.68,
+              "p95ms": 10.3,
+              "p99ms": 10.3
+            }
+          }
+        },
+        {
+          "phase": "warmup",
+          "requests": 200,
+          "failures": 0,
+          "statuses": {
+            "200": 200
+          },
+          "p50ms": 11.89,
+          "p95ms": 19.24,
+          "p99ms": 22.41,
+          "elapsedMs": 259.96,
+          "successfulRps": 769.35,
+          "byRoute": {
+            "catalog": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "200": 40
+              },
+              "p50ms": 9.32,
+              "p95ms": 13.91,
+              "p99ms": 15.82
+            },
+            "menu": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "200": 40
+              },
+              "p50ms": 15.45,
+              "p95ms": 22.41,
+              "p99ms": 26.83
+            },
+            "riders": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "200": 40
+              },
+              "p50ms": 8.95,
+              "p95ms": 13.04,
+              "p99ms": 14.72
+            },
+            "trackOrder": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "200": 40
+              },
+              "p50ms": 12.75,
+              "p95ms": 18.89,
+              "p99ms": 21.15
+            },
+            "trackRide": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "200": 40
+              },
+              "p50ms": 12.76,
+              "p95ms": 16.17,
+              "p99ms": 17.72
+            }
+          }
+        },
+        {
+          "phase": "read10",
+          "requests": 2000,
+          "failures": 0,
+          "statuses": {
+            "200": 2000
+          },
+          "p50ms": 6.53,
+          "p95ms": 13.19,
+          "p99ms": 19.35,
+          "elapsedMs": 1479.86,
+          "successfulRps": 1351.48,
+          "byRoute": {
+            "catalog": {
+              "requests": 400,
+              "failures": 0,
+              "statuses": {
+                "200": 400
+              },
+              "p50ms": 5.21,
+              "p95ms": 9.67,
+              "p99ms": 12.37
+            },
+            "menu": {
+              "requests": 400,
+              "failures": 0,
+              "statuses": {
+                "200": 400
+              },
+              "p50ms": 9.07,
+              "p95ms": 16.29,
+              "p99ms": 21.77
+            },
+            "riders": {
+              "requests": 400,
+              "failures": 0,
+              "statuses": {
+                "200": 400
+              },
+              "p50ms": 5.25,
+              "p95ms": 10.55,
+              "p99ms": 23.66
+            },
+            "trackOrder": {
+              "requests": 400,
+              "failures": 0,
+              "statuses": {
+                "200": 400
+              },
+              "p50ms": 7.04,
+              "p95ms": 13.18,
+              "p99ms": 18.99
+            },
+            "trackRide": {
+              "requests": 400,
+              "failures": 0,
+              "statuses": {
+                "200": 400
+              },
+              "p50ms": 6.35,
+              "p95ms": 12.58,
+              "p99ms": 17.25
+            }
+          }
+        },
+        {
+          "phase": "read30",
+          "requests": 3000,
+          "failures": 0,
+          "statuses": {
+            "200": 3000
+          },
+          "p50ms": 18.01,
+          "p95ms": 34.3,
+          "p99ms": 46.43,
+          "elapsedMs": 1968.21,
+          "successfulRps": 1524.23,
+          "byRoute": {
+            "catalog": {
+              "requests": 600,
+              "failures": 0,
+              "statuses": {
+                "200": 600
+              },
+              "p50ms": 13.01,
+              "p95ms": 23.39,
+              "p99ms": 36.06
+            },
+            "riders": {
+              "requests": 600,
+              "failures": 0,
+              "statuses": {
+                "200": 600
+              },
+              "p50ms": 13.21,
+              "p95ms": 23.78,
+              "p99ms": 37.6
+            },
+            "menu": {
+              "requests": 600,
+              "failures": 0,
+              "statuses": {
+                "200": 600
+              },
+              "p50ms": 24.77,
+              "p95ms": 42.54,
+              "p99ms": 59.58
+            },
+            "trackOrder": {
+              "requests": 600,
+              "failures": 0,
+              "statuses": {
+                "200": 600
+              },
+              "p50ms": 18.96,
+              "p95ms": 32.61,
+              "p99ms": 46.07
+            },
+            "trackRide": {
+              "requests": 600,
+              "failures": 0,
+              "statuses": {
+                "200": 600
+              },
+              "p50ms": 18.6,
+              "p95ms": 32.98,
+              "p99ms": 54.13
+            }
+          }
+        },
+        {
+          "phase": "read50",
+          "requests": 5000,
+          "failures": 0,
+          "statuses": {
+            "200": 5000
+          },
+          "p50ms": 28.19,
+          "p95ms": 50.33,
+          "p99ms": 64.59,
+          "elapsedMs": 3062.63,
+          "successfulRps": 1632.58,
+          "byRoute": {
+            "catalog": {
+              "requests": 1000,
+              "failures": 0,
+              "statuses": {
+                "200": 1000
+              },
+              "p50ms": 20.5,
+              "p95ms": 33.68,
+              "p99ms": 47.84
+            },
+            "riders": {
+              "requests": 1000,
+              "failures": 0,
+              "statuses": {
+                "200": 1000
+              },
+              "p50ms": 20.87,
+              "p95ms": 35.07,
+              "p99ms": 40.82
+            },
+            "trackOrder": {
+              "requests": 1000,
+              "failures": 0,
+              "statuses": {
+                "200": 1000
+              },
+              "p50ms": 30.59,
+              "p95ms": 47.91,
+              "p99ms": 60.59
+            },
+            "trackRide": {
+              "requests": 1000,
+              "failures": 0,
+              "statuses": {
+                "200": 1000
+              },
+              "p50ms": 30.13,
+              "p95ms": 48.04,
+              "p99ms": 66.15
+            },
+            "menu": {
+              "requests": 1000,
+              "failures": 0,
+              "statuses": {
+                "200": 1000
+              },
+              "p50ms": 39.79,
+              "p95ms": 60.92,
+              "p99ms": 85.55
+            }
+          }
+        },
+        {
+          "phase": "book",
+          "requests": 200,
+          "failures": 87,
+          "statuses": {
+            "200": 36,
+            "201": 77,
+            "409": 78,
+            "500": 9
+          },
+          "p50ms": 24.17,
+          "p95ms": 45.94,
+          "p99ms": 62.41,
+          "elapsedMs": 326.79,
+          "successfulRps": 345.79,
+          "byRoute": {
+            "order": {
+              "requests": 160,
+              "failures": 87,
+              "statuses": {
+                "200": 36,
+                "201": 37,
+                "409": 78,
+                "500": 9
+              },
+              "p50ms": 26.81,
+              "p95ms": 46.7,
+              "p99ms": 67.32
+            },
+            "ride": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "201": 40
+              },
+              "p50ms": 6.96,
+              "p95ms": 10.95,
+              "p99ms": 11.7
+            }
+          },
+          "matchedPairs": 36
+        }
+      ],
+      "saved": {
+        "orders": 47,
+        "payments": 47,
+        "lines": 47,
+        "correctOrders": 47,
+        "rides": 50
+      }
+    }
+  ],
+  "isolatedExperimentBookingOnly": [
+    {
+      "project": "puukie-load-824deb38210c277e",
+      "started": "2026-12-19T11:49:00.960Z",
+      "docker": {
+        "engine": "29.10.1",
+        "arch": "aarch64",
+        "cpus": 8,
+        "memoryBytes": 4106539008
+      },
+      "compose": "5.8.1",
+      "appImage": "sha256:924fc1c17184db5f67daa4ab668751c613f17effb01e03f6e28f70cae26053a3",
+      "node": "v24.24.0",
+      "fixtures": {
+        "postgres": "18.7 (Debian 18.7-1.pgdg12+5)",
+        "restaurants": 18,
+        "menuItems": 2353,
+        "orders": 0,
+        "rides": 0
+      },
+      "phases": [
+        {
+          "phase": "book",
+          "requests": 200,
+          "failures": 2,
+          "statuses": {
+            "200": 79,
+            "201": 119,
+            "409": 2
+          },
+          "p50ms": 21.05,
+          "p95ms": 169.57,
+          "p99ms": 300.58,
+          "elapsedMs": 746.45,
+          "successfulRps": 265.26,
+          "byRoute": {
+            "order": {
+              "requests": 160,
+              "failures": 2,
+              "statuses": {
+                "200": 79,
+                "201": 79,
+                "409": 2
+              },
+              "p50ms": 30.48,
+              "p95ms": 175.44,
+              "p99ms": 365.82
+            },
+            "ride": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "201": 40
+              },
+              "p50ms": 3.03,
+              "p95ms": 6.63,
+              "p99ms": 7.76
+            }
+          },
+          "matchedPairs": 79
+        }
+      ],
+      "saved": {
+        "orders": 89,
+        "payments": 89,
+        "lines": 89,
+        "correctOrders": 89,
+        "rides": 50
+      }
+    },
+    {
+      "project": "puukie-load-f790efb4ebbfdc1b",
+      "started": "2026-12-19T11:49:35.368Z",
+      "docker": {
+        "engine": "29.10.1",
+        "arch": "aarch64",
+        "cpus": 8,
+        "memoryBytes": 4106539008
+      },
+      "compose": "5.8.1",
+      "appImage": "sha256:f4cb36867ade35d64a77a13fd64cd2301e7c331be03b727bd52cfe203ab842f1",
+      "node": "v24.24.0",
+      "fixtures": {
+        "postgres": "18.7 (Debian 18.7-1.pgdg12+5)",
+        "restaurants": 18,
+        "menuItems": 2353,
+        "orders": 0,
+        "rides": 0
+      },
+      "phases": [
+        {
+          "phase": "book",
+          "requests": 200,
+          "failures": 2,
+          "statuses": {
+            "200": 79,
+            "201": 119,
+            "409": 2
+          },
+          "p50ms": 16.05,
+          "p95ms": 148.68,
+          "p99ms": 392.69,
+          "elapsedMs": 732.94,
+          "successfulRps": 270.15,
+          "byRoute": {
+            "order": {
+              "requests": 160,
+              "failures": 2,
+              "statuses": {
+                "200": 79,
+                "201": 79,
+                "409": 2
+              },
+              "p50ms": 24.38,
+              "p95ms": 205.25,
+              "p99ms": 473.32
+            },
+            "ride": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "201": 40
+              },
+              "p50ms": 3.34,
+              "p95ms": 6.07,
+              "p99ms": 7.51
+            }
+          },
+          "matchedPairs": 79
+        }
+      ],
+      "saved": {
+        "orders": 89,
+        "payments": 89,
+        "lines": 89,
+        "correctOrders": 89,
+        "rides": 50
+      }
+    },
+    {
+      "project": "puukie-load-d6eda2d332bbf717",
+      "started": "2026-12-19T11:50:08.890Z",
+      "docker": {
+        "engine": "29.10.1",
+        "arch": "aarch64",
+        "cpus": 8,
+        "memoryBytes": 4106539008
+      },
+      "compose": "5.8.1",
+      "appImage": "sha256:0eeed700335f1445f39abbc56af986d7f4dd4bfaa977bcc0abe5e1278c76ef8d",
+      "node": "v24.24.0",
+      "fixtures": {
+        "postgres": "18.7 (Debian 18.7-1.pgdg12+5)",
+        "restaurants": 18,
+        "menuItems": 2353,
+        "orders": 0,
+        "rides": 0
+      },
+      "phases": [
+        {
+          "phase": "book",
+          "requests": 200,
+          "failures": 0,
+          "statuses": {
+            "200": 80,
+            "201": 120
+          },
+          "p50ms": 10.9,
+          "p95ms": 149.77,
+          "p99ms": 425.02,
+          "elapsedMs": 654.33,
+          "successfulRps": 305.66,
+          "byRoute": {
+            "order": {
+              "requests": 160,
+              "failures": 0,
+              "statuses": {
+                "200": 80,
+                "201": 80
+              },
+              "p50ms": 16.09,
+              "p95ms": 212.03,
+              "p99ms": 426.01
+            },
+            "ride": {
+              "requests": 40,
+              "failures": 0,
+              "statuses": {
+                "201": 40
+              },
+              "p50ms": 2.43,
+              "p95ms": 8.35,
+              "p99ms": 14.01
+            }
+          },
+          "matchedPairs": 80
+        }
+      ],
+      "saved": {
+        "orders": 90,
+        "payments": 90,
+        "lines": 90,
+        "correctOrders": 90,
+        "rides": 50
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+$kind: http-request
+name: POST /api/admin/orders/:id/payment/sync
+description: Reconcile an online payment as an administrator
+url: "{{baseUrl}}/api/admin/orders/{{orderId}}/payment/sync"
+method: POST
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 20000

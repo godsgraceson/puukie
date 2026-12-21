@@ -2,9 +2,13 @@ import express from "express";
 import { prisma } from "../prisma.js";
 import { asyncHandler } from "../utils/asyncHandler.js";
 import { authenticate, authorize } from "../middleware/auth.js";
-import { menuImageUpload, restaurantImageUpload } from "../middleware/upload.js";
+import { catalogImageUpload } from "../middleware/upload.js";
+import { uploadedImageId, withCatalogImage } from "../utils/catalog.js";
 import { validate } from "../middleware/validate.js";
-import { idSchema, menuItemSchema, restaurantSchema, statusSchema } from "../validation/schemas.js";
+import { changeKitchenStatus, FoodOrderError, orderTotals, privateOrderFields } from "../services/food-orders.js";
+import { foodOrderStatusSchema, idSchema, menuItemSchema, restaurantSchema } from "../validation/schemas.js";
+
+import { paymentSummary } from "../services/payments.js";
 
 export const restaurantRouter = express.Router();
 
@@ -20,9 +24,12 @@ async function ownedRestaurant(req, restaurantId) {
 restaurantRouter.get("/", asyncHandler(async (req, res) => {
   const restaurants = await prisma.restaurant.findMany({
     where: req.user.role === "ADMIN" ? {} : { ownerId: req.user.id },
-    include: { menuItems: true }
+    include: { upload: uploadedImageId.restaurants, menuItems: { include: { upload: uploadedImageId["menu-items"] } } }
   });
-  res.json(restaurants);
+  res.json(restaurants.map((restaurant) => ({
+    ...withCatalogImage(restaurant, "restaurants"),
+    menuItems: restaurant.menuItems.map((item) => withCatalogImage(item, "menu-items"))
+  })));
 }));
 
 restaurantRouter.post("/", validate(restaurantSchema), asyncHandler(async (req, res) => {
@@ -40,7 +47,7 @@ restaurantRouter.post("/", validate(restaurantSchema), asyncHandler(async (req, 
   res.status(201).json(restaurant);
 }));
 
-restaurantRouter.put("/:id", validate(idSchema), restaurantImageUpload.single("image"), validate(restaurantSchema), asyncHandler(async (req, res) => {
+restaurantRouter.put("/:id", validate(idSchema), catalogImageUpload, validate(restaurantSchema), asyncHandler(async (req, res) => {
   const restaurant = await ownedRestaurant(req, req.validated.params.id);
   if (!restaurant) return res.status(404).json({ message: "Restaurant not found." });
   if (restaurant === false) return res.status(403).json({ message: "Forbidden." });
@@ -51,17 +58,28 @@ restaurantRouter.put("/:id", validate(idSchema), restaurantImageUpload.single("i
       name: req.validated.body.name,
       description: req.validated.body.description,
       openingHours: req.validated.body.openingHours,
-      image: req.file?.path || restaurant.image
-    }
+      upload: req.catalogImage ? { upsert: { create: req.catalogImage, update: req.catalogImage } } : undefined
+    },
+    include: { upload: uploadedImageId.restaurants }
   });
-  res.json(updated);
+  res.json(withCatalogImage(updated, "restaurants"));
 }));
 
 restaurantRouter.delete("/:id", validate(idSchema), asyncHandler(async (req, res) => {
   const restaurant = await ownedRestaurant(req, req.validated.params.id);
   if (!restaurant) return res.status(404).json({ message: "Restaurant not found." });
   if (restaurant === false) return res.status(403).json({ message: "Forbidden." });
-  await prisma.restaurant.delete({ where: { id: restaurant.id } });
+  await prisma.$transaction(async (tx) => {
+    const active = await tx.foodOrder.findFirst({
+      where: { restaurantId: restaurant.id, OR: [
+        { status: { in: ["PENDING", "ACCEPTED", "PREPARING", "READY", "OUT_FOR_DELIVERY"] } },
+        { payment: { is: { OR: [{ method: "ONLINE" }, { paidAt: { not: null } }] } } }
+      ] },
+      select: { id: true }
+    });
+    if (active) throw new FoodOrderError(409, "Active orders or payment history require keeping this restaurant. Ask an admin to archive it.");
+    await tx.restaurant.delete({ where: { id: restaurant.id } });
+  }, { isolationLevel: "Serializable" });
   res.json({ message: "Restaurant deleted." });
 }));
 
@@ -70,37 +88,23 @@ restaurantRouter.get("/:id/orders", validate(idSchema), asyncHandler(async (req,
   if (!restaurant) return res.status(404).json({ message: "Restaurant not found." });
   if (restaurant === false) return res.status(403).json({ message: "Forbidden." });
   const orders = await prisma.foodOrder.findMany({
-    where: { restaurantId: restaurant.id },
-    include: { items: { include: { menuItem: true } } },
+    where: { restaurantId: restaurant.id, status: { not: "AWAITING_PAYMENT" } },
+    omit: privateOrderFields,
+    include: { payment: paymentSummary, items: { include: { menuItem: true } }, assignedRider: { select: { user: { select: { name: true } } } } },
     orderBy: { createdAt: "desc" },
     take: 100
   });
-  res.json(orders);
+  res.json(orders.map(orderTotals));
 }));
 
-restaurantRouter.patch("/orders/:id/status", validate(statusSchema), asyncHandler(async (req, res) => {
-  const order = await prisma.foodOrder.findUnique({
-    where: { id: req.validated.params.id },
-    include: { restaurant: true }
-  });
-  if (!order) return res.status(404).json({ message: "Order not found." });
-  if (req.user.role !== "ADMIN" && order.restaurant.ownerId !== req.user.id) {
-    return res.status(403).json({ message: "Forbidden." });
-  }
-  if (!["PENDING", "ACCEPTED", "PREPARING", "READY", "DELIVERED", "CANCELLED"].includes(req.validated.body.status)) {
-    return res.status(400).json({ message: "Invalid order status." });
-  }
-  const updated = await prisma.foodOrder.update({
-    where: { id: order.id },
-    data: { status: req.validated.body.status }
-  });
-  res.json(updated);
+restaurantRouter.patch("/orders/:id/status", validate(foodOrderStatusSchema), asyncHandler(async (req, res) => {
+  res.json(await changeKitchenStatus(req.validated.params.id, req.validated.body.status, req.user, req.validated.body.cashCollected));
 }));
 
 restaurantRouter.post(
   "/:id/menu",
   validate(idSchema),
-  menuImageUpload.single("image"),
+  catalogImageUpload,
   validate(menuItemSchema),
   asyncHandler(async (req, res) => {
     const restaurant = await ownedRestaurant(req, req.validated.params.id);
@@ -115,17 +119,18 @@ restaurantRouter.post(
         price: req.validated.body.price,
         category: req.validated.body.category,
         inStock: req.validated.body.inStock,
-        image: req.file?.path || null
-      }
+        upload: req.catalogImage ? { create: req.catalogImage } : undefined
+      },
+      include: { upload: uploadedImageId["menu-items"] }
     });
-    res.status(201).json(item);
+    res.status(201).json(withCatalogImage(item, "menu-items"));
   })
 );
 
 restaurantRouter.put(
   "/menu/:id",
   validate(idSchema),
-  menuImageUpload.single("image"),
+  catalogImageUpload,
   validate(menuItemSchema),
   asyncHandler(async (req, res) => {
     const item = await prisma.menuItem.findUnique({
@@ -145,10 +150,11 @@ restaurantRouter.put(
         price: req.validated.body.price,
         category: req.validated.body.category,
         inStock: req.validated.body.inStock,
-        image: req.file?.path || item.image
-      }
+        upload: req.catalogImage ? { upsert: { create: req.catalogImage, update: req.catalogImage } } : undefined
+      },
+      include: { upload: uploadedImageId["menu-items"] }
     });
-    res.json(updated);
+    res.json(withCatalogImage(updated, "menu-items"));
   })
 );
 

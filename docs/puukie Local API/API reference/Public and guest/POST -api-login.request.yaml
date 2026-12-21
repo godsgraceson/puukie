@@ -1,0 +1,17 @@
+$kind: http-request
+name: POST /api/login
+description: Sign in with `email` and `password`. Returns a JWT and safe user fields
+url: "{{baseUrl}}/api/login"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "email": "admin@puukie.local",
+      "password": "{{demoPassword}}"
+    }
+auth:
+  type: noauth
+order: 4000

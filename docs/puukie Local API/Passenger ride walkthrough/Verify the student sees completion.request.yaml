@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{baseUrl}}/api/rides/{{rideId}}"
+method: GET
+headers:
+  X-Booking-Token: "{{rideBookingToken}}"
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('HTTP 200', () => pm.response.to.have.status(200));
+      if (pm.response.code === 200) {
+        pm.expect(pm.response.json().status).to.eql('COMPLETED');
+      }
+    language: text/javascript
+order: 9000

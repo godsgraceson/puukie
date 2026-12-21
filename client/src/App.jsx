@@ -1,5 +1,5 @@
 import React from "react";
-import { Navigate, Route, Routes } from "react-router-dom";
+import { Link, Route, Routes } from "react-router-dom";
 import { PublicLayout } from "./layouts/PublicLayout.jsx";
 import { ProtectedRoute } from "./components/ProtectedRoute.jsx";
 import Landing from "./pages/Landing.jsx";
@@ -21,7 +21,7 @@ export default function App() {
         <Route path="/rider/register" element={<RiderRegister />} />
         <Route path="/login" element={<Login />} />
         <Route path="/dashboard" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
-        <Route path="*" element={<Navigate to="/" />} />
+        <Route path="*" element={<section className="page narrow"><h1>Page not found</h1><p>Head home to browse food delivery or campus rides.</p><Link className="button" to="/">Back home</Link></section>} />
       </Route>
     </Routes>
   );

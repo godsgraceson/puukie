@@ -1,0 +1,10 @@
+$kind: http-request
+name: POST /api/orders/:id/checkout
+description: Get the hosted checkout URL for a pending online food order
+url: "{{baseUrl}}/api/orders/{{orderId}}/checkout"
+method: POST
+headers:
+  X-Booking-Token: "{{orderBookingToken}}"
+auth:
+  type: noauth
+order: 20000

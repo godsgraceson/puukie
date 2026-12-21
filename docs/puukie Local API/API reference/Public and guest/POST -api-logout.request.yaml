@@ -1,0 +1,8 @@
+$kind: http-request
+name: POST /api/logout
+description: Acknowledge logout. The caller discards the JWT
+url: "{{baseUrl}}/api/logout"
+method: POST
+auth:
+  type: noauth
+order: 5000

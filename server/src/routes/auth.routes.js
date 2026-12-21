@@ -1,5 +1,6 @@
 import express from "express";
 import bcrypt from "bcryptjs";
+import rateLimit from "express-rate-limit";
 import { prisma } from "../prisma.js";
 import { asyncHandler } from "../utils/asyncHandler.js";
 import { signToken } from "../utils/tokens.js";
@@ -7,11 +8,18 @@ import { validate } from "../middleware/validate.js";
 import { loginSchema, riderRegistrationSchema } from "../validation/schemas.js";
 
 export const authRouter = express.Router();
+const authLimit = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  limit: 16,
+  standardHeaders: "draft-7",
+  legacyHeaders: false,
+  message: { message: "Too many attempts. Try again in a few minutes." }
+});
 
-authRouter.post("/login", validate(loginSchema), asyncHandler(async (req, res) => {
+authRouter.post("/login", authLimit, validate(loginSchema), asyncHandler(async (req, res) => {
   const { email, password } = req.validated.body;
-  const user = await prisma.user.findUnique({
-    where: { email },
+  const user = await prisma.user.findFirst({
+    where: { email: { equals: email, mode: "insensitive" } },
     include: { riderProfile: true, restaurants: true }
   });
 
@@ -44,6 +52,7 @@ authRouter.post("/logout", (_req, res) => {
 
 authRouter.post(
   "/riders/register",
+  authLimit,
   validate(riderRegistrationSchema),
   asyncHandler(async (req, res) => {
     const {

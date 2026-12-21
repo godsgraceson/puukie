@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{baseUrl}}/api/rider/deliveries"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{riderToken}}"
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('HTTP 200', () => pm.response.to.have.status(200));
+      if (pm.response.code === 200) {
+        const order = pm.response.json().available.find(item => item.id === Number(pm.collectionVariables.get('orderId')));
+        pm.expect(order).to.exist;
+        pm.expect(order.itemCount).to.eql(3);
+        pm.expect(order).to.not.have.property('studentPhone');
+      }
+    language: text/javascript
+order: 18000

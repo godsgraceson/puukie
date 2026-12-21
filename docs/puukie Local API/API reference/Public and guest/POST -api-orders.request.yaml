@@ -1,0 +1,32 @@
+$kind: http-request
+name: POST /api/orders
+description: Place a guest food order and read its item subtotal, saved delivery fee, total, and booking token
+url: "{{baseUrl}}/api/orders"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "requestToken": "{{requestToken}}",
+      "restaurantId": {{restaurantId}},
+      "paymentMethod": "COD",
+      "studentName": "Postman Test Student",
+      "studentPhone": "9000000004",
+      "deliveryLocation": "University Library",
+      "instructions": "Main entrance",
+      "items": [
+        {
+          "menuItemId": {{menuItemId}},
+          "quantity": 3
+        }
+      ]
+    }
+auth:
+  type: noauth
+scripts:
+  - type: beforeRequest
+    code: pm.collectionVariables.set('requestToken', pm.variables.replaceIn('{{$guid}}'));
+    language: text/javascript
+order: 12000

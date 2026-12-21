@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{baseUrl}}/api/rides/{{rideId}}/messages"
+method: POST
+headers:
+  X-Booking-Token: "{{rideBookingToken}}"
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "message": "I am at the library entrance."
+    }
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: pm.test('HTTP 201', () => pm.response.to.have.status(201));
+    language: text/javascript
+order: 5000

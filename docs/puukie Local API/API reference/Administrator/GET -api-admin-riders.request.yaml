@@ -1,0 +1,10 @@
+$kind: http-request
+name: GET /api/admin/riders
+description: List rider profiles and approval status
+url: "{{baseUrl}}/api/admin/riders"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 3000

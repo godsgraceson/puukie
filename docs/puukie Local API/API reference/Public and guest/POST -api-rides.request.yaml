@@ -1,0 +1,24 @@
+$kind: http-request
+name: POST /api/rides
+description: Request a passenger ride and receive a booking token
+url: "{{baseUrl}}/api/rides"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "requestToken": "{{requestToken}}",
+      "studentName": "Postman Test Student",
+      "studentPhone": "9000000004",
+      "pickupLocation": "University Library",
+      "destination": "Main Gate"
+    }
+auth:
+  type: noauth
+scripts:
+  - type: beforeRequest
+    code: pm.collectionVariables.set('requestToken', pm.variables.replaceIn('{{$guid}}'));
+    language: text/javascript
+order: 15000

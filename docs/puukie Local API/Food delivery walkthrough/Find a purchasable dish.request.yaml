@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{baseUrl}}/api/restaurants/{{restaurantId}}/menu"
+method: GET
+auth:
+  type: noauth
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('HTTP 200', () => pm.response.to.have.status(200));
+      if (pm.response.code === 200) {
+        const { menu, deliveryFee } = pm.response.json();
+        pm.test('Menu shows a ₹35 delivery fee', () => pm.expect(deliveryFee).to.eql(35));
+        const orderable = menu.filter(item => item.inStock && item.price > 0);
+        const dish = orderable.find(item => item.name === 'Masala Dosa') || orderable[0];
+        pm.expect(dish).to.exist;
+        pm.collectionVariables.set('menuItemId', dish.id);
+        pm.collectionVariables.set('unitPrice', dish.price);
+      }
+    language: text/javascript
+order: 7000

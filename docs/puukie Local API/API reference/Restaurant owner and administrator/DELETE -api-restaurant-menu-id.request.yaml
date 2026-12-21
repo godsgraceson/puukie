@@ -1,0 +1,10 @@
+$kind: http-request
+name: DELETE /api/restaurant/menu/:id
+description: Delete an unused dish. Referenced dishes can be marked out of stock
+url: "{{baseUrl}}/api/restaurant/menu/{{menuItemId}}"
+method: DELETE
+auth:
+  type: bearer
+  credentials:
+    token: "{{restaurantToken}}"
+order: 9000

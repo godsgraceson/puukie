@@ -1,0 +1,10 @@
+$kind: http-request
+name: POST /api/rider/rides/:id/accept
+description: Claim a passenger ride
+url: "{{baseUrl}}/api/rider/rides/{{rideId}}/accept"
+method: POST
+auth:
+  type: bearer
+  credentials:
+    token: "{{riderToken}}"
+order: 8000

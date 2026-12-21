@@ -1,0 +1,10 @@
+$kind: http-request
+name: GET /api/rides/:id/messages
+description: Read ride chat messages using the ride booking token
+url: "{{baseUrl}}/api/rides/{{rideId}}/messages"
+method: GET
+headers:
+  X-Booking-Token: "{{rideBookingToken}}"
+auth:
+  type: noauth
+order: 17000

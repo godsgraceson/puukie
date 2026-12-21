@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{baseUrl}}/api/restaurant/{{restaurantId}}/orders"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{restaurantToken}}"
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('HTTP 200', () => pm.response.to.have.status(200));
+      if (pm.response.code === 200) {
+        const incoming = pm.response.json().find(order => order.id === Number(pm.collectionVariables.get('orderId')));
+        pm.expect(incoming).to.exist;
+        pm.expect(incoming.items[0].quantity).to.eql(3);
+        pm.expect(incoming.status).to.eql('PENDING');
+      }
+    language: text/javascript
+order: 13000

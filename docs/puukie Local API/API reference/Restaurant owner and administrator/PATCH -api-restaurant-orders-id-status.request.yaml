@@ -1,0 +1,18 @@
+$kind: http-request
+name: PATCH /api/restaurant/orders/:id/status
+description: 'Change kitchen status with `{ "status": "ACCEPTED" }` or the next valid status'
+url: "{{baseUrl}}/api/restaurant/orders/{{orderId}}/status"
+method: PATCH
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "status": "ACCEPTED"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{restaurantToken}}"
+order: 6000

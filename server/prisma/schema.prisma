@@ -1,10 +1,12 @@
 generator client {
-  provider = "prisma-client-js"
+  provider            = "prisma-client"
+  output              = "../generated/prisma"
+  moduleFormat        = "esm"
+  importFileExtension = "ts"
 }
 
 datasource db {
-  provider = "sqlite"
-  url      = env("DATABASE_URL")
+  provider = "postgresql"
 }
 
 model User {
@@ -32,18 +34,24 @@ model RiderProfile {
   gender          String          @default("Not specified")
   user            User            @relation(fields: [userId], references: [id], onDelete: Cascade)
   rides           RideRequest[]
+  deliveries      FoodOrder[]
 }
 
 model Restaurant {
   id            Int          @id @default(autoincrement())
-  ownerId       Int
+  ownerId       Int?
   name          String
   description   String
   openingHours  String
   image         String?
-  owner         User         @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  sourceUrl     String?      @unique
+  archived      Boolean      @default(false)
+  owner         User?        @relation(fields: [ownerId], references: [id], onDelete: Cascade)
   menuItems     MenuItem[]
   orders        FoodOrder[]
+  upload        RestaurantImage?
+
+  @@index([ownerId])
 }
 
 model MenuItem {
@@ -51,12 +59,15 @@ model MenuItem {
   restaurantId  Int
   name          String
   description   String
-  price         Float
+  price         Float?
   image         String?
   category      String
   inStock       Boolean          @default(true)
   restaurant    Restaurant       @relation(fields: [restaurantId], references: [id], onDelete: Cascade)
   orderItems    FoodOrderItem[]
+  upload        MenuImage?
+
+  @@index([restaurantId])
 }
 
 model FoodOrder {
@@ -65,17 +76,46 @@ model FoodOrder {
   studentName       String
   studentPhone      String
   deliveryLocation  String
+  deliveryFee       Int              @default(0)
   instructions      String?
+  accessHash        String?          @unique
+  requestFingerprint String?
+  assignedRiderId   Int?
   status            String           @default("PENDING")
   createdAt         DateTime         @default(now())
   restaurant        Restaurant       @relation(fields: [restaurantId], references: [id], onDelete: Cascade)
+  assignedRider     RiderProfile?    @relation(fields: [assignedRiderId], references: [id], onDelete: SetNull)
   items             FoodOrderItem[]
+  payment           Payment?
+
+  @@index([restaurantId, createdAt])
+  @@index([status, assignedRiderId, createdAt])
+  @@index([assignedRiderId, createdAt])
+}
+
+model Payment {
+  orderId          Int       @id
+  order            FoodOrder @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  method           String
+  status           String
+  amountPaise      BigInt
+  reference        String    @unique @default(uuid())
+  gatewayMode      String?
+  linkId           String?   @unique
+  gatewayPaymentId String?   @unique
+  refundId         String?   @unique
+  collectedBy      Int?
+  paidAt           DateTime?
+  updatedAt        DateTime  @updatedAt
+
+  @@index([status, updatedAt])
 }
 
 model FoodOrderItem {
   id          Int        @id @default(autoincrement())
   orderId     Int
   menuItemId  Int
+  itemName    String?
   quantity    Int
   price       Float
   order       FoodOrder  @relation(fields: [orderId], references: [id], onDelete: Cascade)
@@ -90,9 +130,13 @@ model RideRequest {
   destination     String
   assignedRiderId Int?
   status          String        @default("PENDING")
+  accessHash      String?       @unique
   createdAt       DateTime      @default(now())
   assignedRider   RiderProfile? @relation(fields: [assignedRiderId], references: [id], onDelete: SetNull)
   messages        RideMessage[]
+
+  @@index([status, createdAt])
+  @@index([assignedRiderId, createdAt])
 }
 
 model RideMessage {
@@ -102,4 +146,20 @@ model RideMessage {
   message   String
   createdAt DateTime    @default(now())
   ride      RideRequest @relation(fields: [rideId], references: [id], onDelete: Cascade)
+
+  @@index([rideId, id])
+}
+
+model RestaurantImage {
+  restaurantId Int        @id
+  mimeType     String
+  data         Bytes
+  restaurant   Restaurant @relation(fields: [restaurantId], references: [id], onDelete: Cascade)
+}
+
+model MenuImage {
+  menuItemId Int      @id
+  mimeType   String
+  data       Bytes
+  menuItem   MenuItem @relation(fields: [menuItemId], references: [id], onDelete: Cascade)
 }

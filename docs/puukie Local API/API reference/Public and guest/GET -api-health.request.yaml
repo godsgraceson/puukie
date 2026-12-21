@@ -1,0 +1,8 @@
+$kind: http-request
+name: GET /api/health
+description: API process health. On the Vercel site, `/` serves the website
+url: "{{baseUrl}}/api/health"
+method: GET
+auth:
+  type: noauth
+order: 3000

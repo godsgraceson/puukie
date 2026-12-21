@@ -1,0 +1,20 @@
+$kind: http-request
+name: PUT /api/restaurant/:id
+description: Update restaurant profile and optionally upload a photo
+url: "{{baseUrl}}/api/restaurant/{{restaurantId}}"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Local test restaurant",
+      "description": "Sample for API testing",
+      "openingHours": "10 AM to 9 PM"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{restaurantToken}}"
+order: 3000

@@ -1,0 +1,8 @@
+$kind: http-request
+name: GET /uploads/*
+description: Serve legacy files on the direct local Express server, when present
+url: "{{baseUrl}}/uploads/{{legacyPath}}"
+method: GET
+auth:
+  type: noauth
+order: 11000

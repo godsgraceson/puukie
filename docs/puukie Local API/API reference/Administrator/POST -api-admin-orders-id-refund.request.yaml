@@ -1,0 +1,10 @@
+$kind: http-request
+name: POST /api/admin/orders/:id/refund
+description: Request a full refund of a cancelled online order after verification
+url: "{{baseUrl}}/api/admin/orders/{{orderId}}/refund"
+method: POST
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 21000

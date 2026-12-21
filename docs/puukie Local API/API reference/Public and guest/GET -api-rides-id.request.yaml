@@ -1,0 +1,10 @@
+$kind: http-request
+name: GET /api/rides/:id
+description: Track a ride with its booking token
+url: "{{baseUrl}}/api/rides/{{rideId}}"
+method: GET
+headers:
+  X-Booking-Token: "{{rideBookingToken}}"
+auth:
+  type: noauth
+order: 16000

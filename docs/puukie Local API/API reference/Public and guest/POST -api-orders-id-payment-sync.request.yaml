@@ -1,0 +1,10 @@
+$kind: http-request
+name: POST /api/orders/:id/payment/sync
+description: Check the current gateway status
+url: "{{baseUrl}}/api/orders/{{orderId}}/payment/sync"
+method: POST
+headers:
+  X-Booking-Token: "{{orderBookingToken}}"
+auth:
+  type: noauth
+order: 21000

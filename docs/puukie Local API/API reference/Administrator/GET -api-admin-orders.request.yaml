@@ -1,0 +1,10 @@
+$kind: http-request
+name: GET /api/admin/orders
+description: Read up to 200 recent food orders across restaurants
+url: "{{baseUrl}}/api/admin/orders"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
+order: 9000
